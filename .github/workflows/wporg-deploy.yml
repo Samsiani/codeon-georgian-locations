@@ -40,12 +40,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up PHP
-        uses: shivammathur/setup-php@v2
-        with:
-          php-version: '8.3'
-          tools: none
-          coverage: none
+      # The runner's own PHP; no third-party action runs in this job,
+      # which later holds the SVN password.
+      - name: Check PHP
+        run: |
+          set -euo pipefail
+          php --version
+          php -r 'exit(version_compare(PHP_VERSION, "8.1", ">=") && class_exists("ZipArchive") ? 0 : 1);' \
+            || { sudo apt-get update -qq && sudo apt-get install -y -qq php-zip > /dev/null; }
 
       - name: Check the version numbers agree
         env:
