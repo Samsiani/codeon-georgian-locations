@@ -1,0 +1,4 @@
+# Left out of the WordPress.org build (codeon/framework bin/wporg-build.php).
+build
+dist
+.wordpress-org

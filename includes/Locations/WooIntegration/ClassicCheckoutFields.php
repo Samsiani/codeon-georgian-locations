@@ -188,7 +188,7 @@ final class ClassicCheckoutFields
             // Region (state): visibility + required-ness driven by mode.
             if (isset($checkoutFields[$group][$stateKey])) {
                 $checkoutFields[$group][$stateKey]['priority'] = 45;
-                $checkoutFields[$group][$stateKey]['label']    = __('Region', 'codeon-core');
+                $checkoutFields[$group][$stateKey]['label']    = __('Region', 'codeon-georgian-locations');
 
                 if ($regionMode === FieldMode::DISABLED) {
                     $checkoutFields[$group][$stateKey]['class'] = array_merge(
@@ -208,7 +208,7 @@ final class ClassicCheckoutFields
             // Municipality (custom field). Only render when mode != disabled.
             if ($munMode !== FieldMode::DISABLED && isset($checkoutFields[$group][$munKey])) {
                 $checkoutFields[$group][$munKey]['priority'] = 46;
-                $checkoutFields[$group][$munKey]['label']    = __('Municipality', 'codeon-core');
+                $checkoutFields[$group][$munKey]['label']    = __('Municipality', 'codeon-georgian-locations');
                 $checkoutFields[$group][$munKey]['type']     = 'select';
                 $checkoutFields[$group][$munKey]['required'] = $munMode === FieldMode::REQUIRED;
                 $checkoutFields[$group][$munKey]['options']  = $munOptions;
@@ -232,10 +232,10 @@ final class ClassicCheckoutFields
                     );
                     $checkoutFields[$group][$cityKey]['required'] = false;
                 } elseif ($cascadeWorks) {
-                    $checkoutFields[$group][$cityKey]['label']    = __('Settlement', 'codeon-core');
+                    $checkoutFields[$group][$cityKey]['label']    = __('Settlement', 'codeon-georgian-locations');
                     $checkoutFields[$group][$cityKey]['type']     = 'select';
                     $checkoutFields[$group][$cityKey]['required'] = $settleMode === FieldMode::REQUIRED;
-                    $checkoutFields[$group][$cityKey]['options']  = ['' => __('Choose Settlement', 'codeon-core')];
+                    $checkoutFields[$group][$cityKey]['options']  = ['' => __('Choose Settlement', 'codeon-georgian-locations')];
                     $checkoutFields[$group][$cityKey]['class']    = array_merge(
                         (array) ($checkoutFields[$group][$cityKey]['class'] ?? []),
                         ['form-row-wide', 'codeon-geo-field', 'codeon-geo-city']
@@ -276,7 +276,7 @@ final class ClassicCheckoutFields
 
         // Build the Area dropdown options. Always leads with the empty
         // placeholder, then Tbilisi, then each surrounding settlement.
-        $areaOptions = ['' => __('— Choose area —', 'codeon-core')];
+        $areaOptions = ['' => __('— Choose area —', 'codeon-georgian-locations')];
         foreach ($areas as $a) {
             $areaOptions[$a['key']] = $a['label'];
         }
@@ -347,7 +347,7 @@ final class ClassicCheckoutFields
                 $checkoutFields[$group][$cityKey]['priority'] = $areaPriority;
                 if ($isPlus) {
                     $checkoutFields[$group][$cityKey]['type']     = 'select';
-                    $checkoutFields[$group][$cityKey]['label']    = __('Area', 'codeon-core');
+                    $checkoutFields[$group][$cityKey]['label']    = __('Area', 'codeon-georgian-locations');
                     $checkoutFields[$group][$cityKey]['required'] = true;
                     $checkoutFields[$group][$cityKey]['options']  = $areaOptions;
                     $checkoutFields[$group][$cityKey]['class']    = array_merge(
@@ -381,7 +381,7 @@ final class ClassicCheckoutFields
         $opts = (array) get_option('codeon_core_settings', []);
         $showOccupied = (bool) ($opts['show_occupied'] ?? false);
 
-        $out = ['' => __('Choose Municipality', 'codeon-core')];
+        $out = ['' => __('Choose Municipality', 'codeon-georgian-locations')];
         foreach ($repo->regions(includeOccupied: $showOccupied) as $region) {
             foreach ($region['municipalities'] as $m) {
                 if (!$showOccupied && $m['occupied']) continue;
@@ -558,7 +558,7 @@ final class ClassicCheckoutFields
         // input untouched.
         if (isset($fields['city']) && $cascadeWorks && $settleMode !== FieldMode::DISABLED) {
             $fields['city']['type']    = 'select';
-            $fields['city']['options'] = ['' => __('Choose Settlement', 'codeon-core')];
+            $fields['city']['options'] = ['' => __('Choose Settlement', 'codeon-georgian-locations')];
             $fields['city']['class']   = array_merge(
                 (array) ($fields['city']['class'] ?? []),
                 ['codeon-geo-field', 'codeon-geo-city']
@@ -584,11 +584,11 @@ final class ClassicCheckoutFields
             $rebuilt[$key] = $cfg;
             if ($key === 'state') {
                 $rebuilt['municipality'] = [
-                    'label'    => __('Municipality', 'codeon-core'),
+                    'label'    => __('Municipality', 'codeon-georgian-locations'),
                     'type'     => 'select',
                     'required' => $munMode === FieldMode::REQUIRED,
                     'class'    => ['form-row-wide', 'codeon-geo-field', 'codeon-geo-municipality'],
-                    'options'  => ['' => __('Choose Municipality', 'codeon-core')],
+                    'options'  => ['' => __('Choose Municipality', 'codeon-georgian-locations')],
                     'priority' => 46,
                 ];
             }
@@ -619,16 +619,16 @@ final class ClassicCheckoutFields
                 [
                     'state' => [
                         'required'    => true,
-                        'label'       => __('Region', 'codeon-core'),
-                        'placeholder' => __('Choose Region', 'codeon-core'),
+                        'label'       => __('Region', 'codeon-georgian-locations'),
+                        'placeholder' => __('Choose Region', 'codeon-georgian-locations'),
                         'hidden'      => true,
                         'priority'    => 42,
                     ],
                     'municipality' => ['hidden' => true, 'required' => false],
                     'city' => [
                         'required'    => true,
-                        'label'       => $isPlus ? __('Area', 'codeon-core') : __('City', 'codeon-core'),
-                        'placeholder' => $isPlus ? __('— Choose area —', 'codeon-core') : '',
+                        'label'       => $isPlus ? __('Area', 'codeon-georgian-locations') : __('City', 'codeon-georgian-locations'),
+                        'placeholder' => $isPlus ? __('— Choose area —', 'codeon-georgian-locations') : '',
                         'priority'    => 41,
                     ],
                 ]
@@ -655,7 +655,7 @@ final class ClassicCheckoutFields
             ? ['required' => $munMode === FieldMode::REQUIRED, 'hidden' => false]
             : ['required' => false, 'hidden' => true];
 
-        $cityLabel    = $cascadeWorks ? __('Settlement', 'codeon-core') : __('City', 'codeon-core');
+        $cityLabel    = $cascadeWorks ? __('Settlement', 'codeon-georgian-locations') : __('City', 'codeon-georgian-locations');
         $cityRequired = $settleMode === FieldMode::REQUIRED;
 
         $locales['GE'] = array_replace_recursive(
@@ -663,16 +663,16 @@ final class ClassicCheckoutFields
             [
                 'state' => [
                     'required'    => $stateRequired,
-                    'label'       => __('Region', 'codeon-core'),
-                    'placeholder' => __('Choose Region', 'codeon-core'),
+                    'label'       => __('Region', 'codeon-georgian-locations'),
+                    'placeholder' => __('Choose Region', 'codeon-georgian-locations'),
                 ],
-                'municipality' => $geMuni + ['placeholder' => __('Choose Municipality', 'codeon-core')],
+                'municipality' => $geMuni + ['placeholder' => __('Choose Municipality', 'codeon-georgian-locations')],
                 'city' => [
                     'required'    => $cityRequired,
                     'label'       => $cityLabel,
                     'placeholder' => $cascadeWorks
-                        ? __('Choose Settlement', 'codeon-core')
-                        : __('City', 'codeon-core'),
+                        ? __('Choose Settlement', 'codeon-georgian-locations')
+                        : __('City', 'codeon-georgian-locations'),
                 ],
             ]
         );
@@ -742,11 +742,11 @@ final class ClassicCheckoutFields
             $rebuilt[$k] = $cfg;
             if ($k === $stateKey) {
                 $rebuilt[$key] = [
-                    'label'    => __('Municipality', 'codeon-core'),
+                    'label'    => __('Municipality', 'codeon-georgian-locations'),
                     'type'     => 'select',
                     'required' => FieldMode::isRequired(FieldMode::FIELD_MUNICIPALITY),
                     'class'    => ['form-row-wide', 'codeon-geo-field', 'codeon-geo-municipality'],
-                    'options'  => ['' => __('Choose Municipality', 'codeon-core')],
+                    'options'  => ['' => __('Choose Municipality', 'codeon-georgian-locations')],
                     'priority' => 46,
                 ];
             }
@@ -823,11 +823,11 @@ final class ClassicCheckoutFields
             'nonce'      => wp_create_nonce('wp_rest'),
             'munToState' => $this->buildMunToStateMap(),
             'i18n'    => [
-                'select'           => __('Choose Municipality', 'codeon-core'),
-                'selectSettlement' => __('Choose Settlement', 'codeon-core'),
-                'loading'          => __('Loading…', 'codeon-core'),
-                'noResults'        => __('No matches', 'codeon-core'),
-                'pickMuniFirst'    => __('Choose Settlement', 'codeon-core'),
+                'select'           => __('Choose Municipality', 'codeon-georgian-locations'),
+                'selectSettlement' => __('Choose Settlement', 'codeon-georgian-locations'),
+                'loading'          => __('Loading…', 'codeon-georgian-locations'),
+                'noResults'        => __('No matches', 'codeon-georgian-locations'),
+                'pickMuniFirst'    => __('Choose Settlement', 'codeon-georgian-locations'),
             ],
         ]);
     }

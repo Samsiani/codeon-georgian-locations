@@ -262,7 +262,7 @@ without changes to the framework or to any premium plugin:
   and richer install UX).
 - `codeon/license/public_key` — return a PEM string to override the
   vendored public key without an environment constant.
-- `codeon/admin/enqueue` — fires on every codeon admin page so Core
+- `codeon/admin/enqueue` (hook it as `Assets::enqueueAction()`, so a renamed WordPress.org copy of the framework fires its own name) — fires on every codeon admin page so Core
   can layer in its own assets without touching the framework.
 
 The framework never special-cases Core. It stays a pure library

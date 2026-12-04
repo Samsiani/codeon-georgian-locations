@@ -10,16 +10,18 @@
 
 defined('WP_UNINSTALL_PLUGIN') || exit;
 
-$options = [
+$codeon_core_options = [
     'codeon_core_settings',
     'codeon_core_dataset_version',
     'codeon_core_activated_at',
+    'codeon_framework_catalog_consent',
 ];
 
-foreach ($options as $option) {
-    delete_option($option);
-    delete_site_option($option);
+foreach ($codeon_core_options as $codeon_core_option) {
+    delete_option($codeon_core_option);
+    delete_site_option($codeon_core_option);
 }
 
 // Drop our REST cache transients.
 delete_transient('codeon_core_locations_etag');
+delete_transient('codeon_framework_catalog_v2');

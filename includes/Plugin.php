@@ -58,6 +58,7 @@ final class Plugin
 
         // 1) Hub claim — does not consume any translated strings, safe to run now.
         CoreHubBoot::register();
+        AdminAssets::register();
 
         // 2) Defer the framework Bootstrap + Locations wiring to `init`.
         //    Both consume translated strings (manifest labels, tab labels,
@@ -66,16 +67,8 @@ final class Plugin
         //    still has our hub registration before WP renders the sidebar.
         add_action('init', [$this, 'lateBoot'], 5);
 
-        // load_plugin_textdomain is automatic in WP 4.6+ for plugins on
-        // wordpress.org and falls back to /languages/ in the plugin folder
-        // for direct installs. Calling it explicitly at `init` is harmless.
-        add_action('init', static function (): void {
-            load_plugin_textdomain(
-                'codeon-core',
-                false,
-                CODEON_CORE_SLUG . '/languages'
-            );
-        }, 1);
+        // Translations come from translate.wordpress.org; WordPress loads
+        // them on its own for plugins hosted there.
     }
 
     private bool $lateBooted = false;
@@ -95,13 +88,13 @@ final class Plugin
 
         $repo = new FlatOptionRepository('codeon_core_settings');
 
-        $manifest = (new Manifest('codeon-core', __('CodeOn Georgian Locations', 'codeon-core')))
+        $manifest = (new Manifest('codeon-core', __('CodeOn Georgian Locations', 'codeon-georgian-locations')))
             ->version(CODEON_CORE_VERSION)
             ->capability('manage_woocommerce')
             ->dashicon('dashicons-location-alt')
             ->hub(true)
-            ->hubLabel(__('Locations', 'codeon-core'))
-            ->support('https://wordpress.org/support/plugin/codeon-core/');
+            ->hubLabel(__('Locations', 'codeon-georgian-locations'))
+            ->support('https://wordpress.org/support/plugin/codeon-georgian-locations/');
 
         Bootstrap::register(
             $manifest,

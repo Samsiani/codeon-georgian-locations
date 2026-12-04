@@ -6,6 +6,25 @@ All notable changes to the CodeOn Plugin Framework. Format: [Keep a Changelog](h
 
 ## [Unreleased]
 
+## [0.3.28] — 2026-11-29
+
+### Added — WordPress.org builds of free plugins
+
+- **`bin/wporg-build.php`** builds the WordPress.org ZIP of a free CodeOn plugin: it bundles the framework without the paid-plugin plumbing listed in **`wporg-exclude.txt`** (licenses, codeon.ge updates and installs, watermarks, payment gateways), renames its namespace to `<prefix>\Framework` so it never mixes with the copy paid plugins share through the Jetpack autoloader, gives framework strings the plugin's text domain, writes a small PSR-4 autoloader, and refuses to finish if anything the directory rejects is left.
+- **`Extensions\InstallActions`**: the "Install free" / "Unlock" buttons and the license-key modal moved out of `ExtensionsTab`, with their script in `assets/js/codeon-extensions-install.js`. Without them (a WordPress.org build) the tab shows links: WordPress.org installs for free plugins listed there, codeon.ge pages for paid ones. **`ExtensionsTab::canInstall()`** tells which mode is on.
+- **`Extensions\CatalogPlugin::$wporg`**: read from the catalog's `wporg` field — the plugin is on WordPress.org under its `pluginSlug`.
+- **`Admin\Assets::enqueueAction()`**: the name of the per-page enqueue action. Hook it through this method; a renamed copy fires its own name so listeners never receive another copy's `Manifest`.
+
+### Changed
+
+- **`Extensions\CatalogClient`** sends the site URL and versions only from copies that install plugins themselves; a links-only copy sends nothing about the site.
+- **`Plugin\HubRegistry`** skips the top-level CodeOn menu and the Extensions page when another framework copy already added them, and a renamed copy hooks `admin_menu` at priority 9 (the shared copy keeps 8), so the shared copy always builds the menu first.
+- `assets/js/codeon-extensions.js` now only wires the Refresh button.
+- **Links-only copies ask before contacting codeon.ge.** `CatalogClient::mayContact()` is true for copies that install plugins (paid plugins, unchanged) and, in a WordPress.org build, only after an administrator clicks "Show CodeOn plugins" on CodeOn → Extensions (stored in the `codeon_framework_catalog_consent` option). Until then `fetch()` makes no request and the tab shows that button.
+- The Refresh link carries a nonce (`ExtensionsTab::REFRESH_NONCE`, `ExtensionsTab::refreshUrl()`); a refresh without a valid nonce does nothing.
+- Asset URLs come from `plugin_dir_url()` instead of `WP_CONTENT_DIR` arithmetic, so they follow wherever the host plugin lives. The `codeon/admin/assets_url` filter still overrides.
+- `NonceGate` sanitises the posted nonce; `Bootstrap` reads WordPress's `$plugin_page` instead of `$_GET['page']`.
+
 ## [0.3.27] — 2026-11-24
 
 ### Added — free plugins in the Extensions catalog

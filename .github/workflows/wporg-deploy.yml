@@ -1,0 +1,122 @@
+name: Deploy to WordPress.org
+
+# Pushing a tag vX.Y.Z builds the WordPress.org copy of the plugin
+# (codeon/framework bin/wporg-build.php) and commits it to the plugin's
+# SVN repository: trunk/, tags/X.Y.Z/ and the directory artwork from
+# .wordpress-org/ into assets/.
+#
+# No GitHub release is created on purpose: copies installed before the
+# WordPress.org listing (folder codeon-core) update from GitHub releases
+# and must not receive this build.
+#
+# Run it by hand (Actions → Deploy to WordPress.org → Run workflow) to
+# build the ZIP only, as a downloadable artifact, without touching SVN.
+#
+# Needs repository secrets SVN_USERNAME (codeon) and SVN_PASSWORD (the
+# SVN password from profiles.wordpress.org → Account & Security).
+# Only the pushed tag name is external input; it is passed through env:,
+# never interpolated into run: code.
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wporg-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SLUG: codeon-georgian-locations
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: none
+          coverage: none
+
+      - name: Check the version numbers agree
+        env:
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          header=$(sed -n 's/^ \* Version: *//p' "$SLUG.php" | head -1)
+          constant=$(sed -n "s/^define('CODEON_CORE_VERSION', '\(.*\)');/\1/p" "$SLUG.php")
+          stable=$(sed -n 's/^Stable tag: *//p' readme.txt)
+          echo "header=$header constant=$constant readme=$stable"
+          if [ "$header" != "$constant" ] || [ "$header" != "$stable" ]; then
+            echo "::error::The plugin header, CODEON_CORE_VERSION and the readme Stable tag must be the same version."
+            exit 1
+          fi
+          if [ "$REF_TYPE" = "tag" ] && [ "$REF_NAME" != "v$header" ]; then
+            echo "::error::Tag $REF_NAME does not match the plugin version $header."
+            exit 1
+          fi
+          echo "VERSION=$header" >> "$GITHUB_ENV"
+
+      - name: Build the WordPress.org copy
+        run: |
+          php vendor/codeon/framework/bin/wporg-build.php \
+            --plugin=. \
+            --framework=vendor/codeon/framework \
+            --slug="$SLUG" \
+            --prefix='CodeOn\GeorgianLocations\Vendor' \
+            --out="$RUNNER_TEMP/wporg"
+
+      - name: Keep the ZIP as a build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.SLUG }}-${{ env.VERSION }}
+          path: ${{ runner.temp }}/wporg/${{ env.SLUG }}.zip
+
+      - name: Commit to WordPress.org SVN
+        if: github.ref_type == 'tag'
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "$SVN_USERNAME" ] || [ -z "$SVN_PASSWORD" ]; then
+            echo "::error::Add the SVN_USERNAME and SVN_PASSWORD repository secrets first."
+            exit 1
+          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq subversion > /dev/null
+
+          SVN_URL="https://plugins.svn.wordpress.org/$SLUG"
+          SVN_DIR="$RUNNER_TEMP/svn"
+          if svn ls "$SVN_URL/tags/$VERSION" > /dev/null 2>&1; then
+            echo "::error::tags/$VERSION already exists on WordPress.org. Raise the version number."
+            exit 1
+          fi
+
+          svn checkout --depth immediates "$SVN_URL" "$SVN_DIR"
+          cd "$SVN_DIR"
+          svn update --set-depth infinity trunk assets
+
+          rsync -rc --delete --exclude .wporg-build "$RUNNER_TEMP/wporg/$SLUG/" trunk/
+          mkdir -p assets
+          rsync -rc --delete "$GITHUB_WORKSPACE/.wordpress-org/" assets/
+
+          svn add --force trunk assets > /dev/null
+          svn status | awk '/^!/ {print $2}' | xargs -r svn delete
+          for f in assets/*.png; do [ -e "$f" ] && svn propset -q svn:mime-type image/png "$f"; done
+          for f in assets/*.svg; do [ -e "$f" ] && svn propset -q svn:mime-type image/svg+xml "$f"; done
+          svn copy -q trunk "tags/$VERSION"
+
+          svn status
+          svn commit -m "Release $VERSION" --non-interactive --no-auth-cache \
+            --username "$SVN_USERNAME" --password "$SVN_PASSWORD"

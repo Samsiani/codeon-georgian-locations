@@ -32,7 +32,7 @@ final class DashboardRenderer
     public static function render(): void
     {
         if (!current_user_can('read')) {
-            wp_die(esc_html__('You do not have permission to access this page.', 'codeon-core'));
+            wp_die(esc_html__('You do not have permission to access this page.', 'codeon-georgian-locations'));
         }
 
         $hubPlugins = HubRegistry::registered('codeon');
@@ -61,25 +61,25 @@ final class DashboardRenderer
             $pillText  = $extras > 0
                 ? sprintf(
                     /* translators: %d: number of surrounding settlement areas */
-                    _n('Locations: Tbilisi + %d area', 'Locations: Tbilisi + %d areas', $extras, 'codeon-core'),
+                    _n('Locations: Tbilisi + %d area', 'Locations: Tbilisi + %d areas', $extras, 'codeon-georgian-locations'),
                     $extras
                 )
-                : __('Locations: Tbilisi only', 'codeon-core');
+                : __('Locations: Tbilisi only', 'codeon-georgian-locations');
         } else {
             $pillClass = $locationsEnabled ? 'on' : 'off';
             $pillIcon  = $locationsEnabled ? 'yes-alt' : 'marker';
             $pillText  = $locationsEnabled
-                ? __('Locations cascade is ON', 'codeon-core')
-                : __('Locations cascade is OFF', 'codeon-core');
+                ? __('Locations cascade is ON', 'codeon-georgian-locations')
+                : __('Locations cascade is OFF', 'codeon-georgian-locations');
         }
 
         ?>
         <div class="wrap codeon-wrap codeon-dashboard">
-            <h1 class="screen-reader-text"><?php esc_html_e('CodeOn Dashboard', 'codeon-core'); ?></h1>
+            <h1 class="screen-reader-text"><?php esc_html_e('CodeOn Dashboard', 'codeon-georgian-locations'); ?></h1>
 
             <div class="codeon-card codeon-welcome">
                 <div class="codeon-welcome-head">
-                    <h2><?php esc_html_e('Welcome to CodeOn', 'codeon-core'); ?></h2>
+                    <h2><?php esc_html_e('Welcome to CodeOn', 'codeon-georgian-locations'); ?></h2>
                     <?php if ($hasWc): ?>
                         <span class="codeon-status-pill codeon-status-pill--<?php echo esc_attr($pillClass); ?>">
                             <span class="dashicons dashicons-<?php echo esc_attr($pillIcon); ?>" aria-hidden="true"></span>
@@ -88,17 +88,17 @@ final class DashboardRenderer
                     <?php endif; ?>
                 </div>
                 <p class="codeon-welcome-lede">
-                    <?php esc_html_e('CodeOn is a plugin family for Georgian WooCommerce stores. Every plugin shares this admin hub, the same License & Updates flow, and the same design language — install one, the next feels familiar.', 'codeon-core'); ?>
+                    <?php esc_html_e('CodeOn is a plugin family for Georgian WooCommerce stores. Every CodeOn plugin joins this one menu and looks the same, so once you know one, you know the rest.', 'codeon-georgian-locations'); ?>
                 </p>
                 <p>
-                    <?php esc_html_e('CodeOn Georgian Locations (this plugin, free) adds Georgian addresses to WooCommerce checkout: customers pick their region, municipality and settlement from all 13 regions, 77 municipalities and 4,394 settlements, checked on the server. It also holds this CodeOn menu for the rest of the family.', 'codeon-core'); ?>
+                    <?php esc_html_e('CodeOn Georgian Locations (this plugin, free) adds Georgian addresses to WooCommerce checkout: customers pick their region, municipality and settlement from all 13 regions, 77 municipalities and 4,394 settlements, checked on the server. It also holds this CodeOn menu for the rest of the family.', 'codeon-georgian-locations'); ?>
                 </p>
                 <p>
-                    <?php esc_html_e('The premium plugins sold at codeon.ge sit in this same menu: every major Georgian payment method (TBC, BOG, Flitt, Credo) with their card and installment variants, the Fina ↔ WooCommerce accounting sync, and QuickShipper courier delivery.', 'codeon-core'); ?>
+                    <?php esc_html_e('The premium plugins sold at codeon.ge sit in this same menu: every major Georgian payment method (TBC, BOG, Flitt, Credo) with their card and installment variants, the Fina ↔ WooCommerce accounting sync, and QuickShipper courier delivery.', 'codeon-georgian-locations'); ?>
                 </p>
                 <p class="codeon-welcome-actions">
                     <a class="codeon-welcome-link" href="https://codeon.ge" target="_blank" rel="noopener">
-                        <?php esc_html_e('Visit codeon.ge', 'codeon-core'); ?>
+                        <?php esc_html_e('Visit codeon.ge', 'codeon-georgian-locations'); ?>
                         <span class="dashicons dashicons-external" aria-hidden="true"></span>
                     </a>
                 </p>
@@ -108,13 +108,13 @@ final class DashboardRenderer
                 <div class="codeon-card codeon-locations-card">
                     <div class="codeon-card-head">
                         <div>
-                            <h3><?php esc_html_e('Georgian Locations dataset', 'codeon-core'); ?></h3>
+                            <h3><?php esc_html_e('Georgian Locations dataset', 'codeon-georgian-locations'); ?></h3>
                             <p class="description codeon-card-sub">
                                 <?php
                                 $built = (string) ($repo->meta()['built_at'] ?? '');
                                 echo esc_html(sprintf(
                                     /* translators: %s: ISO-8601 timestamp */
-                                    __('Bundle built %s. Configure how the cascade appears at checkout below.', 'codeon-core'),
+                                    __('Bundle built %s. Configure how the cascade appears at checkout below.', 'codeon-georgian-locations'),
                                     $built
                                 ));
                                 ?>
@@ -122,77 +122,77 @@ final class DashboardRenderer
                         </div>
                         <a class="button button-primary codeon-card-cta" href="<?php echo esc_url(admin_url('admin.php?page=codeon-core&tab=general')); ?>">
                             <span class="dashicons dashicons-admin-settings" aria-hidden="true"></span>
-                            <?php esc_html_e('Configure Locations', 'codeon-core'); ?>
+                            <?php esc_html_e('Configure Locations', 'codeon-georgian-locations'); ?>
                         </a>
                     </div>
                     <?php $meta = $repo->meta(); ?>
                     <ul class="codeon-stats">
                         <?php if ($tbilisiActive): ?>
                             <li>
-                                <strong><?php echo esc_html(__('Tbilisi', 'codeon-core')); ?></strong>
-                                <span><?php esc_html_e('coverage scope', 'codeon-core'); ?></span>
+                                <strong><?php echo esc_html(__('Tbilisi', 'codeon-georgian-locations')); ?></strong>
+                                <span><?php esc_html_e('coverage scope', 'codeon-georgian-locations'); ?></span>
                             </li>
                             <li>
                                 <strong><?php echo esc_html(number_format_i18n(count(TbilisiMode::areaList()))); ?></strong>
-                                <span><?php esc_html_e('areas at checkout', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('areas at checkout', 'codeon-georgian-locations'); ?></span>
                             </li>
                             <li>
                                 <strong>
                                     <?php
                                     echo esc_html(
                                         TbilisiMode::scope() === TbilisiMode::SCOPE_PLUS
-                                            ? __('Tbilisi + surroundings', 'codeon-core')
-                                            : __('Tbilisi only', 'codeon-core')
+                                            ? __('Tbilisi + surroundings', 'codeon-georgian-locations')
+                                            : __('Tbilisi only', 'codeon-georgian-locations')
                                     );
                                     ?>
                                 </strong>
-                                <span><?php esc_html_e('mode', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('mode', 'codeon-georgian-locations'); ?></span>
                             </li>
                         <?php else: ?>
                             <li>
                                 <strong><?php echo esc_html(number_format_i18n($meta['region_count'])); ?></strong>
-                                <span><?php esc_html_e('regions', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('regions', 'codeon-georgian-locations'); ?></span>
                             </li>
                             <li>
                                 <strong><?php echo esc_html(number_format_i18n($meta['municipality_count'])); ?></strong>
-                                <span><?php esc_html_e('municipalities', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('municipalities', 'codeon-georgian-locations'); ?></span>
                             </li>
                             <li>
                                 <strong><?php echo esc_html(number_format_i18n($meta['settlement_count'])); ?></strong>
-                                <span><?php esc_html_e('settlements', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('settlements', 'codeon-georgian-locations'); ?></span>
                             </li>
                             <li>
                                 <strong><?php echo esc_html(self::fieldModeLabel(FieldMode::resolve(FieldMode::FIELD_REGION))); ?></strong>
-                                <span><?php esc_html_e('Region field', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('Region field', 'codeon-georgian-locations'); ?></span>
                             </li>
                             <li>
                                 <strong><?php echo esc_html(self::fieldModeLabel(FieldMode::resolve(FieldMode::FIELD_MUNICIPALITY))); ?></strong>
-                                <span><?php esc_html_e('Municipality field', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('Municipality field', 'codeon-georgian-locations'); ?></span>
                             </li>
                             <li>
                                 <strong><?php echo esc_html(self::fieldModeLabel(FieldMode::resolve(FieldMode::FIELD_SETTLEMENT))); ?></strong>
-                                <span><?php esc_html_e('Settlement field', 'codeon-core'); ?></span>
+                                <span><?php esc_html_e('Settlement field', 'codeon-georgian-locations'); ?></span>
                             </li>
                         <?php endif; ?>
                     </ul>
                 </div>
             <?php else: ?>
                 <div class="notice notice-warning inline">
-                    <p><?php esc_html_e('WooCommerce is not active — install and activate it to use the Georgian Locations cascade.', 'codeon-core'); ?></p>
+                    <p><?php esc_html_e('WooCommerce is not active — install and activate it to use the Georgian Locations cascade.', 'codeon-georgian-locations'); ?></p>
                 </div>
             <?php endif; ?>
 
             <div class="codeon-card">
                 <div class="codeon-card-head">
                     <div>
-                        <h3><?php esc_html_e('The CodeOn ecosystem', 'codeon-core'); ?></h3>
+                        <h3><?php esc_html_e('The CodeOn ecosystem', 'codeon-georgian-locations'); ?></h3>
                         <p class="description codeon-card-sub">
-                            <?php esc_html_e('Every plugin in the CodeOn family. Plugins you have installed are marked. The rest are available at codeon.ge.', 'codeon-core'); ?>
+                            <?php esc_html_e('Every plugin in the CodeOn family. Plugins you have installed are marked. The rest are available at codeon.ge.', 'codeon-georgian-locations'); ?>
                         </p>
                     </div>
-                    <a class="button button-secondary codeon-card-cta" href="<?php echo esc_url(admin_url('admin.php?page=codeon-core-extensions')); ?>">
+                    <a class="button button-secondary codeon-card-cta" href="<?php echo esc_url(admin_url('admin.php?page=codeon-extensions')); ?>">
                         <span class="dashicons dashicons-screenoptions" aria-hidden="true"></span>
-                        <?php esc_html_e('Browse Extensions', 'codeon-core'); ?>
+                        <?php esc_html_e('Browse Extensions', 'codeon-georgian-locations'); ?>
                     </a>
                 </div>
                 <div class="codeon-ecosystem-grid">
@@ -206,19 +206,19 @@ final class DashboardRenderer
                                         <?php
                                         if ($plugin['version'] !== '') {
                                             /* translators: %s: plugin version e.g. v0.3.10 */
-                                            echo esc_html(sprintf(__('Installed v%s', 'codeon-core'), $plugin['version']));
+                                            echo esc_html(sprintf(__('Installed v%s', 'codeon-georgian-locations'), $plugin['version']));
                                         } else {
-                                            esc_html_e('Installed', 'codeon-core');
+                                            esc_html_e('Installed', 'codeon-georgian-locations');
                                         }
                                         ?>
                                     </span>
                                 <?php elseif ($plugin['free']): ?>
                                     <span class="codeon-ecosystem-badge codeon-ecosystem-badge--free">
-                                        <?php esc_html_e('Free', 'codeon-core'); ?>
+                                        <?php esc_html_e('Free', 'codeon-georgian-locations'); ?>
                                     </span>
                                 <?php else: ?>
                                     <span class="codeon-ecosystem-badge codeon-ecosystem-badge--available">
-                                        <?php esc_html_e('Available', 'codeon-core'); ?>
+                                        <?php esc_html_e('Available', 'codeon-georgian-locations'); ?>
                                     </span>
                                 <?php endif; ?>
                             </div>
@@ -231,9 +231,9 @@ final class DashboardRenderer
             </div>
 
             <div class="codeon-card">
-                <h3><?php esc_html_e('Installed CodeOn plugins', 'codeon-core'); ?></h3>
+                <h3><?php esc_html_e('Installed CodeOn plugins', 'codeon-georgian-locations'); ?></h3>
                 <?php if (empty($hubPlugins)): ?>
-                    <p class="description"><?php esc_html_e('Only Core is installed. Browse Extensions to add payment plugins.', 'codeon-core'); ?></p>
+                    <p class="description"><?php esc_html_e('Only Core is installed. Browse Extensions to add payment plugins.', 'codeon-georgian-locations'); ?></p>
                 <?php else: ?>
                     <ul class="codeon-plugin-list">
                         <?php foreach ($hubPlugins as $row):
@@ -253,230 +253,13 @@ final class DashboardRenderer
             </div>
 
             <div class="codeon-card codeon-links">
-                <h3><?php esc_html_e('Help &amp; resources', 'codeon-core'); ?></h3>
+                <h3><?php esc_html_e('Help &amp; resources', 'codeon-georgian-locations'); ?></h3>
                 <ul>
-                    <li><a href="https://wordpress.org/support/plugin/codeon-core/" target="_blank" rel="noopener"><?php esc_html_e('Support forum', 'codeon-core'); ?></a></li>
+                    <li><a href="https://wordpress.org/support/plugin/codeon-georgian-locations/" target="_blank" rel="noopener"><?php esc_html_e('Support forum', 'codeon-georgian-locations'); ?></a></li>
                     <li><a href="https://codeon.ge" target="_blank" rel="noopener">codeon.ge</a></li>
                 </ul>
             </div>
         </div>
-        <style>
-            /* CodeOn brand palette — mirrors codeon.ge tokens so the WP-admin
-               surface looks like part of the same product. Minimalistic by
-               design: flat surfaces, subtle borders, accent colour used only
-               for primary actions and active states. */
-            .codeon-dashboard {
-                --bg: #fff;
-                --bg-soft: #fafbfc;
-                --bg-muted: #f4f5f7;
-                --border: #e6e8ec;
-                --border-strong: #d4d7de;
-                --border-muted: #eef0f3;
-                --fg: #0b0f19;
-                --fg-strong: #000;
-                --fg-muted: #4b5363;
-                --fg-dim: #5b6270;
-                --fg-faint: #9aa0ab;
-                --brand: #2563eb;
-                --brand-hover: #4779ee;
-                --brand-soft: #eff4ff;
-                --brand-border: #c9d9fe;
-                --success: #0f9d58;
-                --success-soft: #e6f4ec;
-                --warning: #b7791f;
-                --warning-soft: #fdf3e0;
-                --danger: #c4362a;
-                --danger-soft: #fbebe8;
-                --radius-sm: 6px;
-                --radius-md: 8px;
-                --radius-lg: 12px;
-                --shadow-xs: 0 1px 0 rgba(15,23,42,0.04);
-
-                color: var(--fg);
-            }
-
-            .codeon-dashboard .codeon-card {
-                background: var(--bg);
-                border: 1px solid var(--border);
-                border-radius: var(--radius-lg);
-                padding: 20px 22px;
-                margin: 14px 0;
-                box-shadow: var(--shadow-xs);
-            }
-
-            .codeon-dashboard .codeon-welcome {
-                background: var(--bg);
-                color: var(--fg);
-                border: 1px solid var(--border);
-                padding: 22px 24px;
-            }
-            .codeon-dashboard .codeon-welcome-head {
-                display: flex; justify-content: space-between; align-items: center;
-                gap: 12px; flex-wrap: wrap; margin-bottom: 10px;
-            }
-            .codeon-dashboard .codeon-welcome h2 {
-                font-size: 22px; margin: 0; color: var(--fg-strong);
-                line-height: 1.2; font-weight: 600;
-            }
-            .codeon-dashboard .codeon-welcome p {
-                color: var(--fg-muted); line-height: 1.6; margin: 6px 0;
-                max-width: 780px;
-            }
-            .codeon-dashboard .codeon-welcome-lede {
-                font-size: 15px; color: var(--fg) !important; margin-top: 2px !important;
-            }
-            .codeon-dashboard .codeon-welcome-actions { margin-top: 14px; margin-bottom: 0; }
-            .codeon-dashboard .codeon-welcome-link {
-                display: inline-flex; align-items: center; gap: 4px;
-                color: var(--brand); text-decoration: none; font-weight: 500;
-                font-size: 13px;
-            }
-            .codeon-dashboard .codeon-welcome-link:hover {
-                color: var(--brand-hover); text-decoration: underline;
-            }
-            .codeon-dashboard .codeon-welcome-link .dashicons {
-                font-size: 14px; width: 14px; height: 14px; line-height: 1.4; vertical-align: -2px;
-            }
-
-            .codeon-dashboard .codeon-status-pill {
-                display: inline-flex; align-items: center; gap: 4px;
-                font-size: 12px; font-weight: 600;
-                padding: 3px 10px; border-radius: 999px;
-                white-space: nowrap;
-                border: 1px solid transparent;
-            }
-            .codeon-dashboard .codeon-status-pill .dashicons {
-                font-size: 13px; width: 13px; height: 13px; line-height: 1;
-            }
-            .codeon-dashboard .codeon-status-pill--on {
-                background: var(--success-soft); color: var(--success);
-                border-color: rgba(15,157,88,0.18);
-            }
-            .codeon-dashboard .codeon-status-pill--off {
-                background: var(--danger-soft); color: var(--danger);
-                border-color: rgba(196,54,42,0.18);
-            }
-
-            .codeon-dashboard .codeon-card-head {
-                display: flex; justify-content: space-between; align-items: flex-start;
-                gap: 16px; flex-wrap: wrap; margin-bottom: 12px;
-            }
-            .codeon-dashboard .codeon-card-head h3 {
-                margin: 0 0 4px; font-size: 15px; color: var(--fg-strong); font-weight: 600;
-            }
-            .codeon-dashboard .codeon-card-sub {
-                margin: 0; max-width: 720px; color: var(--fg-dim); font-size: 13px;
-            }
-            .codeon-dashboard .codeon-card-cta {
-                display: inline-flex; align-items: center; gap: 6px;
-                white-space: nowrap; flex-shrink: 0; border-radius: var(--radius-sm);
-                font-size: 13px; font-weight: 500; padding: 6px 14px;
-                line-height: 1.5; min-height: 0; height: auto;
-            }
-            .codeon-dashboard .codeon-card-cta .dashicons {
-                font-size: 14px; width: 14px; height: 14px; line-height: 1; vertical-align: -2px;
-            }
-            .codeon-dashboard .button-primary.codeon-card-cta {
-                background: var(--brand); border-color: var(--brand); color: #fff;
-                box-shadow: none; text-shadow: none;
-            }
-            .codeon-dashboard .button-primary.codeon-card-cta:hover,
-            .codeon-dashboard .button-primary.codeon-card-cta:focus {
-                background: var(--brand-hover); border-color: var(--brand-hover); color: #fff;
-                box-shadow: 0 0 0 3px rgba(37,99,235,0.14);
-            }
-            .codeon-dashboard .button-secondary.codeon-card-cta {
-                background: var(--bg); border: 1px solid var(--border-strong);
-                color: var(--fg); box-shadow: none;
-            }
-            .codeon-dashboard .button-secondary.codeon-card-cta:hover,
-            .codeon-dashboard .button-secondary.codeon-card-cta:focus {
-                background: var(--bg-soft); border-color: var(--brand-border); color: var(--brand);
-            }
-
-            .codeon-dashboard .codeon-stats {
-                display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-                gap: 10px; list-style: none; padding: 4px 0 0; margin: 0;
-            }
-            .codeon-dashboard .codeon-stats li {
-                background: var(--bg-soft); border: 1px solid var(--border-muted);
-                border-radius: var(--radius-sm); padding: 12px 14px;
-                display: flex; flex-direction: column; gap: 4px;
-            }
-            .codeon-dashboard .codeon-stats strong {
-                font-size: 20px; line-height: 1.1; color: var(--fg-strong);
-                font-weight: 600; font-variant-numeric: tabular-nums;
-            }
-            .codeon-dashboard .codeon-stats span {
-                font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px;
-                color: var(--fg-faint); font-weight: 500;
-            }
-
-            .codeon-dashboard .codeon-plugin-list { list-style: none; padding: 0; margin: 0; }
-            .codeon-dashboard .codeon-plugin-list li { padding: 4px 0; font-size: 13px; }
-            .codeon-dashboard .codeon-plugin-list a { color: var(--fg); text-decoration: none; }
-            .codeon-dashboard .codeon-plugin-list a:hover { color: var(--brand); }
-            .codeon-dashboard .codeon-version { color: var(--fg-faint); font-size: 12px; margin-left: 8px; }
-
-            .codeon-dashboard .codeon-ecosystem-grid {
-                display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-                gap: 8px; margin-top: 4px;
-            }
-            .codeon-dashboard .codeon-ecosystem-item {
-                background: var(--bg); border: 1px solid var(--border);
-                border-radius: var(--radius-sm); padding: 12px 14px;
-                display: flex; flex-direction: column; gap: 6px;
-                transition: border-color 120ms ease, background-color 120ms ease;
-            }
-            .codeon-dashboard .codeon-ecosystem-item:hover {
-                border-color: var(--brand-border); background: var(--bg-soft);
-            }
-            .codeon-dashboard .codeon-ecosystem-item.is-installed {
-                background: var(--brand-soft); border-color: var(--brand-border);
-            }
-            .codeon-dashboard .codeon-ecosystem-head {
-                display: flex; justify-content: space-between; align-items: center; gap: 8px;
-            }
-            .codeon-dashboard .codeon-ecosystem-head h4 {
-                margin: 0; font-size: 13px; line-height: 1.3;
-                font-weight: 600; color: var(--fg-strong);
-            }
-            .codeon-dashboard .codeon-ecosystem-badge {
-                font-size: 10px; font-weight: 600; text-transform: uppercase;
-                letter-spacing: 0.4px; padding: 2px 7px; border-radius: 999px;
-                white-space: nowrap; display: inline-flex; align-items: center; gap: 2px;
-                border: 1px solid transparent;
-            }
-            .codeon-dashboard .codeon-ecosystem-badge .dashicons {
-                font-size: 10px; width: 10px; height: 10px; line-height: 1;
-            }
-            .codeon-dashboard .codeon-ecosystem-badge--active {
-                background: var(--success-soft); color: var(--success);
-                border-color: rgba(15,157,88,0.18);
-            }
-            .codeon-dashboard .codeon-ecosystem-badge--free {
-                background: var(--brand-soft); color: var(--brand);
-                border-color: var(--brand-border);
-            }
-            .codeon-dashboard .codeon-ecosystem-badge--available {
-                background: var(--bg-muted); color: var(--fg-dim);
-                border-color: var(--border);
-            }
-            .codeon-dashboard .codeon-ecosystem-category {
-                font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px;
-                color: var(--fg-faint); font-weight: 500;
-            }
-
-            .codeon-dashboard .codeon-links ul { list-style: none; padding: 0; margin: 4px 0 0; }
-            .codeon-dashboard .codeon-links li { padding: 4px 0; font-size: 13px; }
-            .codeon-dashboard .codeon-links a { color: var(--brand); text-decoration: none; }
-            .codeon-dashboard .codeon-links a:hover { text-decoration: underline; color: var(--brand-hover); }
-
-            @media (max-width: 720px) {
-                .codeon-dashboard .codeon-card-cta { width: 100%; justify-content: center; }
-                .codeon-dashboard .codeon-welcome-head { flex-direction: column; align-items: flex-start; }
-            }
-        </style>
         <?php
     }
 
@@ -495,9 +278,9 @@ final class DashboardRenderer
         // codeon-core itself (this plugin) — always first, always installed.
         $rows[] = [
             'slug'      => 'codeon-core',
-            'name'      => __('CodeOn Georgian Locations', 'codeon-core'),
-            'tagline'   => __('Georgian addresses at WooCommerce checkout: region, municipality and settlement from all 4,394 settlements of Georgia. Also holds the CodeOn menu for the rest of the family.', 'codeon-core'),
-            'category'  => __('Free · Locations', 'codeon-core'),
+            'name'      => __('CodeOn Georgian Locations', 'codeon-georgian-locations'),
+            'tagline'   => __('Georgian addresses at WooCommerce checkout: region, municipality and settlement from all 4,394 settlements of Georgia. Also holds the CodeOn menu for the rest of the family.', 'codeon-georgian-locations'),
+            'category'  => __('Free · Locations', 'codeon-georgian-locations'),
             'url'       => 'https://codeon.ge/plugins/shipping/georgian-locations',
             'admin_url' => admin_url('admin.php?page=codeon-core'),
             'installed' => true,
@@ -533,14 +316,14 @@ final class DashboardRenderer
         // Slugs match each plugin's WordPress folder so the installed
         // detection still works against $installedSlugs.
         $fallback = [
-            ['fina-sync',                    __('Fina ↔ WooCommerce Sync', 'codeon-core'),  __('Sync', 'codeon-core'),       __('Keep WooCommerce products, prices and stock aligned with the Fina accounting system on a scheduled sync.', 'codeon-core'),                                              'https://codeon.ge/plugins/synchronization/fina'],
-            ['quickshipper-delivery',        __('QuickShipper Delivery', 'codeon-core'),    __('Shipping', 'codeon-core'),   __('Real-time WooCommerce shipping rates from QuickShipper couriers (Glovo, Wolt, Go Delivery, OnWay, Easy Way, Georgian Post, …).', 'codeon-core'),                'https://codeon.ge/plugins/shipping/quickshipper'],
-            ['codeon-tbc-card-payment',      __('TBC Card Payments', 'codeon-core'),        __('Payments', 'codeon-core'),   __('TBC Bank Card (TPay) gateway — Visa / Mastercard / Apple Pay / Google Pay, 3DS, pre-auth + capture, refunds.', 'codeon-core'),                                       'https://codeon.ge/plugins/payments/tbc-card'],
-            ['codeon-tbc-installments',      __('TBC Online Installments', 'codeon-core'),  __('Payments', 'codeon-core'),   __('TBC Bank installments gateway for WooCommerce.', 'codeon-core'),                                                                                                  'https://codeon.ge/plugins/payments/tbc-inst'],
-            ['codeon-bog-card-payment',      __('BOG Card Payments', 'codeon-core'),        __('Payments', 'codeon-core'),   __('Bank of Georgia Card (iPay) gateway — Card / Apple Pay / Google Pay / BOG P2P / MR / Gift Card via Business API v1.', 'codeon-core'),                              'https://codeon.ge/plugins/payments/bog-card'],
-            ['codeon-bog-installments',      __('BOG Installments', 'codeon-core'),         __('Payments', 'codeon-core'),   __('Bank of Georgia monthly-installments gateway for WooCommerce, with checkout estimator and reconcile sweep.', 'codeon-core'),                                      'https://codeon.ge/plugins/payments/bog-inst'],
-            ['codeon-flitt-payment',         __('Flitt Payments', 'codeon-core'),           __('Payments', 'codeon-core'),   __('Flitt (ex-Fondy) hosted-redirect card gateway with synchronous refunds and signed webhooks.', 'codeon-core'),                                                      'https://codeon.ge/plugins/payments/flitt'],
-            ['codeon-credo-installments',    __('Credo Installments', 'codeon-core'),       __('Payments', 'codeon-core'),   __('Credo Bank installments gateway for WooCommerce (polling-only, no webhook).', 'codeon-core'),                                                                     'https://codeon.ge/plugins/payments/credo-inst'],
+            ['fina-sync',                    __('Fina ↔ WooCommerce Sync', 'codeon-georgian-locations'),  __('Sync', 'codeon-georgian-locations'),       __('Keep WooCommerce products, prices and stock aligned with the Fina accounting system on a scheduled sync.', 'codeon-georgian-locations'),                                              'https://codeon.ge/plugins/synchronization/fina'],
+            ['quickshipper-delivery',        __('QuickShipper Delivery', 'codeon-georgian-locations'),    __('Shipping', 'codeon-georgian-locations'),   __('Real-time WooCommerce shipping rates from QuickShipper couriers (Glovo, Wolt, Go Delivery, OnWay, Easy Way, Georgian Post, …).', 'codeon-georgian-locations'),                'https://codeon.ge/plugins/shipping/quickshipper'],
+            ['codeon-tbc-card-payment',      __('TBC Card Payments', 'codeon-georgian-locations'),        __('Payments', 'codeon-georgian-locations'),   __('TBC Bank Card (TPay) gateway — Visa / Mastercard / Apple Pay / Google Pay, 3DS, pre-auth + capture, refunds.', 'codeon-georgian-locations'),                                       'https://codeon.ge/plugins/payments/tbc-card'],
+            ['codeon-tbc-installments',      __('TBC Online Installments', 'codeon-georgian-locations'),  __('Payments', 'codeon-georgian-locations'),   __('TBC Bank installments gateway for WooCommerce.', 'codeon-georgian-locations'),                                                                                                  'https://codeon.ge/plugins/payments/tbc-inst'],
+            ['codeon-bog-card-payment',      __('BOG Card Payments', 'codeon-georgian-locations'),        __('Payments', 'codeon-georgian-locations'),   __('Bank of Georgia Card (iPay) gateway — Card / Apple Pay / Google Pay / BOG P2P / MR / Gift Card via Business API v1.', 'codeon-georgian-locations'),                              'https://codeon.ge/plugins/payments/bog-card'],
+            ['codeon-bog-installments',      __('BOG Installments', 'codeon-georgian-locations'),         __('Payments', 'codeon-georgian-locations'),   __('Bank of Georgia monthly-installments gateway for WooCommerce, with checkout estimator and reconcile sweep.', 'codeon-georgian-locations'),                                      'https://codeon.ge/plugins/payments/bog-inst'],
+            ['codeon-flitt-payment',         __('Flitt Payments', 'codeon-georgian-locations'),           __('Payments', 'codeon-georgian-locations'),   __('Flitt (ex-Fondy) hosted-redirect card gateway with synchronous refunds and signed webhooks.', 'codeon-georgian-locations'),                                                      'https://codeon.ge/plugins/payments/flitt'],
+            ['codeon-credo-installments',    __('Credo Installments', 'codeon-georgian-locations'),       __('Payments', 'codeon-georgian-locations'),   __('Credo Bank installments gateway for WooCommerce (polling-only, no webhook).', 'codeon-georgian-locations'),                                                                     'https://codeon.ge/plugins/payments/credo-inst'],
         ];
 
         foreach ($fallback as [$slug, $name, $category, $tagline, $url]) {
@@ -614,9 +397,9 @@ final class DashboardRenderer
     private static function fieldModeLabel(string $mode): string
     {
         return match ($mode) {
-            FieldMode::DISABLED => __('Disabled', 'codeon-core'),
-            FieldMode::OPTIONAL => __('Optional', 'codeon-core'),
-            FieldMode::REQUIRED => __('Required', 'codeon-core'),
+            FieldMode::DISABLED => __('Disabled', 'codeon-georgian-locations'),
+            FieldMode::OPTIONAL => __('Optional', 'codeon-georgian-locations'),
+            FieldMode::REQUIRED => __('Required', 'codeon-georgian-locations'),
             default             => $mode,
         };
     }

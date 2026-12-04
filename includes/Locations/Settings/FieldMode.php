@@ -52,9 +52,9 @@ final class FieldMode
     public static function choices(): array
     {
         return [
-            self::DISABLED => __('Disabled — field not shown at checkout', 'codeon-core'),
-            self::OPTIONAL => __('Optional — shown, blank value allowed', 'codeon-core'),
-            self::REQUIRED => __('Required — shown, customer must fill it', 'codeon-core'),
+            self::DISABLED => __('Disabled — field not shown at checkout', 'codeon-georgian-locations'),
+            self::OPTIONAL => __('Optional — shown, blank value allowed', 'codeon-georgian-locations'),
+            self::REQUIRED => __('Required — shown, customer must fill it', 'codeon-georgian-locations'),
         ];
     }
 

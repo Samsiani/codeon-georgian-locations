@@ -3,12 +3,11 @@
     "description": "CodeOn Georgian Locations (free) — Georgian Region → Municipality → Settlement picker for WooCommerce checkout + owner of the CodeOn admin menu for the CodeOn plugin family.",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
-    "homepage": "https://wordpress.org/plugins/codeon-core/",
+    "homepage": "https://wordpress.org/plugins/codeon-georgian-locations/",
     "require": {
         "php": ">=8.1",
         "automattic/jetpack-autoloader": "^5.0",
-        "codeon/framework": "^0.3.16",
-        "yahnis-elsts/plugin-update-checker": "^5.5"
+        "codeon/framework": "^0.3.28"
     },
     "repositories": [
         {

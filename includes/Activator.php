@@ -53,11 +53,11 @@ final class Activator
             wp_die(
                 esc_html(sprintf(
                     /* translators: %1$s required PHP version, %2$s current version */
-                    __('CodeOn Georgian Locations requires PHP %1$s or newer. This server is running %2$s.', 'codeon-core'),
+                    __('CodeOn Georgian Locations requires PHP %1$s or newer. This server is running %2$s.', 'codeon-georgian-locations'),
                     CODEON_CORE_MIN_PHP,
                     PHP_VERSION
                 )),
-                esc_html__('Plugin activation failed', 'codeon-core'),
+                esc_html__('Plugin activation failed', 'codeon-georgian-locations'),
                 ['back_link' => true]
             );
         }

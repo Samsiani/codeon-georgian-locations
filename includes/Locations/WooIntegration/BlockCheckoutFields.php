@@ -112,7 +112,7 @@ final class BlockCheckoutFields
 
         woocommerce_register_additional_checkout_field([
             'id'         => self::FIELD_MUN,
-            'label'      => __('Municipality', 'codeon-core'),
+            'label'      => __('Municipality', 'codeon-georgian-locations'),
             'location'   => 'address',
             'type'       => 'select',
             'required'   => $munMode === FieldMode::REQUIRED,
@@ -134,7 +134,7 @@ final class BlockCheckoutFields
         if ($settleMode !== FieldMode::DISABLED) {
             woocommerce_register_additional_checkout_field([
                 'id'         => self::FIELD_SET,
-                'label'      => __('Settlement (city / town / village)', 'codeon-core'),
+                'label'      => __('Settlement (city / town / village)', 'codeon-georgian-locations'),
                 'location'   => 'address',
                 'type'       => 'text',
                 'required'   => $settleMode === FieldMode::REQUIRED,
@@ -154,7 +154,7 @@ final class BlockCheckoutFields
         if ($value === '') return null; // optionality handled by `required`
         if (Repository::instance()->municipality($value) === null) {
             return new \WP_Error('codeon_invalid_municipality',
-                __('Please pick a valid Georgian municipality.', 'codeon-core'));
+                __('Please pick a valid Georgian municipality.', 'codeon-georgian-locations'));
         }
         return null;
     }

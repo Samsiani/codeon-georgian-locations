@@ -1,0 +1,146 @@
+/* CodeOn Georgian Locations — Settings → Tbilisi tab. */
+
+/* Pre-paint hide of the conditional rows; admin-tbilisi.js reveals
+   the ones that should show. */
+tr[data-codeon-show="tbilisi_only_mode"],
+tr[data-codeon-show="tbilisi_scope"] { display: none; }
+
+/* Scoped Select2 styling — `containerCssClass` and
+   `dropdownCssClass` in the init below append these
+   classes to the rendered markup so these rules don't
+   bleed into other Select2 instances elsewhere on the
+   page. */
+
+.select2-container.codeon-tbilisi-picker {
+    width: 100% !important;
+    max-width: 820px;
+    min-width: 560px;
+}
+
+/* THE PICKER BOX. Two critical correctness rules vs the
+   previous attempts:
+     - `height: auto` (no fixed height) so the box grows
+       downward as pills wrap.
+     - `display: flex; flex-wrap: wrap` on the inner <ul>
+       (see below) — flex naturally contains its children's
+       height; float-based layouts collapse the parent. */
+.select2-container.codeon-tbilisi-picker .select2-selection--multiple {
+    min-height: 130px !important;
+    height: auto !important;
+    max-height: none !important;
+    border: 1px solid #d4d7de !important;
+    border-radius: 6px !important;
+    padding: 10px !important;
+    background: #f4f5f7 !important;
+    overflow: visible !important;
+    cursor: text !important;
+    box-sizing: border-box !important;
+}
+.select2-container.codeon-tbilisi-picker.select2-container--focus .select2-selection--multiple {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.14) !important;
+}
+
+/* THE INNER <ul> — flexbox with wrap. Pills are flex items
+   that wrap to subsequent rows; the search row sets
+   flex-basis 100% so it forces itself to its own line. */
+.select2-container.codeon-tbilisi-picker .select2-selection__rendered {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
+    line-height: 1.4 !important;
+}
+
+/* Pills — content-sized flex items. `float: none` is
+   critical: Select2's default CSS sets float:left which
+   breaks flex layout. */
+.select2-container.codeon-tbilisi-picker .select2-selection__choice {
+    background: #fff !important;
+    border: 1px solid #d4d7de !important;
+    color: #0b0f19 !important;
+    padding: 4px 10px !important;
+    font-size: 13px !important;
+    border-radius: 4px !important;
+    margin: 0 !important;
+    line-height: 1.4 !important;
+    float: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+}
+.select2-container.codeon-tbilisi-picker .select2-selection__choice__remove {
+    color: #4b5363 !important;
+    font-size: 16px !important;
+    margin-right: 6px !important;
+    font-weight: 700 !important;
+}
+/* Neutralise the Select2 default theme's choice rules
+   (Select2 v4.1.0-rc.0 puts a 1px right-border on the
+   remove × and only 5px padding-left on the pill). */
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+    border-right: 0 !important;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    padding-left: 20px !important;
+}
+
+/* THE SEARCH ROW — full-width flex item, breaks to its
+   own line. Visible white background + dark text + border
+   so typed text is unambiguously visible regardless of
+   what's already picked. */
+.select2-container.codeon-tbilisi-picker .select2-search--inline {
+    flex: 1 0 100% !important;
+    width: 100% !important;
+    float: none !important;
+    margin: 4px 0 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+.select2-container.codeon-tbilisi-picker .select2-search--inline .select2-search__field {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    min-height: 40px !important;
+    font-size: 14px !important;
+    color: #0b0f19 !important;
+    background: #fff !important;
+    border: 1px solid #d4d7de !important;
+    border-radius: 4px !important;
+    padding: 9px 12px !important;
+    margin: 0 !important;
+    line-height: 1.4 !important;
+    display: block !important;
+    /* Defeat Select2's inline width-resizing JS that sets
+       element.style.width based on typed content. */
+    font-family: inherit !important;
+}
+.select2-container.codeon-tbilisi-picker .select2-search--inline .select2-search__field:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.18) !important;
+    outline: none !important;
+}
+.select2-container.codeon-tbilisi-picker .select2-search__field::placeholder {
+    color: #9aa0ab !important;
+}
+
+/* Dropdown of search results — z-index high enough to clear
+   sticky admin bars / other floating elements. */
+.select2-dropdown.codeon-tbilisi-picker-dropdown {
+    border-color: #d4d7de !important;
+    box-shadow: 0 8px 24px rgba(15,23,42,0.12) !important;
+    min-width: 480px !important;
+    z-index: 999999 !important;
+}
+.select2-dropdown.codeon-tbilisi-picker-dropdown .select2-results__option {
+    padding: 8px 12px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+.select2-dropdown.codeon-tbilisi-picker-dropdown .select2-results__option--highlighted {
+    background: #2563eb !important;
+    color: #fff !important;
+}
