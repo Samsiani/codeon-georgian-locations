@@ -3,7 +3,7 @@
  * Plugin Name:       CodeOn Georgian Locations
  * Plugin URI:        https://wordpress.org/plugins/codeon-core/
  * Description:       Georgian addresses at WooCommerce checkout — a Region → Municipality → Settlement picker with all 4,394 settlements of Georgia, in place of the free-text City field. Free. Also adds the CodeOn menu that the CodeOn plugins share.
- * Version:           0.4.1
+ * Version:           0.4.2
  * Requires at least: 6.2
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
@@ -31,7 +31,7 @@ if (defined('CODEON_CORE_VERSION')) {
     return;
 }
 
-define('CODEON_CORE_VERSION', '0.4.1');
+define('CODEON_CORE_VERSION', '0.4.2');
 define('CODEON_CORE_FILE', __FILE__);
 define('CODEON_CORE_PATH', plugin_dir_path(__FILE__));
 define('CODEON_CORE_URL', plugin_dir_url(__FILE__));
@@ -149,6 +149,55 @@ add_action('before_woocommerce_init', static function (): void {
 add_action('plugins_loaded', static function (): void {
     \CodeOn\Core\Plugin::instance()->boot();
 }, 5);
+
+// 0.4.2 — the plugin moved to WordPress.org (folder codeon-georgian-locations).
+// This GitHub copy (folder codeon-core) gets no further updates, so ask the
+// admin to switch. "Switch now" installs nothing by itself: it deactivates
+// this copy and activates the WordPress.org copy once that is installed.
+const CODEON_CORE_WPORG_SLUG = 'codeon-georgian-locations';
+const CODEON_CORE_WPORG_FILE = 'codeon-georgian-locations/codeon-georgian-locations.php';
+
+add_action('admin_notices', static function (): void {
+    if (!current_user_can('install_plugins') || !current_user_can('activate_plugins')) {
+        return;
+    }
+    $installed = is_file(WP_PLUGIN_DIR . '/' . CODEON_CORE_WPORG_FILE);
+    if ($installed) {
+        $url   = wp_nonce_url(admin_url('admin-post.php?action=codeon_core_switch_to_wporg'), 'codeon_core_switch_to_wporg');
+        $label = __('Switch now', 'codeon-core');
+        $text  = __('CodeOn Georgian Locations now updates from WordPress.org, and the WordPress.org copy is installed. Switch to it: this deactivates this old copy and activates the new one. Your settings stay. Afterwards, delete the old copy from Plugins.', 'codeon-core');
+    } else {
+        $url   = wp_nonce_url(self_admin_url('update.php?action=install-plugin&plugin=' . CODEON_CORE_WPORG_SLUG), 'install-plugin_' . CODEON_CORE_WPORG_SLUG);
+        $label = __('Install from WordPress.org', 'codeon-core');
+        $text  = __('CodeOn Georgian Locations now updates from WordPress.org. This copy gets no more updates. Install the WordPress.org copy, then come back here and switch to it. Your settings stay.', 'codeon-core');
+    }
+    printf(
+        '<div class="notice notice-warning"><p>%s</p><p><a class="button button-primary" href="%s">%s</a></p></div>',
+        esc_html($text),
+        esc_url($url),
+        esc_html($label)
+    );
+});
+
+add_action('admin_post_codeon_core_switch_to_wporg', static function (): void {
+    if (!current_user_can('activate_plugins')) {
+        wp_die(esc_html__('You do not have permission to do this.', 'codeon-core'));
+    }
+    check_admin_referer('codeon_core_switch_to_wporg');
+    if (!is_file(WP_PLUGIN_DIR . '/' . CODEON_CORE_WPORG_FILE)) {
+        wp_safe_redirect(admin_url('plugins.php'));
+        exit;
+    }
+    deactivate_plugins(CODEON_CORE_BASENAME);
+    $result = activate_plugin(CODEON_CORE_WPORG_FILE);
+    if (is_wp_error($result)) {
+        // Put this copy back so the site keeps working.
+        activate_plugin(CODEON_CORE_BASENAME);
+        wp_die(esc_html($result->get_error_message()), '', ['back_link' => true]);
+    }
+    wp_safe_redirect(admin_url('plugins.php?plugin_status=inactive'));
+    exit;
+});
 
 // Friendly notice when WooCommerce is missing.
 add_action('admin_notices', static function (): void {

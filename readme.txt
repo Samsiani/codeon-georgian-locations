@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 6.9
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 0.4.1
+Stable tag: 0.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -71,6 +71,9 @@ Yes — Abkhazia and the Tskhinvali region are in the dataset but **hidden by de
 3. CodeOn hub menu with installed plugins listed underneath.
 
 == Changelog ==
+
+= 0.4.2 =
+* CodeOn Georgian Locations moved to WordPress.org (https://wordpress.org/plugins/codeon-georgian-locations/). This is the last update of this copy. A notice installs the WordPress.org copy and switches to it in two clicks; your settings stay.
 
 = 0.4.1 — 2026-11-24 =
 * CodeOn → Extensions: free CodeOn plugins have their own "Free plugins" section. "Install free" installs one in a click, no license key needed.
