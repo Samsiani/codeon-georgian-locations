@@ -58,10 +58,13 @@ final class Transliterator
         }
         $table = $simplified ? self::SIMPLIFIED : self::CANONICAL;
         $latin = strtr($georgian, $table);
-        // Capitalize first letter — matches "Kondoli", not "kondoli".
-        if ($latin !== '') {
-            $latin = mb_strtoupper(mb_substr($latin, 0, 1)) . mb_substr($latin, 1);
-        }
+        // Capitalize the first letter, and the first letter of a
+        // bracketed note: "Zeni (Sajijaos temi)", not "zeni (sajijaos temi)".
+        $latin = (string) preg_replace_callback(
+            '/(^|\()(\p{Ll})/u',
+            static fn (array $m): string => $m[1] . mb_strtoupper($m[2]),
+            $latin
+        );
         return self::$cache[$cacheKey] = $latin;
     }
 

@@ -39,7 +39,11 @@
     const cache = new Map();
     async function fetchJson(path) {
         if (cache.has(path)) return cache.get(path);
-        const resp = await fetch(cfg.restUrl + path, { headers: { 'Accept': 'application/json' } });
+        let url = cfg.restUrl + path;
+        if (cfg.dataVersion) {
+            url += (url.indexOf('?') === -1 ? '?' : '&') + 'v=' + encodeURIComponent(cfg.dataVersion);
+        }
+        const resp = await fetch(url, { headers: { 'Accept': 'application/json' } });
         if (!resp.ok) throw new Error('HTTP ' + resp.status);
         const data = await resp.json();
         cache.set(path, data);

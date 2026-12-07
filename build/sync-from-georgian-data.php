@@ -2,7 +2,7 @@
 /**
  * Bundle generator for the Georgian locations dataset.
  *
- * Reads the canonical hierarchy.json from /Users/george/Documents/georgian-data/
+ * Reads the canonical hierarchy.json from /Users/george/Work/Projects/georgian-data/
  * and writes two artifacts inside the plugin:
  *
  *   data/locations.php       — pure PHP literal returning the nested array.
@@ -19,7 +19,7 @@
 
 declare(strict_types=1);
 
-const SOURCE = '/Users/george/Documents/georgian-data/output/hierarchy.json';
+const SOURCE = '/Users/george/Work/Projects/georgian-data/output/hierarchy.json';
 const OUT_PHP  = __DIR__ . '/../data/locations.php';
 const OUT_JSON = __DIR__ . '/../data/locations.min.json';
 
@@ -41,6 +41,41 @@ const WC_STATE_CODES = [
     'shida-kartli'                  => 'SK',
     'tskhinvali-region'             => 'TS',
 ];
+
+/**
+ * ka.wikipedia titles carry a bracketed note when a name is shared:
+ * "კოდალო (თელავის მუნიციპალიტეტი)", "კლდეკარი (სოფელი)". Inside a
+ * municipality the note is redundant when it names that municipality
+ * or just says "village", and transliterated it reads as lowercase
+ * noise. Drop those notes unless another settlement of the same
+ * municipality would then have the same name. Notes that tell two
+ * villages apart ("ზენი (საჯიჯაოს თემი)") stay.
+ *
+ * @param list<array<string,mixed>> $settlements
+ * @return list<string> cleaned name_ka, same order as $settlements
+ */
+function clean_settlement_names(array $settlements, string $municipalityName): array
+{
+    $names = [];
+    foreach ($settlements as $s) {
+        $names[] = (string) $s['name_ka'];
+    }
+    $taken = array_count_values($names);
+    foreach ($names as $i => $name) {
+        if (!preg_match('/^(.+?) \((.+)\)$/u', $name, $m)) {
+            continue;
+        }
+        if ($m[2] !== $municipalityName && $m[2] !== 'სოფელი') {
+            continue;
+        }
+        if (isset($taken[$m[1]])) {
+            continue;
+        }
+        $names[$i] = $m[1];
+        $taken[$m[1]] = 1;
+    }
+    return $names;
+}
 
 function fail(string $message): never
 {
@@ -74,11 +109,12 @@ foreach ($src as $region) {
     foreach ($region['municipalities'] as $mun) {
         $totalMuns++;
         $settlementsOut = [];
-        foreach ($mun['settlements'] as $s) {
+        $cleanNames     = clean_settlement_names($mun['settlements'], (string) $mun['name_ka']);
+        foreach ($mun['settlements'] as $i => $s) {
             $totalSettlements++;
             $settlementsOut[] = [
                 'id'              => (int) $s['id'],
-                'name_ka'         => (string) $s['name_ka'],
+                'name_ka'         => $cleanNames[$i],
                 'type'            => (string) $s['type'],
                 'is_admin_center' => (bool) $s['is_admin_center'],
             ];
@@ -107,7 +143,7 @@ foreach ($src as $region) {
 
 $bundle = [
     '_meta' => [
-        'version'          => '0.1.0',
+        'version'          => '0.2.0',
         'built_at'         => gmdate('c'),
         'source'           => 'ka.wikipedia.org',
         'region_count'     => count($regionsOut),
@@ -125,7 +161,7 @@ $phpHeader = <<<PHP
  * AUTO-GENERATED. Do not edit by hand.
  * Regenerate with: php build/sync-from-georgian-data.php
  *
- * Source: /Users/george/Documents/georgian-data/output/hierarchy.json
+ * Source: ka.wikipedia.org
  * Built:  {$bundle['_meta']['built_at']}
  *
  * @package CodeOn\\Core

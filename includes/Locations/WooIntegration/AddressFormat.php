@@ -12,6 +12,8 @@ declare(strict_types=1);
 
 namespace CodeOn\Core\Locations\WooIntegration;
 
+use CodeOn\Core\Locations\Data\Repository;
+
 defined('ABSPATH') || exit;
 
 final class AddressFormat
@@ -50,8 +52,35 @@ final class AddressFormat
     public function replacements(array $replacements, array $args): array
     {
         $munLabel = isset($args['municipality_label']) ? (string) $args['municipality_label'] : '';
+
+        // Tbilisi is a settlement, a municipality and a region at once;
+        // Batumi, Kutaisi, Rustavi and Poti are their own municipality.
+        // Print each name once: "თბილისი (Tbilisi)", not
+        // "თბილისი, თბილისი, თბილისი (Tbilisi)".
+        if (($args['country'] ?? '') === 'GE') {
+            $city        = self::normalize((string) ($args['city'] ?? ''));
+            $municipality = self::normalize($munLabel);
+            $region      = Repository::instance()->regionByWcCode((string) ($args['state'] ?? ''));
+            $regionNames = $region === null
+                ? []
+                : [self::normalize((string) $region['name_ka']), self::normalize((string) $region['name_en'])];
+
+            if ($municipality !== '' && ($municipality === $city || in_array($municipality, $regionNames, true))) {
+                $munLabel = '';
+            }
+            if ($city !== '' && in_array($city, $regionNames, true)) {
+                $replacements['{city}']       = '';
+                $replacements['{city_upper}'] = '';
+            }
+        }
+
         $replacements['{municipality_label}'] = $munLabel;
         return $replacements;
+    }
+
+    private static function normalize(string $name): string
+    {
+        return mb_strtolower(trim($name));
     }
 
     /**

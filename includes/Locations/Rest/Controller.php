@@ -165,11 +165,13 @@ final class Controller
 
         $out = [];
         foreach ($hits as $s) {
+            $mun   = $repo->municipality((string) $s['municipality_id']);
             $out[] = [
                 'id'              => (int) $s['id'],
                 'name'            => $fmt->label($s),
                 'name_ka'         => $s['name_ka'],
                 'type'            => $s['type'],
+                'municipality'    => $mun === null ? '' : $fmt->label($mun),
                 'municipality_id' => $s['municipality_id'],
                 'region_id'       => $s['region_id'],
             ];

@@ -110,15 +110,13 @@
                 processResults: function (data) {
                     return {
                         results: (data || []).map(function (row) {
-                            // The dataset's name_ka already
-                            // appends the muni in parens for
-                            // settlements that need
-                            // disambiguation (ka.wikipedia
-                            // convention), so row.name is
-                            // already self-contained — no
-                            // need to append region/muni
-                            // slugs again.
-                            return { id: row.id, text: row.name };
+                            // Many villages share a name, so
+                            // show the municipality too, as
+                            // the pre-rendered options do.
+                            return {
+                                id: row.id,
+                                text: row.municipality ? row.name + ' — ' + row.municipality : row.name,
+                            };
                         }),
                     };
                 },

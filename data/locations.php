@@ -4,7 +4,7 @@
  * Regenerate with: php build/sync-from-georgian-data.php
  *
  * Source: ka.wikipedia.org
- * Built:  2026-04-25T14:51:34+00:00
+ * Built:  2026-12-07T21:24:24+00:00
  *
  * @package CodeOn\Core
  */
@@ -12,8 +12,8 @@
 return array (
   '_meta' => 
   array (
-    'version' => '0.1.0',
-    'built_at' => '2026-04-25T14:51:34+00:00',
+    'version' => '0.2.0',
+    'built_at' => '2026-12-07T21:24:24+00:00',
     'source' => 'ka.wikipedia.org',
     'region_count' => 13,
     'municipality_count' => 77,
@@ -124,7 +124,7 @@ return array (
             4 => 
             array (
               'id' => 81,
-              'name_ka' => 'არასაძიხი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'არასაძიხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -166,7 +166,7 @@ return array (
             10 => 
             array (
               'id' => 87,
-              'name_ka' => 'ბზიფი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ბზიფი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -201,56 +201,56 @@ return array (
             15 => 
             array (
               'id' => 92,
-              'name_ka' => 'ვაკე (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             16 => 
             array (
               'id' => 93,
-              'name_ka' => 'ვაშლოვანი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაშლოვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             17 => 
             array (
               'id' => 94,
-              'name_ka' => 'ველი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ველი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             18 => 
             array (
               'id' => 95,
-              'name_ka' => 'ზეგანი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ზეგანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             19 => 
             array (
               'id' => 96,
-              'name_ka' => 'ზემო ხევი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ზემო ხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             20 => 
             array (
               'id' => 97,
-              'name_ka' => 'იმერხევი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'იმერხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             21 => 
             array (
               'id' => 98,
-              'name_ka' => 'იფნარი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'იფნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             22 => 
             array (
               'id' => 99,
-              'name_ka' => 'კლდეკარი (სოფელი)',
+              'name_ka' => 'კლდეკარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -285,7 +285,7 @@ return array (
             27 => 
             array (
               'id' => 104,
-              'name_ka' => 'მეხადირი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'მეხადირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -299,7 +299,7 @@ return array (
             29 => 
             array (
               'id' => 106,
-              'name_ka' => 'მუხნარი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'მუხნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -313,7 +313,7 @@ return array (
             31 => 
             array (
               'id' => 108,
-              'name_ka' => 'ოტრადნოე (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ოტრადნოე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -334,7 +334,7 @@ return array (
             34 => 
             array (
               'id' => 111,
-              'name_ka' => 'სალხინო (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'სალხინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -355,7 +355,7 @@ return array (
             37 => 
             array (
               'id' => 114,
-              'name_ka' => 'ჩანჩქერი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩანჩქერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -369,7 +369,7 @@ return array (
             39 => 
             array (
               'id' => 116,
-              'name_ka' => 'ცოდნისკარი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ცოდნისკარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -383,7 +383,7 @@ return array (
             41 => 
             array (
               'id' => 118,
-              'name_ka' => 'წაბლიანი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'წაბლიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -404,7 +404,7 @@ return array (
             44 => 
             array (
               'id' => 121,
-              'name_ka' => 'ხეივანი (გაგრის მუნიციპალიტეტი)',
+              'name_ka' => 'ხეივანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -437,7 +437,7 @@ return array (
             1 => 
             array (
               'id' => 123,
-              'name_ka' => 'აგვავერა (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'აგვავერა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -451,7 +451,7 @@ return array (
             3 => 
             array (
               'id' => 125,
-              'name_ka' => 'ანარია (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ანარია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -465,7 +465,7 @@ return array (
             5 => 
             array (
               'id' => 127,
-              'name_ka' => 'ბედია (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ბედია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -486,14 +486,14 @@ return array (
             8 => 
             array (
               'id' => 130,
-              'name_ka' => 'გაგიდა (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'გაგიდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             9 => 
             array (
               'id' => 131,
-              'name_ka' => 'განახლება (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'განახლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -514,14 +514,14 @@ return array (
             12 => 
             array (
               'id' => 134,
-              'name_ka' => 'დიხაზურგა (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'დიხაზურგა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             13 => 
             array (
               'id' => 135,
-              'name_ka' => 'ეწერი (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -619,7 +619,7 @@ return array (
             27 => 
             array (
               'id' => 149,
-              'name_ka' => 'ლეკუხონა (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ლეკუხონა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -668,21 +668,21 @@ return array (
             34 => 
             array (
               'id' => 156,
-              'name_ka' => 'მზიური (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'მზიური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             35 => 
             array (
               'id' => 157,
-              'name_ka' => 'მუხური (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'მუხური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             36 => 
             array (
               'id' => 158,
-              'name_ka' => 'ნაბაკევი (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაბაკევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -696,7 +696,7 @@ return array (
             38 => 
             array (
               'id' => 160,
-              'name_ka' => 'ნაჭკადუ (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაჭკადუ',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -731,7 +731,7 @@ return array (
             43 => 
             array (
               'id' => 165,
-              'name_ka' => 'ოქუმი (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ოქუმი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -759,7 +759,7 @@ return array (
             47 => 
             array (
               'id' => 169,
-              'name_ka' => 'პატრახუწა (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'პატრახუწა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -801,7 +801,7 @@ return array (
             53 => 
             array (
               'id' => 175,
-              'name_ka' => 'რამი (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'რამი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -815,7 +815,7 @@ return array (
             55 => 
             array (
               'id' => 177,
-              'name_ka' => 'რეჩხი (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'რეჩხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -857,7 +857,7 @@ return array (
             61 => 
             array (
               'id' => 183,
-              'name_ka' => 'სალხინო (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'სალხინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -934,7 +934,7 @@ return array (
             72 => 
             array (
               'id' => 194,
-              'name_ka' => 'ფიჩორი (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ფიჩორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1074,7 +1074,7 @@ return array (
             92 => 
             array (
               'id' => 214,
-              'name_ka' => 'ხუმუშქური (გალის მუნიციპალიტეტი)',
+              'name_ka' => 'ხუმუშქური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1142,7 +1142,7 @@ return array (
             7 => 
             array (
               'id' => 221,
-              'name_ka' => 'აგარაკი (გუდაუთის მუნიციპალიტეტი)',
+              'name_ka' => 'აგარაკი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1366,7 +1366,7 @@ return array (
             39 => 
             array (
               'id' => 253,
-              'name_ka' => 'აჭანდარა (გუდაუთის მუნიციპალიტეტი)',
+              'name_ka' => 'აჭანდარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1380,7 +1380,7 @@ return array (
             41 => 
             array (
               'id' => 255,
-              'name_ka' => 'ახალსოფელი (გუდაუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1394,7 +1394,7 @@ return array (
             43 => 
             array (
               'id' => 257,
-              'name_ka' => 'ახუწა (გუდაუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახუწა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1646,7 +1646,7 @@ return array (
             79 => 
             array (
               'id' => 293,
-              'name_ka' => 'ოქტომბერი (გუდაუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ოქტომბერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1758,7 +1758,7 @@ return array (
             95 => 
             array (
               'id' => 309,
-              'name_ka' => 'ციტრუსოვანი (გუდაუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ციტრუსოვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1828,7 +1828,7 @@ return array (
             105 => 
             array (
               'id' => 319,
-              'name_ka' => 'ხეცკვარა (გუდაუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ხეცკვარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1924,14 +1924,14 @@ return array (
             7 => 
             array (
               'id' => 330,
-              'name_ka' => 'ამზარა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ამზარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             8 => 
             array (
               'id' => 331,
-              'name_ka' => 'ამტყელი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ამტყელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1952,7 +1952,7 @@ return array (
             11 => 
             array (
               'id' => 334,
-              'name_ka' => 'აჭანდარა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'აჭანდარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1966,7 +1966,7 @@ return array (
             13 => 
             array (
               'id' => 336,
-              'name_ka' => 'ბაღმარანი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაღმარანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -1980,7 +1980,7 @@ return array (
             15 => 
             array (
               'id' => 338,
-              'name_ka' => 'განახლება (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'განახლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2022,21 +2022,21 @@ return array (
             21 => 
             array (
               'id' => 344,
-              'name_ka' => 'ველი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ველი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             22 => 
             array (
               'id' => 345,
-              'name_ka' => 'ვლადიმიროვკა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ვლადიმიროვკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             23 => 
             array (
               'id' => 346,
-              'name_ka' => 'ზეგანი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ზეგანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2085,7 +2085,7 @@ return array (
             30 => 
             array (
               'id' => 353,
-              'name_ka' => 'ზენობანი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ზენობანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2099,7 +2099,7 @@ return array (
             32 => 
             array (
               'id' => 355,
-              'name_ka' => 'კადარი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'კადარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2127,7 +2127,7 @@ return array (
             36 => 
             array (
               'id' => 359,
-              'name_ka' => 'კირნათი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'კირნათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2141,7 +2141,7 @@ return array (
             38 => 
             array (
               'id' => 361,
-              'name_ka' => 'მარანი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'მარანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2155,7 +2155,7 @@ return array (
             40 => 
             array (
               'id' => 363,
-              'name_ka' => 'მაჭარა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'მაჭარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2204,14 +2204,14 @@ return array (
             47 => 
             array (
               'id' => 370,
-              'name_ka' => 'ნაა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             48 => 
             array (
               'id' => 371,
-              'name_ka' => 'ოქტომბერი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ოქტომბერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2225,7 +2225,7 @@ return array (
             50 => 
             array (
               'id' => 373,
-              'name_ka' => 'პანტა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'პანტა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2295,7 +2295,7 @@ return array (
             60 => 
             array (
               'id' => 383,
-              'name_ka' => 'ქვენობანი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვენობანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2337,7 +2337,7 @@ return array (
             66 => 
             array (
               'id' => 389,
-              'name_ka' => 'შუამთა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'შუამთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2358,7 +2358,7 @@ return array (
             69 => 
             array (
               'id' => 392,
-              'name_ka' => 'წებელდა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'წებელდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2372,7 +2372,7 @@ return array (
             71 => 
             array (
               'id' => 394,
-              'name_ka' => 'ჭალა (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2400,7 +2400,7 @@ return array (
             75 => 
             array (
               'id' => 398,
-              'name_ka' => 'ჯამპალი (გულრიფშის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯამპალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2454,7 +2454,7 @@ return array (
             5 => 
             array (
               'id' => 403,
-              'name_ka' => 'აგვავერა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'აგვავერა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2482,7 +2482,7 @@ return array (
             9 => 
             array (
               'id' => 407,
-              'name_ka' => 'აიმარა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'აიმარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2538,7 +2538,7 @@ return array (
             17 => 
             array (
               'id' => 415,
-              'name_ka' => 'არასაძიხი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'არასაძიხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2580,7 +2580,7 @@ return array (
             23 => 
             array (
               'id' => 421,
-              'name_ka' => 'აძიბჟარა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'აძიბჟარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2608,7 +2608,7 @@ return array (
             27 => 
             array (
               'id' => 425,
-              'name_ka' => 'ახალდაბა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალდაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2762,7 +2762,7 @@ return array (
             49 => 
             array (
               'id' => 447,
-              'name_ka' => 'დღამში (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'დღამში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2776,21 +2776,21 @@ return array (
             51 => 
             array (
               'id' => 449,
-              'name_ka' => 'ზეგანი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ზეგანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             52 => 
             array (
               'id' => 450,
-              'name_ka' => 'ზენი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ზენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             53 => 
             array (
               'id' => 451,
-              'name_ka' => 'თოუმიში (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'თოუმიში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2916,21 +2916,21 @@ return array (
             71 => 
             array (
               'id' => 469,
-              'name_ka' => 'მოქვი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'მოქვი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             72 => 
             array (
               'id' => 470,
-              'name_ka' => 'მრამბა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'მრამბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             73 => 
             array (
               'id' => 471,
-              'name_ka' => 'ნაა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -2993,14 +2993,14 @@ return array (
             82 => 
             array (
               'id' => 480,
-              'name_ka' => 'ოხურეი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ოხურეი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             83 => 
             array (
               'id' => 481,
-              'name_ka' => 'პატრახუწა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'პატრახუწა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3021,7 +3021,7 @@ return array (
             86 => 
             array (
               'id' => 484,
-              'name_ka' => 'რეკა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'რეკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3035,7 +3035,7 @@ return array (
             88 => 
             array (
               'id' => 486,
-              'name_ka' => 'საჩინო (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'საჩინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3063,7 +3063,7 @@ return array (
             92 => 
             array (
               'id' => 490,
-              'name_ka' => 'ურთა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ურთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3098,7 +3098,7 @@ return array (
             97 => 
             array (
               'id' => 495,
-              'name_ka' => 'ქვალონი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვალონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3126,14 +3126,14 @@ return array (
             101 => 
             array (
               'id' => 499,
-              'name_ka' => 'ცაგერა (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ცაგერა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             102 => 
             array (
               'id' => 500,
-              'name_ka' => 'ცხენისწყალი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'ცხენისწყალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3147,7 +3147,7 @@ return array (
             104 => 
             array (
               'id' => 502,
-              'name_ka' => 'წყურგილი (ოჩამჩირის მუნიციპალიტეტი)',
+              'name_ka' => 'წყურგილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3329,7 +3329,7 @@ return array (
             6 => 
             array (
               'id' => 518,
-              'name_ka' => 'ბალაძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ბალაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3343,7 +3343,7 @@ return array (
             8 => 
             array (
               'id' => 520,
-              'name_ka' => 'გეგელიძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'გეგელიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3357,14 +3357,14 @@ return array (
             10 => 
             array (
               'id' => 522,
-              'name_ka' => 'გოგიაშვილები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'გოგიაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             11 => 
             array (
               'id' => 523,
-              'name_ka' => 'გოგინიძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'გოგინიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3378,7 +3378,7 @@ return array (
             13 => 
             array (
               'id' => 525,
-              'name_ka' => 'გუნდაური (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'გუნდაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3448,7 +3448,7 @@ return array (
             23 => 
             array (
               'id' => 535,
-              'name_ka' => 'ზვარე (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ზვარე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3462,7 +3462,7 @@ return array (
             25 => 
             array (
               'id' => 537,
-              'name_ka' => 'ინაშარიძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ინაშარიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3511,7 +3511,7 @@ return array (
             32 => 
             array (
               'id' => 544,
-              'name_ka' => 'მერისი (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'მერისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3525,14 +3525,14 @@ return array (
             34 => 
             array (
               'id' => 546,
-              'name_ka' => 'მილისი (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'მილისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             35 => 
             array (
               'id' => 547,
-              'name_ka' => 'მოსიაშვილები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'მოსიაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3546,7 +3546,7 @@ return array (
             37 => 
             array (
               'id' => 549,
-              'name_ka' => 'ნამონასტრევი (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ნამონასტრევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3560,14 +3560,14 @@ return array (
             39 => 
             array (
               'id' => 551,
-              'name_ka' => 'ოქტომბერი (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ოქტომბერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             40 => 
             array (
               'id' => 552,
-              'name_ka' => 'პირველი მაისი (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'პირველი მაისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3588,21 +3588,21 @@ return array (
             43 => 
             array (
               'id' => 555,
-              'name_ka' => 'სირაბიძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'სირაბიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             44 => 
             array (
               'id' => 556,
-              'name_ka' => 'სიხალიძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'სიხალიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             45 => 
             array (
               'id' => 557,
-              'name_ka' => 'ტაკიძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ტაკიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3665,7 +3665,7 @@ return array (
             54 => 
             array (
               'id' => 566,
-              'name_ka' => 'ჩეტკიძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩეტკიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3707,7 +3707,7 @@ return array (
             60 => 
             array (
               'id' => 572,
-              'name_ka' => 'ჭინკაძეები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭინკაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3728,7 +3728,7 @@ return array (
             63 => 
             array (
               'id' => 575,
-              'name_ka' => 'ჯალაბაშვილები (ქედის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯალაბაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3761,7 +3761,7 @@ return array (
             2 => 
             array (
               'id' => 577,
-              'name_ka' => 'აჭი (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'აჭი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3782,14 +3782,14 @@ return array (
             5 => 
             array (
               'id' => 580,
-              'name_ka' => 'ბუკნარი (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბუკნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 581,
-              'name_ka' => 'გვარა (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'გვარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3803,7 +3803,7 @@ return array (
             8 => 
             array (
               'id' => 583,
-              'name_ka' => 'გორგაძეები (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'გორგაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3817,14 +3817,14 @@ return array (
             10 => 
             array (
               'id' => 585,
-              'name_ka' => 'დიდვაკე (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'დიდვაკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             11 => 
             array (
               'id' => 586,
-              'name_ka' => 'ვარჯანაული (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარჯანაული',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3873,7 +3873,7 @@ return array (
             18 => 
             array (
               'id' => 593,
-              'name_ka' => 'კვირიკე (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'კვირიკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3894,7 +3894,7 @@ return array (
             21 => 
             array (
               'id' => 596,
-              'name_ka' => 'ლეღვა (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ლეღვა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3908,7 +3908,7 @@ return array (
             23 => 
             array (
               'id' => 598,
-              'name_ka' => 'ნაკაიძეები (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაკაიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3929,7 +3929,7 @@ return array (
             26 => 
             array (
               'id' => 601,
-              'name_ka' => 'საჩინო (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'საჩინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3964,7 +3964,7 @@ return array (
             31 => 
             array (
               'id' => 606,
-              'name_ka' => 'ქაქუთი (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ქაქუთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -3999,7 +3999,7 @@ return array (
             36 => 
             array (
               'id' => 611,
-              'name_ka' => 'ქვედა სამება (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვედა სამება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4034,7 +4034,7 @@ return array (
             41 => 
             array (
               'id' => 616,
-              'name_ka' => 'ციხისძირი (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4055,7 +4055,7 @@ return array (
             44 => 
             array (
               'id' => 619,
-              'name_ka' => 'ჭახათი (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭახათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4069,7 +4069,7 @@ return array (
             46 => 
             array (
               'id' => 621,
-              'name_ka' => 'ხინოწმინდა (ქობულეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ხინოწმინდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4109,7 +4109,7 @@ return array (
             1 => 
             array (
               'id' => 624,
-              'name_ka' => 'ახალდაბა (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალდაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4123,14 +4123,14 @@ return array (
             3 => 
             array (
               'id' => 626,
-              'name_ka' => 'ბესელაშვილები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ბესელაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 627,
-              'name_ka' => 'ბრილი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ბრილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4144,7 +4144,7 @@ return array (
             6 => 
             array (
               'id' => 629,
-              'name_ka' => 'გოგაძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'გოგაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4165,14 +4165,14 @@ return array (
             9 => 
             array (
               'id' => 632,
-              'name_ka' => 'გორი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'გორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             10 => 
             array (
               'id' => 633,
-              'name_ka' => 'გუნდაური (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'გუნდაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4186,7 +4186,7 @@ return array (
             12 => 
             array (
               'id' => 635,
-              'name_ka' => 'დარჩიძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'დარჩიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4200,14 +4200,14 @@ return array (
             14 => 
             array (
               'id' => 637,
-              'name_ka' => 'ვანი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             15 => 
             array (
               'id' => 638,
-              'name_ka' => 'ვარჯანაული (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარჯანაული',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4228,14 +4228,14 @@ return array (
             18 => 
             array (
               'id' => 641,
-              'name_ka' => 'ზემო ხევი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ზემო ხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             19 => 
             array (
               'id' => 642,
-              'name_ka' => 'თერნალი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'თერნალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4263,7 +4263,7 @@ return array (
             23 => 
             array (
               'id' => 646,
-              'name_ka' => 'კვიახიძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'კვიახიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4277,7 +4277,7 @@ return array (
             25 => 
             array (
               'id' => 648,
-              'name_ka' => 'კლდისუბანი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'კლდისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4312,7 +4312,7 @@ return array (
             30 => 
             array (
               'id' => 653,
-              'name_ka' => 'მახალაკიძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'მახალაკიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4340,7 +4340,7 @@ return array (
             34 => 
             array (
               'id' => 657,
-              'name_ka' => 'ნაღვარევი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაღვარევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4375,7 +4375,7 @@ return array (
             39 => 
             array (
               'id' => 662,
-              'name_ka' => 'პაპოშვილები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'პაპოშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4403,14 +4403,14 @@ return array (
             43 => 
             array (
               'id' => 666,
-              'name_ka' => 'ტაკიძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ტაკიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             44 => 
             array (
               'id' => 667,
-              'name_ka' => 'ტბეთი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ტბეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4431,14 +4431,14 @@ return array (
             47 => 
             array (
               'id' => 670,
-              'name_ka' => 'ფურტიო (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ფურტიო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             48 => 
             array (
               'id' => 671,
-              'name_ka' => 'ქიძინიძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ქიძინიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4452,7 +4452,7 @@ return array (
             50 => 
             array (
               'id' => 673,
-              'name_ka' => 'შუბანი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'შუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4466,21 +4466,21 @@ return array (
             52 => 
             array (
               'id' => 675,
-              'name_ka' => 'ცეკვა (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ცეკვა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             53 => 
             array (
               'id' => 676,
-              'name_ka' => 'ცენტერაძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ცენტერაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             54 => 
             array (
               'id' => 677,
-              'name_ka' => 'ცივაძეები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ცივაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4501,7 +4501,7 @@ return array (
             57 => 
             array (
               'id' => 680,
-              'name_ka' => 'წაბლანა (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'წაბლანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4529,7 +4529,7 @@ return array (
             61 => 
             array (
               'id' => 684,
-              'name_ka' => 'ჭალა (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4543,7 +4543,7 @@ return array (
             63 => 
             array (
               'id' => 686,
-              'name_ka' => 'ხაბელაშვილები (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ხაბელაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4564,7 +4564,7 @@ return array (
             66 => 
             array (
               'id' => 689,
-              'name_ka' => 'ჯვარი (შუახევის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯვარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4611,7 +4611,7 @@ return array (
             3 => 
             array (
               'id' => 693,
-              'name_ka' => 'ავგია (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ავგია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4625,21 +4625,21 @@ return array (
             5 => 
             array (
               'id' => 695,
-              'name_ka' => 'აჭარისწყალი (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'აჭარისწყალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 696,
-              'name_ka' => 'ახალსოფელი (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             7 => 
             array (
               'id' => 697,
-              'name_ka' => 'ახალშენი (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4653,21 +4653,21 @@ return array (
             9 => 
             array (
               'id' => 699,
-              'name_ka' => 'განახლება (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'განახლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             10 => 
             array (
               'id' => 700,
-              'name_ka' => 'განთიადი (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'განთიადი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             11 => 
             array (
               'id' => 701,
-              'name_ka' => 'გვარა (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'გვარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4681,7 +4681,7 @@ return array (
             13 => 
             array (
               'id' => 703,
-              'name_ka' => 'ზანაქიძეები (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ზანაქიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4758,7 +4758,7 @@ return array (
             24 => 
             array (
               'id' => 714,
-              'name_ka' => 'კიბე (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'კიბე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4835,7 +4835,7 @@ return array (
             35 => 
             array (
               'id' => 725,
-              'name_ka' => 'მნათობი (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'მნათობი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4870,7 +4870,7 @@ return array (
             40 => 
             array (
               'id' => 730,
-              'name_ka' => 'სამება (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'სამება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4905,7 +4905,7 @@ return array (
             45 => 
             array (
               'id' => 735,
-              'name_ka' => 'ფერია (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ფერია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4926,7 +4926,7 @@ return array (
             48 => 
             array (
               'id' => 738,
-              'name_ka' => 'ქვედა სამება (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვედა სამება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -4968,7 +4968,7 @@ return array (
             54 => 
             array (
               'id' => 744,
-              'name_ka' => 'შარაბიძეები (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'შარაბიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5017,7 +5017,7 @@ return array (
             61 => 
             array (
               'id' => 751,
-              'name_ka' => 'ჭარნალი (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭარნალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5031,7 +5031,7 @@ return array (
             63 => 
             array (
               'id' => 753,
-              'name_ka' => 'ხერთვისი (ხელვაჩაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ხერთვისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5064,28 +5064,28 @@ return array (
             1 => 
             array (
               'id' => 755,
-              'name_ka' => 'აგარა (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'აგარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             2 => 
             array (
               'id' => 756,
-              'name_ka' => 'ადაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ადაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             3 => 
             array (
               'id' => 757,
-              'name_ka' => 'ახალუბანი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ახალუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 758,
-              'name_ka' => 'ახალშენი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5099,7 +5099,7 @@ return array (
             6 => 
             array (
               'id' => 760,
-              'name_ka' => 'ბეღლეთი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ბეღლეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5120,7 +5120,7 @@ return array (
             9 => 
             array (
               'id' => 763,
-              'name_ka' => 'განახლება (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'განახლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5134,21 +5134,21 @@ return array (
             11 => 
             array (
               'id' => 765,
-              'name_ka' => 'გელაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'გელაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             12 => 
             array (
               'id' => 766,
-              'name_ka' => 'გოდგაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'გოდგაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             13 => 
             array (
               'id' => 767,
-              'name_ka' => 'გორგაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'გორგაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5176,14 +5176,14 @@ return array (
             17 => 
             array (
               'id' => 771,
-              'name_ka' => 'დეკანაშვილები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'დეკანაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             18 => 
             array (
               'id' => 772,
-              'name_ka' => 'დიაკონიძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'დიაკონიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5204,28 +5204,28 @@ return array (
             21 => 
             array (
               'id' => 775,
-              'name_ka' => 'დუაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'დუაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             22 => 
             array (
               'id' => 776,
-              'name_ka' => 'ელელიძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ელელიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             23 => 
             array (
               'id' => 777,
-              'name_ka' => 'ვანაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ვანაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             24 => 
             array (
               'id' => 778,
-              'name_ka' => 'ვაშაყმაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ვაშაყმაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5260,14 +5260,14 @@ return array (
             29 => 
             array (
               'id' => 783,
-              'name_ka' => 'იაკობაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'იაკობაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             30 => 
             array (
               'id' => 784,
-              'name_ka' => 'ირემაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ირემაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5288,7 +5288,7 @@ return array (
             33 => 
             array (
               'id' => 787,
-              'name_ka' => 'კორტოხი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'კორტოხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5302,7 +5302,7 @@ return array (
             35 => 
             array (
               'id' => 789,
-              'name_ka' => 'ლაბაიძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ლაბაიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5323,7 +5323,7 @@ return array (
             38 => 
             array (
               'id' => 792,
-              'name_ka' => 'მეკეიძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'მეკეიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5337,35 +5337,35 @@ return array (
             40 => 
             array (
               'id' => 794,
-              'name_ka' => 'მეხელაშვილები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'მეხელაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             41 => 
             array (
               'id' => 795,
-              'name_ka' => 'მთისუბანი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'მთისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             42 => 
             array (
               'id' => 796,
-              'name_ka' => 'მინთაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'მინთაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             43 => 
             array (
               'id' => 797,
-              'name_ka' => 'ნამონასტრევი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ნამონასტრევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             44 => 
             array (
               'id' => 798,
-              'name_ka' => 'ოქრუაშვილები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ოქრუაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5386,7 +5386,7 @@ return array (
             47 => 
             array (
               'id' => 801,
-              'name_ka' => 'პაქსაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'პაქსაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5407,7 +5407,7 @@ return array (
             50 => 
             array (
               'id' => 804,
-              'name_ka' => 'საციხური (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'საციხური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5421,7 +5421,7 @@ return array (
             52 => 
             array (
               'id' => 806,
-              'name_ka' => 'სტეფანაშვილები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'სტეფანაშვილები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5435,14 +5435,14 @@ return array (
             54 => 
             array (
               'id' => 808,
-              'name_ka' => 'ტაბახმელა (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ტაბახმელა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             55 => 
             array (
               'id' => 809,
-              'name_ka' => 'ტუნაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ტუნაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5498,7 +5498,7 @@ return array (
             63 => 
             array (
               'id' => 817,
-              'name_ka' => 'ღორჯომელაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ღორჯომელაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5547,7 +5547,7 @@ return array (
             70 => 
             array (
               'id' => 824,
-              'name_ka' => 'ძირკვაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ძირკვაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5561,21 +5561,21 @@ return array (
             72 => 
             array (
               'id' => 826,
-              'name_ka' => 'წაბლანა (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'წაბლანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             73 => 
             array (
               'id' => 827,
-              'name_ka' => 'წაბლიანი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'წაბლიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             74 => 
             array (
               'id' => 828,
-              'name_ka' => 'წინწკალაძეები (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'წინწკალაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5589,7 +5589,7 @@ return array (
             76 => 
             array (
               'id' => 830,
-              'name_ka' => 'ჭერი (ხულოს მუნიციპალიტეტი)',
+              'name_ka' => 'ჭერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5656,7 +5656,7 @@ return array (
             3 => 
             array (
               'id' => 835,
-              'name_ka' => 'ახალსოფელი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5698,7 +5698,7 @@ return array (
             9 => 
             array (
               'id' => 841,
-              'name_ka' => 'ეწერი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5733,7 +5733,7 @@ return array (
             14 => 
             array (
               'id' => 846,
-              'name_ka' => 'კონჭკათი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'კონჭკათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5761,7 +5761,7 @@ return array (
             18 => 
             array (
               'id' => 850,
-              'name_ka' => 'მოედანი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'მოედანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5782,7 +5782,7 @@ return array (
             21 => 
             array (
               'id' => 853,
-              'name_ka' => 'ნინოშვილი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ნინოშვილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5803,14 +5803,14 @@ return array (
             24 => 
             array (
               'id' => 856,
-              'name_ka' => 'ორმეთი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ორმეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             25 => 
             array (
               'id' => 857,
-              'name_ka' => 'სუფსა (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'სუფსა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5824,7 +5824,7 @@ return array (
             27 => 
             array (
               'id' => 859,
-              'name_ka' => 'ტელმანი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ტელმანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5866,7 +5866,7 @@ return array (
             33 => 
             array (
               'id' => 865,
-              'name_ka' => 'ღრმაღელე (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ღრმაღელე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5887,7 +5887,7 @@ return array (
             36 => 
             array (
               'id' => 868,
-              'name_ka' => 'შრომისუბანი (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'შრომისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -5922,14 +5922,14 @@ return array (
             41 => 
             array (
               'id' => 873,
-              'name_ka' => 'წყალწმინდა (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'წყალწმინდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             42 => 
             array (
               'id' => 874,
-              'name_ka' => 'ჭალა (ლანჩხუთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6046,14 +6046,14 @@ return array (
             2 => 
             array (
               'id' => 888,
-              'name_ka' => 'აჭი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'აჭი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             3 => 
             array (
               'id' => 889,
-              'name_ka' => 'ახალსოფელი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6067,7 +6067,7 @@ return array (
             5 => 
             array (
               'id' => 891,
-              'name_ka' => 'ბაღდადი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაღდადი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6088,7 +6088,7 @@ return array (
             8 => 
             array (
               'id' => 894,
-              'name_ka' => 'განთიადი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'განთიადი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6109,7 +6109,7 @@ return array (
             11 => 
             array (
               'id' => 897,
-              'name_ka' => 'გომი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'გომი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6144,7 +6144,7 @@ return array (
             16 => 
             array (
               'id' => 902,
-              'name_ka' => 'ვაკე (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6193,7 +6193,7 @@ return array (
             23 => 
             array (
               'id' => 909,
-              'name_ka' => 'ზედუბანი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ზედუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6214,14 +6214,14 @@ return array (
             26 => 
             array (
               'id' => 912,
-              'name_ka' => 'თხინვალი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'თხინვალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             27 => 
             array (
               'id' => 913,
-              'name_ka' => 'იანეთი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'იანეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6242,7 +6242,7 @@ return array (
             30 => 
             array (
               'id' => 916,
-              'name_ka' => 'კონჭკათი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'კონჭკათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6270,7 +6270,7 @@ return array (
             34 => 
             array (
               'id' => 920,
-              'name_ka' => 'მერია (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'მერია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6340,7 +6340,7 @@ return array (
             44 => 
             array (
               'id' => 930,
-              'name_ka' => 'ორმეთი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ორმეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6389,7 +6389,7 @@ return array (
             51 => 
             array (
               'id' => 937,
-              'name_ka' => 'ქაქუთი (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ქაქუთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6438,7 +6438,7 @@ return array (
             58 => 
             array (
               'id' => 944,
-              'name_ka' => 'შრომა (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'შრომა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6480,7 +6480,7 @@ return array (
             64 => 
             array (
               'id' => 950,
-              'name_ka' => 'ჭალა (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6501,7 +6501,7 @@ return array (
             67 => 
             array (
               'id' => 953,
-              'name_ka' => 'ჭახვათა (ოზურგეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭახვათა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6548,14 +6548,14 @@ return array (
             1 => 
             array (
               'id' => 957,
-              'name_ka' => 'ამაღლება (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ამაღლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             2 => 
             array (
               'id' => 958,
-              'name_ka' => 'ახალშენი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6576,14 +6576,14 @@ return array (
             5 => 
             array (
               'id' => 961,
-              'name_ka' => 'ბუკისციხე (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ბუკისციხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 962,
-              'name_ka' => 'ბუკნარი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ბუკნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6611,7 +6611,7 @@ return array (
             10 => 
             array (
               'id' => 966,
-              'name_ka' => 'განთიადი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'განთიადი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6667,14 +6667,14 @@ return array (
             18 => 
             array (
               'id' => 974,
-              'name_ka' => 'ვაზიანი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაზიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             19 => 
             array (
               'id' => 975,
-              'name_ka' => 'ვანი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6709,7 +6709,7 @@ return array (
             24 => 
             array (
               'id' => 980,
-              'name_ka' => 'ზენობანი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ზენობანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6793,21 +6793,21 @@ return array (
             36 => 
             array (
               'id' => 992,
-              'name_ka' => 'ნაბეღლავი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაბეღლავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             37 => 
             array (
               'id' => 993,
-              'name_ka' => 'ნაკადული (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაკადული',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             38 => 
             array (
               'id' => 994,
-              'name_ka' => 'სამება (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'სამება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6856,7 +6856,7 @@ return array (
             45 => 
             array (
               'id' => 1001,
-              'name_ka' => 'ქვენობანი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვენობანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6891,7 +6891,7 @@ return array (
             50 => 
             array (
               'id' => 1006,
-              'name_ka' => 'შუბანი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'შუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -6954,14 +6954,14 @@ return array (
             59 => 
             array (
               'id' => 1015,
-              'name_ka' => 'ხევი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             60 => 
             array (
               'id' => 1016,
-              'name_ka' => 'ხიდისთავი (ჩოხატაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიდისთავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7131,14 +7131,14 @@ return array (
             16 => 
             array (
               'id' => 1033,
-              'name_ka' => 'საკრაულა (ბაღდათის მუნიციპალიტეტი)',
+              'name_ka' => 'საკრაულა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             17 => 
             array (
               'id' => 1034,
-              'name_ka' => 'ფერსათი (ბაღდათის მუნიციპალიტეტი)',
+              'name_ka' => 'ფერსათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7152,7 +7152,7 @@ return array (
             19 => 
             array (
               'id' => 1036,
-              'name_ka' => 'შუბანი (ბაღდათის მუნიციპალიტეტი)',
+              'name_ka' => 'შუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7166,14 +7166,14 @@ return array (
             21 => 
             array (
               'id' => 1038,
-              'name_ka' => 'წითელხევი (ბაღდათის მუნიციპალიტეტი)',
+              'name_ka' => 'წითელხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             22 => 
             array (
               'id' => 1039,
-              'name_ka' => 'წიფა (ბაღდათის მუნიციპალიტეტი)',
+              'name_ka' => 'წიფა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7187,7 +7187,7 @@ return array (
             24 => 
             array (
               'id' => 1041,
-              'name_ka' => 'ხანი (ბაღდათის მუნიციპალიტეტი)',
+              'name_ka' => 'ხანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7213,14 +7213,14 @@ return array (
             1 => 
             array (
               'id' => 1042,
-              'name_ka' => 'ამაღლება (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'ამაღლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             2 => 
             array (
               'id' => 1043,
-              'name_ka' => 'ბაგინეთი (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაგინეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7290,7 +7290,7 @@ return array (
             12 => 
             array (
               'id' => 1053,
-              'name_ka' => 'ზენობანი (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'ზენობანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7332,7 +7332,7 @@ return array (
             18 => 
             array (
               'id' => 1059,
-              'name_ka' => 'მთისძირი (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'მთისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7360,14 +7360,14 @@ return array (
             22 => 
             array (
               'id' => 1063,
-              'name_ka' => 'სალომინაო (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'სალომინაო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             23 => 
             array (
               'id' => 1064,
-              'name_ka' => 'სალხინო (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'სალხინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7381,7 +7381,7 @@ return array (
             25 => 
             array (
               'id' => 1066,
-              'name_ka' => 'სულორი (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'სულორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7409,7 +7409,7 @@ return array (
             29 => 
             array (
               'id' => 1070,
-              'name_ka' => 'ფერეთა (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'ფერეთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7437,7 +7437,7 @@ return array (
             33 => 
             array (
               'id' => 1074,
-              'name_ka' => 'ყუმური (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'ყუმური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7451,7 +7451,7 @@ return array (
             35 => 
             array (
               'id' => 1076,
-              'name_ka' => 'შუამთა (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'შუამთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7465,7 +7465,7 @@ return array (
             37 => 
             array (
               'id' => 1078,
-              'name_ka' => 'ციხისუბანი (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7486,7 +7486,7 @@ return array (
             40 => 
             array (
               'id' => 1081,
-              'name_ka' => 'ჭყვიში (ვანის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭყვიში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7512,7 +7512,7 @@ return array (
             1 => 
             array (
               'id' => 1082,
-              'name_ka' => 'ალავერდი (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'ალავერდი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7533,7 +7533,7 @@ return array (
             4 => 
             array (
               'id' => 1085,
-              'name_ka' => 'აჭარა (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'აჭარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7750,7 +7750,7 @@ return array (
             35 => 
             array (
               'id' => 1116,
-              'name_ka' => 'სასახლე (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'სასახლე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7792,7 +7792,7 @@ return array (
             41 => 
             array (
               'id' => 1122,
-              'name_ka' => 'ფუთი (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'ფუთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7862,14 +7862,14 @@ return array (
             51 => 
             array (
               'id' => 1132,
-              'name_ka' => 'ღვერკი (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'ღვერკი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             52 => 
             array (
               'id' => 1133,
-              'name_ka' => 'შიმშილაქედი (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'შიმშილაქედი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7897,14 +7897,14 @@ return array (
             56 => 
             array (
               'id' => 1137,
-              'name_ka' => 'ცხრაწყარო (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'ცხრაწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             57 => 
             array (
               'id' => 1138,
-              'name_ka' => 'ძირულა (ზესტაფონის მუნიციპალიტეტი)',
+              'name_ka' => 'ძირულა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7951,7 +7951,7 @@ return array (
             2 => 
             array (
               'id' => 1142,
-              'name_ka' => 'ახალუბანი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7972,7 +7972,7 @@ return array (
             5 => 
             array (
               'id' => 1145,
-              'name_ka' => 'ბროლისქედი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'ბროლისქედი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -7986,7 +7986,7 @@ return array (
             7 => 
             array (
               'id' => 1147,
-              'name_ka' => 'გოდოგანი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'გოდოგანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8000,7 +8000,7 @@ return array (
             9 => 
             array (
               'id' => 1149,
-              'name_ka' => 'ეწერი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8014,7 +8014,7 @@ return array (
             11 => 
             array (
               'id' => 1151,
-              'name_ka' => 'ზარნაძეები (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'ზარნაძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8049,7 +8049,7 @@ return array (
             16 => 
             array (
               'id' => 1156,
-              'name_ka' => 'თუზი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'თუზი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8119,14 +8119,14 @@ return array (
             26 => 
             array (
               'id' => 1166,
-              'name_ka' => 'ოქონა (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'ოქონა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             27 => 
             array (
               'id' => 1167,
-              'name_ka' => 'ოქტომბერი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'ოქტომბერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8140,7 +8140,7 @@ return array (
             29 => 
             array (
               'id' => 1169,
-              'name_ka' => 'სათემო (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'სათემო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8203,7 +8203,7 @@ return array (
             38 => 
             array (
               'id' => 1178,
-              'name_ka' => 'შიმშილაქედი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'შიმშილაქედი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8245,7 +8245,7 @@ return array (
             44 => 
             array (
               'id' => 1184,
-              'name_ka' => 'ჭოგნარი (თერჯოლის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭოგნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8278,14 +8278,14 @@ return array (
             1 => 
             array (
               'id' => 1186,
-              'name_ka' => 'ახალსოფელი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             2 => 
             array (
               'id' => 1187,
-              'name_ka' => 'ბაში (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8327,7 +8327,7 @@ return array (
             8 => 
             array (
               'id' => 1193,
-              'name_ka' => 'გორმაღალი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'გორმაღალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8369,14 +8369,14 @@ return array (
             14 => 
             array (
               'id' => 1199,
-              'name_ka' => 'ვაზისუბანი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაზისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             15 => 
             array (
               'id' => 1200,
-              'name_ka' => 'ზედა ეწერი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'ზედა ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8397,14 +8397,14 @@ return array (
             18 => 
             array (
               'id' => 1203,
-              'name_ka' => 'თხილაგანი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'თხილაგანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             19 => 
             array (
               'id' => 1204,
-              'name_ka' => 'იანეთი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'იანეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8425,7 +8425,7 @@ return array (
             22 => 
             array (
               'id' => 1207,
-              'name_ka' => 'კვირიკე (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'კვირიკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8446,7 +8446,7 @@ return array (
             25 => 
             array (
               'id' => 1210,
-              'name_ka' => 'მთისძირი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'მთისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8467,7 +8467,7 @@ return array (
             28 => 
             array (
               'id' => 1213,
-              'name_ka' => 'ნაბაკევი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაბაკევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8516,7 +8516,7 @@ return array (
             35 => 
             array (
               'id' => 1220,
-              'name_ka' => 'საჯავახო (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'საჯავახო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8593,7 +8593,7 @@ return array (
             46 => 
             array (
               'id' => 1231,
-              'name_ka' => 'ჭოგნარი (სამტრედიის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭოგნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8640,7 +8640,7 @@ return array (
             1 => 
             array (
               'id' => 1235,
-              'name_ka' => 'არგვეთი (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'არგვეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8808,7 +8808,7 @@ return array (
             25 => 
             array (
               'id' => 1259,
-              'name_ka' => 'სავანე (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'სავანე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8857,7 +8857,7 @@ return array (
             32 => 
             array (
               'id' => 1266,
-              'name_ka' => 'ტბეთი (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'ტბეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8885,7 +8885,7 @@ return array (
             36 => 
             array (
               'id' => 1270,
-              'name_ka' => 'ქორეთი (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'ქორეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8906,7 +8906,7 @@ return array (
             39 => 
             array (
               'id' => 1273,
-              'name_ka' => 'შალაური (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'შალაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8941,14 +8941,14 @@ return array (
             44 => 
             array (
               'id' => 1278,
-              'name_ka' => 'ჭალა (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             45 => 
             array (
               'id' => 1279,
-              'name_ka' => 'ჭალოვანი (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალოვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -8990,7 +8990,7 @@ return array (
             51 => 
             array (
               'id' => 1285,
-              'name_ka' => 'ჯრია (საჩხერის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯრია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9023,14 +9023,14 @@ return array (
             2 => 
             array (
               'id' => 1287,
-              'name_ka' => 'ახალდაბა (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალდაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             3 => 
             array (
               'id' => 1288,
-              'name_ka' => 'ახალსოფელი (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9044,7 +9044,7 @@ return array (
             5 => 
             array (
               'id' => 1290,
-              'name_ka' => 'ბობოთი (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'ბობოთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9072,7 +9072,7 @@ return array (
             9 => 
             array (
               'id' => 1294,
-              'name_ka' => 'გელათი (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'გელათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9086,7 +9086,7 @@ return array (
             11 => 
             array (
               'id' => 1296,
-              'name_ka' => 'დაბაძველი (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'დაბაძველი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9100,7 +9100,7 @@ return array (
             13 => 
             array (
               'id' => 1298,
-              'name_ka' => 'ზედუბანი (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'ზედუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9128,7 +9128,7 @@ return array (
             17 => 
             array (
               'id' => 1302,
-              'name_ka' => 'კოკა (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'კოკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9163,7 +9163,7 @@ return array (
             22 => 
             array (
               'id' => 1307,
-              'name_ka' => 'ლეღვა (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'ლეღვა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9184,7 +9184,7 @@ return array (
             25 => 
             array (
               'id' => 1310,
-              'name_ka' => 'მოწამეთა (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'მოწამეთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9212,7 +9212,7 @@ return array (
             29 => 
             array (
               'id' => 1314,
-              'name_ka' => 'ორპირი (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'ორპირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9233,7 +9233,7 @@ return array (
             32 => 
             array (
               'id' => 1317,
-              'name_ka' => 'სამტრედია (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'სამტრედია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9324,7 +9324,7 @@ return array (
             45 => 
             array (
               'id' => 1330,
-              'name_ka' => 'ჯვარისა (ტყიბულის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯვარისა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9378,7 +9378,7 @@ return array (
             4 => 
             array (
               'id' => 1335,
-              'name_ka' => 'ბესიაური (წყალტუბოს მუნიციპალიტეტი)',
+              'name_ka' => 'ბესიაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9420,7 +9420,7 @@ return array (
             10 => 
             array (
               'id' => 1341,
-              'name_ka' => 'გუბისწყალი (წყალტუბოს მუნიციპალიტეტი)',
+              'name_ka' => 'გუბისწყალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9539,7 +9539,7 @@ return array (
             27 => 
             array (
               'id' => 1358,
-              'name_ka' => 'თერნალი (წყალტუბოს მუნიციპალიტეტი)',
+              'name_ka' => 'თერნალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9588,7 +9588,7 @@ return array (
             34 => 
             array (
               'id' => 1365,
-              'name_ka' => 'მუხიანი (წყალტუბოს მუნიციპალიტეტი)',
+              'name_ka' => 'მუხიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9602,7 +9602,7 @@ return array (
             36 => 
             array (
               'id' => 1367,
-              'name_ka' => 'ნოღა (წყალტუბოს მუნიციპალიტეტი)',
+              'name_ka' => 'ნოღა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9644,7 +9644,7 @@ return array (
             42 => 
             array (
               'id' => 1373,
-              'name_ka' => 'რიონი (წყალტუბოს მუნიციპალიტეტი)',
+              'name_ka' => 'რიონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9810,7 +9810,7 @@ return array (
             2 => 
             array (
               'id' => 1394,
-              'name_ka' => 'ვანი (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'ვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9824,14 +9824,14 @@ return array (
             4 => 
             array (
               'id' => 1396,
-              'name_ka' => 'ზედუბანი (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'ზედუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             5 => 
             array (
               'id' => 1397,
-              'name_ka' => 'ზოდი (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'ზოდი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9859,14 +9859,14 @@ return array (
             9 => 
             array (
               'id' => 1401,
-              'name_ka' => 'კალაური (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'კალაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             10 => 
             array (
               'id' => 1402,
-              'name_ka' => 'კაცხი (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'კაცხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -9992,7 +9992,7 @@ return array (
             28 => 
             array (
               'id' => 1420,
-              'name_ka' => 'სვერი (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'სვერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10006,14 +10006,14 @@ return array (
             30 => 
             array (
               'id' => 1422,
-              'name_ka' => 'ტყემლოვანა (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'ტყემლოვანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             31 => 
             array (
               'id' => 1423,
-              'name_ka' => 'უსახელო (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'უსახელო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10055,7 +10055,7 @@ return array (
             37 => 
             array (
               'id' => 1429,
-              'name_ka' => 'ღვითორი (ჭიათურის მუნიციპალიტეტი)',
+              'name_ka' => 'ღვითორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10179,21 +10179,21 @@ return array (
             2 => 
             array (
               'id' => 1444,
-              'name_ka' => 'ახალსოფელი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             3 => 
             array (
               'id' => 1445,
-              'name_ka' => 'ბაბი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაბი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 1446,
-              'name_ka' => 'ბაზალეთი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაზალეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10207,7 +10207,7 @@ return array (
             6 => 
             array (
               'id' => 1448,
-              'name_ka' => 'ბორი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ბორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10221,7 +10221,7 @@ return array (
             8 => 
             array (
               'id' => 1450,
-              'name_ka' => 'ბჟინევი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ბჟინევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10284,14 +10284,14 @@ return array (
             17 => 
             array (
               'id' => 1459,
-              'name_ka' => 'ვანი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             18 => 
             array (
               'id' => 1460,
-              'name_ka' => 'ვარძია (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარძია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10333,14 +10333,14 @@ return array (
             24 => 
             array (
               'id' => 1466,
-              'name_ka' => 'ზედუბანი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ზედუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             25 => 
             array (
               'id' => 1467,
-              'name_ka' => 'ზვარე (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ზვარე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10382,7 +10382,7 @@ return array (
             31 => 
             array (
               'id' => 1473,
-              'name_ka' => 'ლაშე (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ლაშე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10431,14 +10431,14 @@ return array (
             38 => 
             array (
               'id' => 1480,
-              'name_ka' => 'მოლითი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'მოლითი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             39 => 
             array (
               'id' => 1481,
-              'name_ka' => 'ნადაბური (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ნადაბური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10522,7 +10522,7 @@ return array (
             51 => 
             array (
               'id' => 1493,
-              'name_ka' => 'სხლითი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'სხლითი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10550,7 +10550,7 @@ return array (
             55 => 
             array (
               'id' => 1497,
-              'name_ka' => 'ფონა (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ფონა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10578,7 +10578,7 @@ return array (
             59 => 
             array (
               'id' => 1501,
-              'name_ka' => 'ღვერკი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ღვერკი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10606,14 +10606,14 @@ return array (
             63 => 
             array (
               'id' => 1505,
-              'name_ka' => 'ჩრდილი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩრდილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             64 => 
             array (
               'id' => 1506,
-              'name_ka' => 'ჩხერი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩხერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10634,7 +10634,7 @@ return array (
             67 => 
             array (
               'id' => 1509,
-              'name_ka' => 'წიფა (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'წიფა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10662,14 +10662,14 @@ return array (
             71 => 
             array (
               'id' => 1513,
-              'name_ka' => 'ხევი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             72 => 
             array (
               'id' => 1514,
-              'name_ka' => 'ხემაღალი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ხემაღალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10683,7 +10683,7 @@ return array (
             74 => 
             array (
               'id' => 1516,
-              'name_ka' => 'ხონი (ხარაგაულის მუნიციპალიტეტი)',
+              'name_ka' => 'ხონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10737,7 +10737,7 @@ return array (
             2 => 
             array (
               'id' => 1521,
-              'name_ka' => 'ახალშენი (ხონის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10751,7 +10751,7 @@ return array (
             4 => 
             array (
               'id' => 1523,
-              'name_ka' => 'ბესიაური (ხონის მუნიციპალიტეტი)',
+              'name_ka' => 'ბესიაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10961,7 +10961,7 @@ return array (
             34 => 
             array (
               'id' => 1553,
-              'name_ka' => 'ღვედი (ხონის მუნიციპალიტეტი)',
+              'name_ka' => 'ღვედი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -10982,7 +10982,7 @@ return array (
             37 => 
             array (
               'id' => 1556,
-              'name_ka' => 'ჩუნეში (ხონის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩუნეში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11003,7 +11003,7 @@ return array (
             40 => 
             array (
               'id' => 1559,
-              'name_ka' => 'ხიდი (ხონის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიდი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11042,14 +11042,14 @@ return array (
             1 => 
             array (
               'id' => 1560,
-              'name_ka' => 'ალავერდი (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'ალავერდი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             2 => 
             array (
               'id' => 1561,
-              'name_ka' => 'არაშენდა (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'არაშენდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11063,21 +11063,21 @@ return array (
             4 => 
             array (
               'id' => 1563,
-              'name_ka' => 'აწყური (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'აწყური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             5 => 
             array (
               'id' => 1564,
-              'name_ka' => 'ახალდაბა (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალდაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 1565,
-              'name_ka' => 'ახალშენი (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11182,7 +11182,7 @@ return array (
             21 => 
             array (
               'id' => 1580,
-              'name_ka' => 'ვეძისხევი (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'ვეძისხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11231,7 +11231,7 @@ return array (
             28 => 
             array (
               'id' => 1587,
-              'name_ka' => 'კოჯორი (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'კოჯორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11287,7 +11287,7 @@ return array (
             36 => 
             array (
               'id' => 1595,
-              'name_ka' => 'საბუე (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'საბუე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11336,7 +11336,7 @@ return array (
             43 => 
             array (
               'id' => 1602,
-              'name_ka' => 'ქორეთი (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'ქორეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11413,7 +11413,7 @@ return array (
             54 => 
             array (
               'id' => 1613,
-              'name_ka' => 'წინუბანი (ახმეტის მუნიციპალიტეტი)',
+              'name_ka' => 'წინუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11481,7 +11481,7 @@ return array (
             1 => 
             array (
               'id' => 1620,
-              'name_ka' => 'არაშენდა (გურჯაანის მუნიციპალიტეტი)',
+              'name_ka' => 'არაშენდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11516,7 +11516,7 @@ return array (
             6 => 
             array (
               'id' => 1625,
-              'name_ka' => 'ვაზისუბანი (გურჯაანის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაზისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11530,7 +11530,7 @@ return array (
             8 => 
             array (
               'id' => 1627,
-              'name_ka' => 'ველისციხე (გურჯაანის მუნიციპალიტეტი)',
+              'name_ka' => 'ველისციხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11565,7 +11565,7 @@ return array (
             13 => 
             array (
               'id' => 1632,
-              'name_ka' => 'კალაური (გურჯაანის მუნიციპალიტეტი)',
+              'name_ka' => 'კალაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11614,7 +11614,7 @@ return array (
             20 => 
             array (
               'id' => 1639,
-              'name_ka' => 'ნანიანი (გურჯაანის მუნიციპალიტეტი)',
+              'name_ka' => 'ნანიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11670,7 +11670,7 @@ return array (
             28 => 
             array (
               'id' => 1647,
-              'name_ka' => 'ჭანდარი (გურჯაანის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭანდარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11724,7 +11724,7 @@ return array (
             3 => 
             array (
               'id' => 1652,
-              'name_ka' => 'გამარჯვება (დედოფლისწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'გამარჯვება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11752,7 +11752,7 @@ return array (
             7 => 
             array (
               'id' => 1656,
-              'name_ka' => 'მირზაანი (დედოფლისწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'მირზაანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11780,14 +11780,14 @@ return array (
             11 => 
             array (
               'id' => 1660,
-              'name_ka' => 'სამრეკლო (დედოფლისწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'სამრეკლო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             12 => 
             array (
               'id' => 1661,
-              'name_ka' => 'ფიროსმანი (დედოფლისწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ფიროსმანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11808,7 +11808,7 @@ return array (
             15 => 
             array (
               'id' => 1664,
-              'name_ka' => 'ხორნაბუჯი (დედოფლისწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ხორნაბუჯი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11876,7 +11876,7 @@ return array (
             7 => 
             array (
               'id' => 1671,
-              'name_ka' => 'ვარდისუბანი (თელავის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარდისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11890,14 +11890,14 @@ return array (
             9 => 
             array (
               'id' => 1673,
-              'name_ka' => 'იყალთო (თელავის მუნიციპალიტეტი)',
+              'name_ka' => 'იყალთო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             10 => 
             array (
               'id' => 1674,
-              'name_ka' => 'კისისხევი (თელავის მუნიციპალიტეტი)',
+              'name_ka' => 'კისისხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11946,7 +11946,7 @@ return array (
             17 => 
             array (
               'id' => 1681,
-              'name_ka' => 'ნადიკვარი (სოფელი)',
+              'name_ka' => 'ნადიკვარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -11967,7 +11967,7 @@ return array (
             20 => 
             array (
               'id' => 1684,
-              'name_ka' => 'პანტიანი (თელავის მუნიციპალიტეტი)',
+              'name_ka' => 'პანტიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12009,14 +12009,14 @@ return array (
             26 => 
             array (
               'id' => 1690,
-              'name_ka' => 'ყარაჯალა (თელავის მუნიციპალიტეტი)',
+              'name_ka' => 'ყარაჯალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             27 => 
             array (
               'id' => 1691,
-              'name_ka' => 'შალაური (თელავის მუნიციპალიტეტი)',
+              'name_ka' => 'შალაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12070,21 +12070,21 @@ return array (
             3 => 
             array (
               'id' => 1696,
-              'name_ka' => 'ბაისუბანი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 1697,
-              'name_ka' => 'ბალთა (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ბალთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             5 => 
             array (
               'id' => 1698,
-              'name_ka' => 'ბაღდადი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაღდადი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12105,7 +12105,7 @@ return array (
             8 => 
             array (
               'id' => 1701,
-              'name_ka' => 'განათლება (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'განათლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12119,7 +12119,7 @@ return array (
             10 => 
             array (
               'id' => 1703,
-              'name_ka' => 'გელათი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'გელათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12140,14 +12140,14 @@ return array (
             13 => 
             array (
               'id' => 1706,
-              'name_ka' => 'გუჯარეთი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'გუჯარეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             14 => 
             array (
               'id' => 1707,
-              'name_ka' => 'დავითიანი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'დავითიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12161,7 +12161,7 @@ return array (
             16 => 
             array (
               'id' => 1709,
-              'name_ka' => 'ვარდისუბანი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარდისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12217,28 +12217,28 @@ return array (
             24 => 
             array (
               'id' => 1717,
-              'name_ka' => 'თამარიანი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'თამარიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             25 => 
             array (
               'id' => 1718,
-              'name_ka' => 'თელა (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'თელა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             26 => 
             array (
               'id' => 1719,
-              'name_ka' => 'კაბალი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'კაბალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             27 => 
             array (
               'id' => 1720,
-              'name_ka' => 'კავშირი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'კავშირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12266,7 +12266,7 @@ return array (
             31 => 
             array (
               'id' => 1724,
-              'name_ka' => 'მაწიმი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'მაწიმი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12336,14 +12336,14 @@ return array (
             41 => 
             array (
               'id' => 1734,
-              'name_ka' => 'რაჭისუბანი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'რაჭისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             42 => 
             array (
               'id' => 1735,
-              'name_ka' => 'საქობო (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'საქობო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12434,21 +12434,21 @@ return array (
             55 => 
             array (
               'id' => 1748,
-              'name_ka' => 'ყარაჯალა (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ყარაჯალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             56 => 
             array (
               'id' => 1749,
-              'name_ka' => 'შეერთება (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'შეერთება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             57 => 
             array (
               'id' => 1750,
-              'name_ka' => 'შრომა (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'შრომა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12462,7 +12462,7 @@ return array (
             59 => 
             array (
               'id' => 1752,
-              'name_ka' => 'ცოდნისკარი (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ცოდნისკარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12504,7 +12504,7 @@ return array (
             65 => 
             array (
               'id' => 1758,
-              'name_ka' => 'ხიზაბავრა (ლაგოდეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიზაბავრა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12551,7 +12551,7 @@ return array (
             2 => 
             array (
               'id' => 1762,
-              'name_ka' => 'ასკილაური (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'ასკილაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12572,21 +12572,21 @@ return array (
             5 => 
             array (
               'id' => 1765,
-              'name_ka' => 'გიორგიწმინდა (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'გიორგიწმინდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 1766,
-              'name_ka' => 'გომბორი (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'გომბორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             7 => 
             array (
               'id' => 1767,
-              'name_ka' => 'გორანა (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'გორანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12607,14 +12607,14 @@ return array (
             10 => 
             array (
               'id' => 1770,
-              'name_ka' => 'ვაშლიანი (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'ვაშლიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             11 => 
             array (
               'id' => 1771,
-              'name_ka' => 'ვერონა (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'ვერონა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12705,21 +12705,21 @@ return array (
             24 => 
             array (
               'id' => 1784,
-              'name_ka' => 'მუღანლო (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'მუღანლო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             25 => 
             array (
               'id' => 1785,
-              'name_ka' => 'მუხროვანი (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'მუხროვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             26 => 
             array (
               'id' => 1786,
-              'name_ka' => 'ნინოწმინდა (სოფელი)',
+              'name_ka' => 'ნინოწმინდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12775,14 +12775,14 @@ return array (
             34 => 
             array (
               'id' => 1794,
-              'name_ka' => 'სასადილო (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'სასადილო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             35 => 
             array (
               'id' => 1795,
-              'name_ka' => 'უდაბნო (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'უდაბნო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12796,7 +12796,7 @@ return array (
             37 => 
             array (
               'id' => 1797,
-              'name_ka' => 'ქეშალო (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'ქეშალო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12838,7 +12838,7 @@ return array (
             43 => 
             array (
               'id' => 1803,
-              'name_ka' => 'წყაროსთავი (საგარეჯოს მუნიციპალიტეტი)',
+              'name_ka' => 'წყაროსთავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12934,7 +12934,7 @@ return array (
             10 => 
             array (
               'id' => 1814,
-              'name_ka' => 'საქობო (სიღნაღის მუნიციპალიტეტი)',
+              'name_ka' => 'საქობო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12969,7 +12969,7 @@ return array (
             15 => 
             array (
               'id' => 1819,
-              'name_ka' => 'ყარაღაჯი (სიღნაღის მუნიციპალიტეტი)',
+              'name_ka' => 'ყარაღაჯი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -12990,7 +12990,7 @@ return array (
             18 => 
             array (
               'id' => 1822,
-              'name_ka' => 'ხორნაბუჯი (სიღნაღის მუნიციპალიტეტი)',
+              'name_ka' => 'ხორნაბუჯი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13030,7 +13030,7 @@ return array (
             2 => 
             array (
               'id' => 1825,
-              'name_ka' => 'ახალსოფელი (ყვარლის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13044,14 +13044,14 @@ return array (
             4 => 
             array (
               'id' => 1827,
-              'name_ka' => 'გავაზი (ყვარლის მუნიციპალიტეტი)',
+              'name_ka' => 'გავაზი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             5 => 
             array (
               'id' => 1828,
-              'name_ka' => 'გრემი (ყვარლის მუნიციპალიტეტი)',
+              'name_ka' => 'გრემი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13100,14 +13100,14 @@ return array (
             12 => 
             array (
               'id' => 1835,
-              'name_ka' => 'მთისძირი (ყვარლის მუნიციპალიტეტი)',
+              'name_ka' => 'მთისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             13 => 
             array (
               'id' => 1836,
-              'name_ka' => 'საბუე (ყვარლის მუნიციპალიტეტი)',
+              'name_ka' => 'საბუე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13209,21 +13209,21 @@ return array (
             2 => 
             array (
               'id' => 1846,
-              'name_ka' => 'არმაზი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'არმაზი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             3 => 
             array (
               'id' => 1847,
-              'name_ka' => 'ახალდაბა (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალდაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 1848,
-              'name_ka' => 'ახალსოფელი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13265,7 +13265,7 @@ return array (
             10 => 
             array (
               'id' => 1854,
-              'name_ka' => 'გავაზი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'გავაზი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13356,14 +13356,14 @@ return array (
             23 => 
             array (
               'id' => 1867,
-              'name_ka' => 'ერედა (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ერედა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             24 => 
             array (
               'id' => 1868,
-              'name_ka' => 'ვაშლოვანი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაშლოვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13552,7 +13552,7 @@ return array (
             51 => 
             array (
               'id' => 1895,
-              'name_ka' => 'მსხლები (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'მსხლები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13594,7 +13594,7 @@ return array (
             57 => 
             array (
               'id' => 1901,
-              'name_ka' => 'ორჭოსანი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ორჭოსანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13643,7 +13643,7 @@ return array (
             64 => 
             array (
               'id' => 1908,
-              'name_ka' => 'უკანამხარი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'უკანამხარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13706,7 +13706,7 @@ return array (
             73 => 
             array (
               'id' => 1917,
-              'name_ka' => 'ქურთა (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ქურთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13776,7 +13776,7 @@ return array (
             83 => 
             array (
               'id' => 1927,
-              'name_ka' => 'ჩორჩანი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩორჩანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13832,7 +13832,7 @@ return array (
             91 => 
             array (
               'id' => 1935,
-              'name_ka' => 'წირი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'წირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13860,7 +13860,7 @@ return array (
             95 => 
             array (
               'id' => 1939,
-              'name_ka' => 'ჭანდარი (ახალგორის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭანდარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13928,7 +13928,7 @@ return array (
             1 => 
             array (
               'id' => 1946,
-              'name_ka' => 'აბანოსხევი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'აბანოსხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13942,14 +13942,14 @@ return array (
             3 => 
             array (
               'id' => 1948,
-              'name_ka' => 'ამღა (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ამღა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 1949,
-              'name_ka' => 'ანანური (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ანანური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -13991,7 +13991,7 @@ return array (
             10 => 
             array (
               'id' => 1955,
-              'name_ka' => 'არღუნი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'არღუნი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14061,7 +14061,7 @@ return array (
             20 => 
             array (
               'id' => 1965,
-              'name_ka' => 'ახალციხე (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალციხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14082,21 +14082,21 @@ return array (
             23 => 
             array (
               'id' => 1968,
-              'name_ka' => 'ბაგა (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაგა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             24 => 
             array (
               'id' => 1969,
-              'name_ka' => 'ბაზალეთი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაზალეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             25 => 
             array (
               'id' => 1970,
-              'name_ka' => 'ბაკურხევი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაკურხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14201,7 +14201,7 @@ return array (
             40 => 
             array (
               'id' => 1985,
-              'name_ka' => 'ბოსელი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბოსელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14236,7 +14236,7 @@ return array (
             45 => 
             array (
               'id' => 1990,
-              'name_ka' => 'გველეთი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'გველეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14271,7 +14271,7 @@ return array (
             50 => 
             array (
               'id' => 1995,
-              'name_ka' => 'გომეწარი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'გომეწარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14355,7 +14355,7 @@ return array (
             62 => 
             array (
               'id' => 2007,
-              'name_ka' => 'დუდაურები (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'დუდაურები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14467,7 +14467,7 @@ return array (
             78 => 
             array (
               'id' => 2023,
-              'name_ka' => 'ზემო უბანი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ზემო უბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14572,7 +14572,7 @@ return array (
             93 => 
             array (
               'id' => 2038,
-              'name_ka' => 'იორი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'იორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14691,7 +14691,7 @@ return array (
             110 => 
             array (
               'id' => 2055,
-              'name_ka' => 'მათურა (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'მათურა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14719,7 +14719,7 @@ return array (
             114 => 
             array (
               'id' => 2059,
-              'name_ka' => 'მაღრანი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'მაღრანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14782,7 +14782,7 @@ return array (
             123 => 
             array (
               'id' => 2068,
-              'name_ka' => 'მლაშე (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'მლაშე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14852,7 +14852,7 @@ return array (
             133 => 
             array (
               'id' => 2078,
-              'name_ka' => 'ნანიანი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ნანიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14880,7 +14880,7 @@ return array (
             137 => 
             array (
               'id' => 2082,
-              'name_ka' => 'ნოჯიკეთი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ნოჯიკეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14894,7 +14894,7 @@ return array (
             139 => 
             array (
               'id' => 2084,
-              'name_ka' => 'ოძისი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ოძისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -14985,7 +14985,7 @@ return array (
             152 => 
             array (
               'id' => 2097,
-              'name_ka' => 'სეფე (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'სეფე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15237,7 +15237,7 @@ return array (
             188 => 
             array (
               'id' => 2133,
-              'name_ka' => 'ყვავილი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ყვავილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15258,14 +15258,14 @@ return array (
             191 => 
             array (
               'id' => 2136,
-              'name_ka' => 'შარახევი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'შარახევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             192 => 
             array (
               'id' => 2137,
-              'name_ka' => 'შატილი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'შატილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15321,7 +15321,7 @@ return array (
             200 => 
             array (
               'id' => 2145,
-              'name_ka' => 'ჩიტაურები (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩიტაურები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15370,7 +15370,7 @@ return array (
             207 => 
             array (
               'id' => 2152,
-              'name_ka' => 'ცივწყარო (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ცივწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15391,14 +15391,14 @@ return array (
             210 => 
             array (
               'id' => 2155,
-              'name_ka' => 'ციხისუბანი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             211 => 
             array (
               'id' => 2156,
-              'name_ka' => 'ციხისძირი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15433,7 +15433,7 @@ return array (
             216 => 
             array (
               'id' => 2161,
-              'name_ka' => 'წითელსოფელი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'წითელსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15468,7 +15468,7 @@ return array (
             221 => 
             array (
               'id' => 2166,
-              'name_ka' => 'წიფორი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'წიფორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15503,7 +15503,7 @@ return array (
             226 => 
             array (
               'id' => 2171,
-              'name_ka' => 'ჭართალი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭართალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15538,7 +15538,7 @@ return array (
             231 => 
             array (
               'id' => 2176,
-              'name_ka' => 'ჭიჩო (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭიჩო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15580,7 +15580,7 @@ return array (
             237 => 
             array (
               'id' => 2182,
-              'name_ka' => 'ხახაბო (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ხახაბო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15601,7 +15601,7 @@ return array (
             240 => 
             array (
               'id' => 2185,
-              'name_ka' => 'ხეობა (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ხეობა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15622,7 +15622,7 @@ return array (
             243 => 
             array (
               'id' => 2188,
-              'name_ka' => 'ხომი (დუშეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ხომი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15697,14 +15697,14 @@ return array (
             3 => 
             array (
               'id' => 2196,
-              'name_ka' => 'ახალსოფელი (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 2197,
-              'name_ka' => 'ბადაანი (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბადაანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15739,14 +15739,14 @@ return array (
             9 => 
             array (
               'id' => 2202,
-              'name_ka' => 'ბოჭორმა (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბოჭორმა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             10 => 
             array (
               'id' => 2203,
-              'name_ka' => 'გორანა (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'გორანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15816,7 +15816,7 @@ return array (
             20 => 
             array (
               'id' => 2213,
-              'name_ka' => 'ზარიძეები (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ზარიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15900,7 +15900,7 @@ return array (
             32 => 
             array (
               'id' => 2225,
-              'name_ka' => 'იარაჯულები (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'იარაჯულები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15942,7 +15942,7 @@ return array (
             38 => 
             array (
               'id' => 2231,
-              'name_ka' => 'ლელოვანი (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ლელოვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -15991,7 +15991,7 @@ return array (
             45 => 
             array (
               'id' => 2238,
-              'name_ka' => 'ორხევი (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ორხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16012,7 +16012,7 @@ return array (
             48 => 
             array (
               'id' => 2241,
-              'name_ka' => 'საყდრიონი (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'საყდრიონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16026,7 +16026,7 @@ return array (
             50 => 
             array (
               'id' => 2243,
-              'name_ka' => 'საჯინიბო (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'საჯინიბო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16068,7 +16068,7 @@ return array (
             56 => 
             array (
               'id' => 2249,
-              'name_ka' => 'ფიჭვიანი (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ფიჭვიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16110,7 +16110,7 @@ return array (
             62 => 
             array (
               'id' => 2255,
-              'name_ka' => 'ყუდრო (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ყუდრო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16201,7 +16201,7 @@ return array (
             75 => 
             array (
               'id' => 2268,
-              'name_ka' => 'ჯერვალიძეები (თიანეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯერვალიძეები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16234,7 +16234,7 @@ return array (
             1 => 
             array (
               'id' => 2270,
-              'name_ka' => 'არაშენდა (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'არაშენდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16248,7 +16248,7 @@ return array (
             3 => 
             array (
               'id' => 2272,
-              'name_ka' => 'ახალდაბა (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალდაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16262,14 +16262,14 @@ return array (
             5 => 
             array (
               'id' => 2274,
-              'name_ka' => 'ახალსოფელი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 2275,
-              'name_ka' => 'ახალუბანი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16297,7 +16297,7 @@ return array (
             10 => 
             array (
               'id' => 2279,
-              'name_ka' => 'გალავანი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'გალავანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16311,21 +16311,21 @@ return array (
             12 => 
             array (
               'id' => 2281,
-              'name_ka' => 'ერედა (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ერედა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             13 => 
             array (
               'id' => 2282,
-              'name_ka' => 'ვაზიანი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაზიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             14 => 
             array (
               'id' => 2283,
-              'name_ka' => 'ვარდისუბანი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარდისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16339,7 +16339,7 @@ return array (
             16 => 
             array (
               'id' => 2285,
-              'name_ka' => 'ზაჰესი (სოფელი)',
+              'name_ka' => 'ზაჰესი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16353,7 +16353,7 @@ return array (
             18 => 
             array (
               'id' => 2287,
-              'name_ka' => 'თეზამი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'თეზამი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16388,7 +16388,7 @@ return array (
             23 => 
             array (
               'id' => 2292,
-              'name_ka' => 'ლისი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ლისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16430,7 +16430,7 @@ return array (
             29 => 
             array (
               'id' => 2298,
-              'name_ka' => 'მუხრანი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'მუხრანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16458,7 +16458,7 @@ return array (
             33 => 
             array (
               'id' => 2302,
-              'name_ka' => 'ნატახტარი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ნატახტარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16507,14 +16507,14 @@ return array (
             40 => 
             array (
               'id' => 2309,
-              'name_ka' => 'სხალტბა (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'სხალტბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             41 => 
             array (
               'id' => 2310,
-              'name_ka' => 'უფურეთი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'უფურეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16535,7 +16535,7 @@ return array (
             44 => 
             array (
               'id' => 2313,
-              'name_ka' => 'ქსანი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ქსანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16563,7 +16563,7 @@ return array (
             48 => 
             array (
               'id' => 2317,
-              'name_ka' => 'ციხისძირი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16584,7 +16584,7 @@ return array (
             51 => 
             array (
               'id' => 2320,
-              'name_ka' => 'ძალისი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'ძალისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16612,7 +16612,7 @@ return array (
             55 => 
             array (
               'id' => 2324,
-              'name_ka' => 'წილკანი (მცხეთის მუნიციპალიტეტი)',
+              'name_ka' => 'წილკანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16673,7 +16673,7 @@ return array (
             1 => 
             array (
               'id' => 2330,
-              'name_ka' => 'აბანო (ყაზბეგის მუნიციპალიტეტი)',
+              'name_ka' => 'აბანო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16701,7 +16701,7 @@ return array (
             5 => 
             array (
               'id' => 2334,
-              'name_ka' => 'ახალციხე (ყაზბეგის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალციხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16715,7 +16715,7 @@ return array (
             7 => 
             array (
               'id' => 2336,
-              'name_ka' => 'გველეთი (ყაზბეგის მუნიციპალიტეტი)',
+              'name_ka' => 'გველეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16743,14 +16743,14 @@ return array (
             11 => 
             array (
               'id' => 2340,
-              'name_ka' => 'ერეთო (ყაზბეგის მუნიციპალიტეტი)',
+              'name_ka' => 'ერეთო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             12 => 
             array (
               'id' => 2341,
-              'name_ka' => 'ვარდისუბანი (ყაზბეგის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარდისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16771,7 +16771,7 @@ return array (
             15 => 
             array (
               'id' => 2344,
-              'name_ka' => 'სიონი (ყაზბეგის მუნიციპალიტეტი)',
+              'name_ka' => 'სიონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16785,7 +16785,7 @@ return array (
             17 => 
             array (
               'id' => 2346,
-              'name_ka' => 'ტყარშეტი (ყაზბეგის მუნიციპალიტეტი)',
+              'name_ka' => 'ტყარშეტი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16901,14 +16901,14 @@ return array (
             3 => 
             array (
               'id' => 2358,
-              'name_ka' => 'აგარა (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'აგარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 2359,
-              'name_ka' => 'ახალსოფელი (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16936,7 +16936,7 @@ return array (
             8 => 
             array (
               'id' => 2363,
-              'name_ka' => 'ბოსტანა (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ბოსტანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -16964,7 +16964,7 @@ return array (
             12 => 
             array (
               'id' => 2367,
-              'name_ka' => 'გორი (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'გორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17076,7 +17076,7 @@ return array (
             28 => 
             array (
               'id' => 2383,
-              'name_ka' => 'კლდისუბანი (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'კლდისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17104,7 +17104,7 @@ return array (
             32 => 
             array (
               'id' => 2387,
-              'name_ka' => 'მუხლი (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'მუხლი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17174,7 +17174,7 @@ return array (
             42 => 
             array (
               'id' => 2397,
-              'name_ka' => 'ტბეთი (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ტბეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17300,7 +17300,7 @@ return array (
             60 => 
             array (
               'id' => 2415,
-              'name_ka' => 'წესი (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'წესი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17328,7 +17328,7 @@ return array (
             64 => 
             array (
               'id' => 2419,
-              'name_ka' => 'ხვანჭკარა (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ხვანჭკარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17356,7 +17356,7 @@ return array (
             68 => 
             array (
               'id' => 2423,
-              'name_ka' => 'ჯვარისა (ამბროლაურის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯვარისა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17382,7 +17382,7 @@ return array (
             1 => 
             array (
               'id' => 2424,
-              'name_ka' => 'ახალშენი (ლენტეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17438,7 +17438,7 @@ return array (
             9 => 
             array (
               'id' => 2432,
-              'name_ka' => 'ზესხო (ლენტეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ზესხო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17466,7 +17466,7 @@ return array (
             13 => 
             array (
               'id' => 2436,
-              'name_ka' => 'ლასკადურა (ლენტეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ლასკადურა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17508,7 +17508,7 @@ return array (
             19 => 
             array (
               'id' => 2442,
-              'name_ka' => 'ლეუშერი (ლენტეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ლეუშერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17634,7 +17634,7 @@ return array (
             37 => 
             array (
               'id' => 2460,
-              'name_ka' => 'საყდარი (სოფელი)',
+              'name_ka' => 'საყდარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17683,7 +17683,7 @@ return array (
             44 => 
             array (
               'id' => 2467,
-              'name_ka' => 'ყორულდაში (ლენტეხის მუნიციპალიტეტი)',
+              'name_ka' => 'ყორულდაში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17800,7 +17800,7 @@ return array (
             2 => 
             array (
               'id' => 2481,
-              'name_ka' => 'ახსარგინა (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'ახსარგინა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17849,7 +17849,7 @@ return array (
             9 => 
             array (
               'id' => 2488,
-              'name_ka' => 'გომი (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'გომი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17891,7 +17891,7 @@ return array (
             15 => 
             array (
               'id' => 2494,
-              'name_ka' => 'ზვარეთი (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'ზვარეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17926,7 +17926,7 @@ return array (
             20 => 
             array (
               'id' => 2499,
-              'name_ka' => 'კიროვი (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'კიროვი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -17968,14 +17968,14 @@ return array (
             26 => 
             array (
               'id' => 2505,
-              'name_ka' => 'მრავალძალი (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'მრავალძალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             27 => 
             array (
               'id' => 2506,
-              'name_ka' => 'ნადარბაზევი (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'ნადარბაზევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18136,7 +18136,7 @@ return array (
             50 => 
             array (
               'id' => 2529,
-              'name_ka' => 'ქვედრულა (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვედრულა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18234,7 +18234,7 @@ return array (
             64 => 
             array (
               'id' => 2543,
-              'name_ka' => 'წედისი (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'წედისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18255,7 +18255,7 @@ return array (
             67 => 
             array (
               'id' => 2546,
-              'name_ka' => 'ჭალა (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18283,7 +18283,7 @@ return array (
             71 => 
             array (
               'id' => 2550,
-              'name_ka' => 'ხეითი (ონის მუნიციპალიტეტი)',
+              'name_ka' => 'ხეითი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18344,7 +18344,7 @@ return array (
             2 => 
             array (
               'id' => 2556,
-              'name_ka' => 'აჭარა (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'აჭარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18428,14 +18428,14 @@ return array (
             14 => 
             array (
               'id' => 2568,
-              'name_ka' => 'ზუბი (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'ზუბი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             15 => 
             array (
               'id' => 2569,
-              'name_ka' => 'თაბორი (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'თაბორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18526,7 +18526,7 @@ return array (
             28 => 
             array (
               'id' => 2582,
-              'name_ka' => 'მახაში (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'მახაში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18554,7 +18554,7 @@ return array (
             32 => 
             array (
               'id' => 2586,
-              'name_ka' => 'ორბელი (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'ორბელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18610,7 +18610,7 @@ return array (
             40 => 
             array (
               'id' => 2594,
-              'name_ka' => 'უსახელო (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'უსახელო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18666,7 +18666,7 @@ return array (
             48 => 
             array (
               'id' => 2602,
-              'name_ka' => 'ქულბაქი (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'ქულბაქი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18701,7 +18701,7 @@ return array (
             53 => 
             array (
               'id' => 2607,
-              'name_ka' => 'ცაგერა (ცაგერის მუნიციპალიტეტი)',
+              'name_ka' => 'ცაგერა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18878,7 +18878,7 @@ return array (
             13 => 
             array (
               'id' => 2625,
-              'name_ka' => 'ეწერი (აბაშის მუნიციპალიტეტი)',
+              'name_ka' => 'ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18913,7 +18913,7 @@ return array (
             18 => 
             array (
               'id' => 2630,
-              'name_ka' => 'მარანი (აბაშის მუნიციპალიტეტი)',
+              'name_ka' => 'მარანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18955,7 +18955,7 @@ return array (
             24 => 
             array (
               'id' => 2636,
-              'name_ka' => 'ნორიო (აბაშის მუნიციპალიტეტი)',
+              'name_ka' => 'ნორიო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -18983,7 +18983,7 @@ return array (
             28 => 
             array (
               'id' => 2640,
-              'name_ka' => 'პირველი მაისი (აბაშის მუნიციპალიტეტი)',
+              'name_ka' => 'პირველი მაისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19107,7 +19107,7 @@ return array (
             1 => 
             array (
               'id' => 2655,
-              'name_ka' => 'აბასთუმანი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'აბასთუმანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19149,21 +19149,21 @@ return array (
             7 => 
             array (
               'id' => 2661,
-              'name_ka' => 'ახალსოფელი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             8 => 
             array (
               'id' => 2662,
-              'name_ka' => 'ბაღმარანი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაღმარანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             9 => 
             array (
               'id' => 2663,
-              'name_ka' => 'ბაში (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19205,7 +19205,7 @@ return array (
             15 => 
             array (
               'id' => 2669,
-              'name_ka' => 'დიხაგუძუბა (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'დიხაგუძუბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19219,7 +19219,7 @@ return array (
             17 => 
             array (
               'id' => 2671,
-              'name_ka' => 'ზედა ეწერი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ზედა ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19261,7 +19261,7 @@ return array (
             23 => 
             array (
               'id' => 2677,
-              'name_ka' => 'მენჯი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'მენჯი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19296,14 +19296,14 @@ return array (
             28 => 
             array (
               'id' => 2682,
-              'name_ka' => 'ნაჭკადუ (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაჭკადუ',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             29 => 
             array (
               'id' => 2683,
-              'name_ka' => 'ოდიში (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ოდიში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19338,14 +19338,14 @@ return array (
             34 => 
             array (
               'id' => 2688,
-              'name_ka' => 'ოქტომბერი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ოქტომბერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             35 => 
             array (
               'id' => 2689,
-              'name_ka' => 'რიყე (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'რიყე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19380,7 +19380,7 @@ return array (
             40 => 
             array (
               'id' => 2694,
-              'name_ka' => 'ურთა (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ურთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19443,7 +19443,7 @@ return array (
             49 => 
             array (
               'id' => 2703,
-              'name_ka' => 'ცაცხვი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ცაცხვი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19506,7 +19506,7 @@ return array (
             58 => 
             array (
               'id' => 2712,
-              'name_ka' => 'ჯუმი (ზუგდიდის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯუმი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19553,7 +19553,7 @@ return array (
             4 => 
             array (
               'id' => 2716,
-              'name_ka' => 'ბობოთი (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'ბობოთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19567,7 +19567,7 @@ return array (
             6 => 
             array (
               'id' => 2718,
-              'name_ka' => 'გოდოგანი (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'გოდოგანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19609,7 +19609,7 @@ return array (
             12 => 
             array (
               'id' => 2724,
-              'name_ka' => 'ეწერი (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19749,7 +19749,7 @@ return array (
             32 => 
             array (
               'id' => 2744,
-              'name_ka' => 'ლექობალე (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'ლექობალე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19777,7 +19777,7 @@ return array (
             36 => 
             array (
               'id' => 2748,
-              'name_ka' => 'მახათი (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'მახათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19812,7 +19812,7 @@ return array (
             41 => 
             array (
               'id' => 2753,
-              'name_ka' => 'მუხურჩა (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'მუხურჩა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19868,14 +19868,14 @@ return array (
             49 => 
             array (
               'id' => 2761,
-              'name_ka' => 'ნოღა (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'ნოღა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             50 => 
             array (
               'id' => 2762,
-              'name_ka' => 'ნოჯიხევი (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'ნოჯიხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -19966,7 +19966,7 @@ return array (
             63 => 
             array (
               'id' => 2775,
-              'name_ka' => 'სალხინო (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'სალხინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20001,7 +20001,7 @@ return array (
             68 => 
             array (
               'id' => 2780,
-              'name_ka' => 'ტალერი (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'ტალერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20043,7 +20043,7 @@ return array (
             74 => 
             array (
               'id' => 2786,
-              'name_ka' => 'ჯოლევი (მარტვილის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯოლევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20146,7 +20146,7 @@ return array (
             12 => 
             array (
               'id' => 2798,
-              'name_ka' => 'გენწვიში (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'გენწვიში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20188,7 +20188,7 @@ return array (
             18 => 
             array (
               'id' => 2804,
-              'name_ka' => 'დოლი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'დოლი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20202,7 +20202,7 @@ return array (
             20 => 
             array (
               'id' => 2806,
-              'name_ka' => 'ზაგარი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ზაგარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20216,7 +20216,7 @@ return array (
             22 => 
             array (
               'id' => 2808,
-              'name_ka' => 'ზეგანი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ზეგანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20293,7 +20293,7 @@ return array (
             33 => 
             array (
               'id' => 2819,
-              'name_ka' => 'იელი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'იელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20342,7 +20342,7 @@ return array (
             40 => 
             array (
               'id' => 2826,
-              'name_ka' => 'კაცხი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'კაცხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20468,7 +20468,7 @@ return array (
             58 => 
             array (
               'id' => 2844,
-              'name_ka' => 'ლახამი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ლახამი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20503,7 +20503,7 @@ return array (
             63 => 
             array (
               'id' => 2849,
-              'name_ka' => 'ლაჰილი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ლაჰილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20622,7 +20622,7 @@ return array (
             80 => 
             array (
               'id' => 2866,
-              'name_ka' => 'ნაკი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაკი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20636,7 +20636,7 @@ return array (
             82 => 
             array (
               'id' => 2868,
-              'name_ka' => 'ნაკრა (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაკრა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20769,14 +20769,14 @@ return array (
             101 => 
             array (
               'id' => 2887,
-              'name_ka' => 'ტვიბერი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ტვიბერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             102 => 
             array (
               'id' => 2888,
-              'name_ka' => 'ტიტა (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ტიტა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20818,7 +20818,7 @@ return array (
             108 => 
             array (
               'id' => 2894,
-              'name_ka' => 'ფარი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ფარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20839,14 +20839,14 @@ return array (
             111 => 
             array (
               'id' => 2897,
-              'name_ka' => 'ქაშვეთი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ქაშვეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             112 => 
             array (
               'id' => 2898,
-              'name_ka' => 'ქედანი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ქედანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -20916,7 +20916,7 @@ return array (
             122 => 
             array (
               'id' => 2908,
-              'name_ka' => 'ყარი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ყარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21021,7 +21021,7 @@ return array (
             137 => 
             array (
               'id' => 2923,
-              'name_ka' => 'ჭალე (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21035,7 +21035,7 @@ return array (
             139 => 
             array (
               'id' => 2925,
-              'name_ka' => 'ჭერი (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21063,7 +21063,7 @@ return array (
             143 => 
             array (
               'id' => 2929,
-              'name_ka' => 'ხაიში (მესტიის მუნიციპალიტეტი)',
+              'name_ka' => 'ხაიში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21077,7 +21077,7 @@ return array (
             145 => 
             array (
               'id' => 2931,
-              'name_ka' => 'ხე (სოფელი)',
+              'name_ka' => 'ხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21152,7 +21152,7 @@ return array (
             1 => 
             array (
               'id' => 2939,
-              'name_ka' => 'ახალსოფელი (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21166,7 +21166,7 @@ return array (
             3 => 
             array (
               'id' => 2941,
-              'name_ka' => 'ბეთლემი (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'ბეთლემი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21208,14 +21208,14 @@ return array (
             9 => 
             array (
               'id' => 2947,
-              'name_ka' => 'ეწერი (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             10 => 
             array (
               'id' => 2948,
-              'name_ka' => 'ზანა (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'ზანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21327,7 +21327,7 @@ return array (
             26 => 
             array (
               'id' => 2964,
-              'name_ka' => 'მუხური (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'მუხური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21362,7 +21362,7 @@ return array (
             31 => 
             array (
               'id' => 2969,
-              'name_ka' => 'რეკა (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'რეკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21404,7 +21404,7 @@ return array (
             37 => 
             array (
               'id' => 2975,
-              'name_ka' => 'საგვიჩიო (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'საგვიჩიო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21572,7 +21572,7 @@ return array (
             61 => 
             array (
               'id' => 2999,
-              'name_ka' => 'ჯოლევი (სენაკის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯოლევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21668,7 +21668,7 @@ return array (
             11 => 
             array (
               'id' => 3010,
-              'name_ka' => 'ლექობალე (ჩხოროწყუს მუნიციპალიტეტი)',
+              'name_ka' => 'ლექობალე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21717,7 +21717,7 @@ return array (
             18 => 
             array (
               'id' => 3017,
-              'name_ka' => 'მუხური (ჩხოროწყუს მუნიციპალიტეტი)',
+              'name_ka' => 'მუხური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21745,7 +21745,7 @@ return array (
             22 => 
             array (
               'id' => 3021,
-              'name_ka' => 'ოჩხომური (ჩხოროწყუს მუნიციპალიტეტი)',
+              'name_ka' => 'ოჩხომური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21827,7 +21827,7 @@ return array (
             1 => 
             array (
               'id' => 3030,
-              'name_ka' => 'ეწერი (წალენჯიხის მუნიციპალიტეტი)',
+              'name_ka' => 'ეწერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21897,7 +21897,7 @@ return array (
             11 => 
             array (
               'id' => 3040,
-              'name_ka' => 'ლეჟა (წალენჯიხის მუნიციპალიტეტი)',
+              'name_ka' => 'ლეჟა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -21974,14 +21974,14 @@ return array (
             22 => 
             array (
               'id' => 3051,
-              'name_ka' => 'მედანი (წალენჯიხის მუნიციპალიტეტი)',
+              'name_ka' => 'მედანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             23 => 
             array (
               'id' => 3052,
-              'name_ka' => 'მიქავა (სოფელი)',
+              'name_ka' => 'მიქავა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22037,7 +22037,7 @@ return array (
             31 => 
             array (
               'id' => 3060,
-              'name_ka' => 'ოლორი (სოფელი)',
+              'name_ka' => 'ოლორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22065,7 +22065,7 @@ return array (
             35 => 
             array (
               'id' => 3064,
-              'name_ka' => 'საჩინო (წალენჯიხის მუნიციპალიტეტი)',
+              'name_ka' => 'საჩინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22156,7 +22156,7 @@ return array (
             48 => 
             array (
               'id' => 3077,
-              'name_ka' => 'ჯვარი (სოფელი)',
+              'name_ka' => 'ჯვარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22182,7 +22182,7 @@ return array (
             1 => 
             array (
               'id' => 3078,
-              'name_ka' => 'ახალსოფელი (ხობის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22196,7 +22196,7 @@ return array (
             3 => 
             array (
               'id' => 3080,
-              'name_ka' => 'ბია (ხობის მუნიციპალიტეტი)',
+              'name_ka' => 'ბია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22294,7 +22294,7 @@ return array (
             17 => 
             array (
               'id' => 3094,
-              'name_ka' => 'დასახლება (ხობის მუნიციპალიტეტი)',
+              'name_ka' => 'დასახლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22399,7 +22399,7 @@ return array (
             32 => 
             array (
               'id' => 3109,
-              'name_ka' => 'ნოჯიხევი (ხობის მუნიციპალიტეტი)',
+              'name_ka' => 'ნოჯიხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22434,7 +22434,7 @@ return array (
             37 => 
             array (
               'id' => 3114,
-              'name_ka' => 'საბაჟო (ხობის მუნიციპალიტეტი)',
+              'name_ka' => 'საბაჟო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22448,7 +22448,7 @@ return array (
             39 => 
             array (
               'id' => 3116,
-              'name_ka' => 'საგვიჩიო (ხობის მუნიციპალიტეტი)',
+              'name_ka' => 'საგვიჩიო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22606,7 +22606,7 @@ return array (
             1 => 
             array (
               'id' => 3134,
-              'name_ka' => 'აბასთუმანი (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'აბასთუმანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22627,7 +22627,7 @@ return array (
             4 => 
             array (
               'id' => 3137,
-              'name_ka' => 'არალი (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'არალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22725,7 +22725,7 @@ return array (
             18 => 
             array (
               'id' => 3151,
-              'name_ka' => 'ზედუბანი (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'ზედუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22746,7 +22746,7 @@ return array (
             21 => 
             array (
               'id' => 3154,
-              'name_ka' => 'იჯარეთი (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'იჯარეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22774,14 +22774,14 @@ return array (
             25 => 
             array (
               'id' => 3158,
-              'name_ka' => 'ლელოვანი (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'ლელოვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             26 => 
             array (
               'id' => 3159,
-              'name_ka' => 'მლაშე (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'მლაშე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22823,7 +22823,7 @@ return array (
             32 => 
             array (
               'id' => 3165,
-              'name_ka' => 'საირმე (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'საირმე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22921,14 +22921,14 @@ return array (
             46 => 
             array (
               'id' => 3179,
-              'name_ka' => 'ჩორჩანი (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩორჩანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             47 => 
             array (
               'id' => 3180,
-              'name_ka' => 'ციხისუბანი (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -22956,7 +22956,7 @@ return array (
             51 => 
             array (
               'id' => 3184,
-              'name_ka' => 'წრე (ადიგენის მუნიციპალიტეტი)',
+              'name_ka' => 'წრე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23038,21 +23038,21 @@ return array (
             5 => 
             array (
               'id' => 3193,
-              'name_ka' => 'ვარძია (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარძია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 3194,
-              'name_ka' => 'თმოგვი (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'თმოგვი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             7 => 
             array (
               'id' => 3195,
-              'name_ka' => 'თოკი (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'თოკი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23066,7 +23066,7 @@ return array (
             9 => 
             array (
               'id' => 3197,
-              'name_ka' => 'ივერია (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ივერია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23094,7 +23094,7 @@ return array (
             13 => 
             array (
               'id' => 3201,
-              'name_ka' => 'ოთა (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ოთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23108,21 +23108,21 @@ return array (
             15 => 
             array (
               'id' => 3203,
-              'name_ka' => 'ოშორა (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ოშორა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             16 => 
             array (
               'id' => 3204,
-              'name_ka' => 'რუსთავი (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'რუსთავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             17 => 
             array (
               'id' => 3205,
-              'name_ka' => 'სარო (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'სარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23150,28 +23150,28 @@ return array (
             21 => 
             array (
               'id' => 3209,
-              'name_ka' => 'ძველი (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ძველი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             22 => 
             array (
               'id' => 3210,
-              'name_ka' => 'ჭობარეთი (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭობარეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             23 => 
             array (
               'id' => 3211,
-              'name_ka' => 'ხერთვისი (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ხერთვისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             24 => 
             array (
               'id' => 3212,
-              'name_ka' => 'ხიზაბავრა (ასპინძის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიზაბავრა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23197,7 +23197,7 @@ return array (
             1 => 
             array (
               'id' => 3213,
-              'name_ka' => 'აბული (ახალქალაქის მუნიციპალიტეტი)',
+              'name_ka' => 'აბული',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23393,7 +23393,7 @@ return array (
             29 => 
             array (
               'id' => 3241,
-              'name_ka' => 'თახჩა (ახალქალაქის მუნიციპალიტეტი)',
+              'name_ka' => 'თახჩა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23463,7 +23463,7 @@ return array (
             39 => 
             array (
               'id' => 3251,
-              'name_ka' => 'კუმურდო (ახალქალაქის მუნიციპალიტეტი)',
+              'name_ka' => 'კუმურდო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23519,7 +23519,7 @@ return array (
             47 => 
             array (
               'id' => 3259,
-              'name_ka' => 'ოკამი (ახალქალაქის მუნიციპალიტეტი)',
+              'name_ka' => 'ოკამი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23589,7 +23589,7 @@ return array (
             57 => 
             array (
               'id' => 3269,
-              'name_ka' => 'ღადო (ახალქალაქის მუნიციპალიტეტი)',
+              'name_ka' => 'ღადო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23617,7 +23617,7 @@ return array (
             61 => 
             array (
               'id' => 3273,
-              'name_ka' => 'ხანდო (ახალქალაქის მუნიციპალიტეტი)',
+              'name_ka' => 'ხანდო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23671,7 +23671,7 @@ return array (
             2 => 
             array (
               'id' => 3278,
-              'name_ka' => 'აგარა (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'აგარა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23692,14 +23692,14 @@ return array (
             5 => 
             array (
               'id' => 3281,
-              'name_ka' => 'ანი (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'ანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 3282,
-              'name_ka' => 'აწყური (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'აწყური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23713,7 +23713,7 @@ return array (
             8 => 
             array (
               'id' => 3284,
-              'name_ka' => 'გიორგიწმინდა (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'გიორგიწმინდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23762,21 +23762,21 @@ return array (
             15 => 
             array (
               'id' => 3291,
-              'name_ka' => 'ივლიტა (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'ივლიტა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             16 => 
             array (
               'id' => 3292,
-              'name_ka' => 'კლდე (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'კლდე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             17 => 
             array (
               'id' => 3293,
-              'name_ka' => 'მინაძე (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'მინაძე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23839,7 +23839,7 @@ return array (
             26 => 
             array (
               'id' => 3302,
-              'name_ka' => 'სვირი (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'სვირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23888,7 +23888,7 @@ return array (
             33 => 
             array (
               'id' => 3309,
-              'name_ka' => 'ყულალისი (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'ყულალისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -23965,7 +23965,7 @@ return array (
             44 => 
             array (
               'id' => 3320,
-              'name_ka' => 'ხეოთი (ახალციხის მუნიციპალიტეტი)',
+              'name_ka' => 'ხეოთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24019,14 +24019,14 @@ return array (
             4 => 
             array (
               'id' => 3325,
-              'name_ka' => 'გუჯარეთი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'გუჯარეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             5 => 
             array (
               'id' => 3326,
-              'name_ka' => 'დაბა (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'დაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24040,7 +24040,7 @@ return array (
             7 => 
             array (
               'id' => 3328,
-              'name_ka' => 'დვირი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'დვირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24068,14 +24068,14 @@ return array (
             11 => 
             array (
               'id' => 3332,
-              'name_ka' => 'ზანავი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'ზანავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             12 => 
             array (
               'id' => 3333,
-              'name_ka' => 'თორი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'თორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24089,7 +24089,7 @@ return array (
             14 => 
             array (
               'id' => 3335,
-              'name_ka' => 'ლიბანი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'ლიბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24110,7 +24110,7 @@ return array (
             17 => 
             array (
               'id' => 3338,
-              'name_ka' => 'მოლითი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'მოლითი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24145,14 +24145,14 @@ return array (
             22 => 
             array (
               'id' => 3343,
-              'name_ka' => 'საკირე (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'საკირე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             23 => 
             array (
               'id' => 3344,
-              'name_ka' => 'ტაბაწყური (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'ტაბაწყური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24166,7 +24166,7 @@ return array (
             25 => 
             array (
               'id' => 3346,
-              'name_ka' => 'ტბა (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'ტბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24180,7 +24180,7 @@ return array (
             27 => 
             array (
               'id' => 3348,
-              'name_ka' => 'ქვაბისხევი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვაბისხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24194,7 +24194,7 @@ return array (
             29 => 
             array (
               'id' => 3350,
-              'name_ka' => 'ჩითახევი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'ჩითახევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24208,14 +24208,14 @@ return array (
             31 => 
             array (
               'id' => 3352,
-              'name_ka' => 'ციხისჯვარი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისჯვარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             32 => 
             array (
               'id' => 3353,
-              'name_ka' => 'წინუბანი (ბორჯომის მუნიციპალიტეტი)',
+              'name_ka' => 'წინუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24318,7 +24318,7 @@ return array (
             10 => 
             array (
               'id' => 3365,
-              'name_ka' => 'ვლადიმიროვკა (ნინოწმინდის მუნიციპალიტეტი)',
+              'name_ka' => 'ვლადიმიროვკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24409,14 +24409,14 @@ return array (
             23 => 
             array (
               'id' => 3378,
-              'name_ka' => 'სამება (ნინოწმინდის მუნიციპალიტეტი)',
+              'name_ka' => 'სამება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             24 => 
             array (
               'id' => 3379,
-              'name_ka' => 'საღამო (ნინოწმინდის მუნიციპალიტეტი)',
+              'name_ka' => 'საღამო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24451,14 +24451,14 @@ return array (
             29 => 
             array (
               'id' => 3384,
-              'name_ka' => 'ყაურმა (ნინოწმინდის მუნიციპალიტეტი)',
+              'name_ka' => 'ყაურმა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             30 => 
             array (
               'id' => 3385,
-              'name_ka' => 'ყულალისი (ნინოწმინდის მუნიციპალიტეტი)',
+              'name_ka' => 'ყულალისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24558,14 +24558,14 @@ return array (
             6 => 
             array (
               'id' => 3392,
-              'name_ka' => 'გეტა (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'გეტა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             7 => 
             array (
               'id' => 3393,
-              'name_ka' => 'დარბაზი (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'დარბაზი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24579,7 +24579,7 @@ return array (
             9 => 
             array (
               'id' => 3395,
-              'name_ka' => 'ვანათი (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'ვანათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24593,7 +24593,7 @@ return array (
             11 => 
             array (
               'id' => 3397,
-              'name_ka' => 'ზვარეთი (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'ზვარეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24656,7 +24656,7 @@ return array (
             20 => 
             array (
               'id' => 3406,
-              'name_ka' => 'რაჭისუბანი (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'რაჭისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24684,7 +24684,7 @@ return array (
             24 => 
             array (
               'id' => 3410,
-              'name_ka' => 'სამწევრისი (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'სამწევრისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24698,7 +24698,7 @@ return array (
             26 => 
             array (
               'id' => 3412,
-              'name_ka' => 'ტალავერი (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'ტალავერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24719,7 +24719,7 @@ return array (
             29 => 
             array (
               'id' => 3415,
-              'name_ka' => 'ფოლადაური (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'ფოლადაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24747,7 +24747,7 @@ return array (
             33 => 
             array (
               'id' => 3419,
-              'name_ka' => 'ქვეში (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვეში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24782,7 +24782,7 @@ return array (
             38 => 
             array (
               'id' => 3424,
-              'name_ka' => 'წიფორი (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'წიფორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24824,7 +24824,7 @@ return array (
             44 => 
             array (
               'id' => 3430,
-              'name_ka' => 'ხიდისყური (ბოლნისის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიდისყური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24885,14 +24885,14 @@ return array (
             5 => 
             array (
               'id' => 3436,
-              'name_ka' => 'ახალსოფელი (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 3437,
-              'name_ka' => 'ახალშენი (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24913,7 +24913,7 @@ return array (
             9 => 
             array (
               'id' => 3440,
-              'name_ka' => 'გამარჯვება (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'გამარჯვება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24927,7 +24927,7 @@ return array (
             11 => 
             array (
               'id' => 3442,
-              'name_ka' => 'ვაზიანი (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაზიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24955,7 +24955,7 @@ return array (
             15 => 
             array (
               'id' => 3446,
-              'name_ka' => 'თაზაქენდი (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'თაზაქენდი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -24969,14 +24969,14 @@ return array (
             17 => 
             array (
               'id' => 3448,
-              'name_ka' => 'კალინინო (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'კალინინო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             18 => 
             array (
               'id' => 3449,
-              'name_ka' => 'კრწანისი (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'კრწანისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25011,14 +25011,14 @@ return array (
             23 => 
             array (
               'id' => 3454,
-              'name_ka' => 'მთისძირი (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'მთისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             24 => 
             array (
               'id' => 3455,
-              'name_ka' => 'მუღანლო (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'მუღანლო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25039,7 +25039,7 @@ return array (
             27 => 
             array (
               'id' => 3458,
-              'name_ka' => 'ნაგები (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაგები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25053,14 +25053,14 @@ return array (
             29 => 
             array (
               'id' => 3460,
-              'name_ka' => 'ნორიო (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'ნორიო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             30 => 
             array (
               'id' => 3461,
-              'name_ka' => 'სააკაძე (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'სააკაძე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25088,7 +25088,7 @@ return array (
             34 => 
             array (
               'id' => 3465,
-              'name_ka' => 'ქესალო (გარდაბნის მუნიციპალიტეტი)',
+              'name_ka' => 'ქესალო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25205,14 +25205,14 @@ return array (
             8 => 
             array (
               'id' => 3479,
-              'name_ka' => 'განახლება (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'განახლება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             9 => 
             array (
               'id' => 3480,
-              'name_ka' => 'განთიადი (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'განთიადი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25226,7 +25226,7 @@ return array (
             11 => 
             array (
               'id' => 3482,
-              'name_ka' => 'გორა (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'გორა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25247,7 +25247,7 @@ return array (
             14 => 
             array (
               'id' => 3485,
-              'name_ka' => 'დალარი (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'დალარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25261,14 +25261,14 @@ return array (
             16 => 
             array (
               'id' => 3487,
-              'name_ka' => 'ვაკე (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             17 => 
             array (
               'id' => 3488,
-              'name_ka' => 'ვარდისუბანი (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'ვარდისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25310,7 +25310,7 @@ return array (
             23 => 
             array (
               'id' => 3494,
-              'name_ka' => 'იფნარი (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'იფნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25366,14 +25366,14 @@ return array (
             31 => 
             array (
               'id' => 3502,
-              'name_ka' => 'მამულა (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'მამულა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             32 => 
             array (
               'id' => 3503,
-              'name_ka' => 'მაშავერა (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'მაშავერა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25387,7 +25387,7 @@ return array (
             34 => 
             array (
               'id' => 3505,
-              'name_ka' => 'მთისძირი (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'მთისძირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25422,7 +25422,7 @@ return array (
             39 => 
             array (
               'id' => 3510,
-              'name_ka' => 'საკირე (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'საკირე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25506,7 +25506,7 @@ return array (
             51 => 
             array (
               'id' => 3522,
-              'name_ka' => 'ქცია (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'ქცია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25548,7 +25548,7 @@ return array (
             57 => 
             array (
               'id' => 3528,
-              'name_ka' => 'ჯავახი (დმანისის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯავახი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25574,7 +25574,7 @@ return array (
             1 => 
             array (
               'id' => 3529,
-              'name_ka' => 'აბელიანი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'აბელიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25588,14 +25588,14 @@ return array (
             3 => 
             array (
               'id' => 3531,
-              'name_ka' => 'ალგეთი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ალგეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 3532,
-              'name_ka' => 'ალექსეევკა (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ალექსეევკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25616,14 +25616,14 @@ return array (
             7 => 
             array (
               'id' => 3535,
-              'name_ka' => 'არხოტი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'არხოტი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             8 => 
             array (
               'id' => 3536,
-              'name_ka' => 'ასურეთი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ასურეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25644,7 +25644,7 @@ return array (
             11 => 
             array (
               'id' => 3539,
-              'name_ka' => 'ახალსოფელი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25693,7 +25693,7 @@ return array (
             18 => 
             array (
               'id' => 3546,
-              'name_ka' => 'დიდგორი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'დიდგორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25728,7 +25728,7 @@ return array (
             23 => 
             array (
               'id' => 3551,
-              'name_ka' => 'დრე (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'დრე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25749,21 +25749,21 @@ return array (
             26 => 
             array (
               'id' => 3554,
-              'name_ka' => 'ვაკე (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ვაკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             27 => 
             array (
               'id' => 3555,
-              'name_ka' => 'ვანათი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ვანათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             28 => 
             array (
               'id' => 3556,
-              'name_ka' => 'ვაშლოვანი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ვაშლოვანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25805,21 +25805,21 @@ return array (
             34 => 
             array (
               'id' => 3562,
-              'name_ka' => 'იფნარი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'იფნარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             35 => 
             array (
               'id' => 3563,
-              'name_ka' => 'კოდა (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'კოდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             36 => 
             array (
               'id' => 3564,
-              'name_ka' => 'კოდისწყარო (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'კოდისწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25854,7 +25854,7 @@ return array (
             41 => 
             array (
               'id' => 3569,
-              'name_ka' => 'მოხისი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'მოხისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25896,14 +25896,14 @@ return array (
             47 => 
             array (
               'id' => 3575,
-              'name_ka' => 'ორბეთი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ორბეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             48 => 
             array (
               'id' => 3576,
-              'name_ka' => 'პანტიანი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'პანტიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -25945,7 +25945,7 @@ return array (
             54 => 
             array (
               'id' => 3582,
-              'name_ka' => 'სამშვილდე (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'სამშვილდე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26071,14 +26071,14 @@ return array (
             72 => 
             array (
               'id' => 3600,
-              'name_ka' => 'წვერი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'წვერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             73 => 
             array (
               'id' => 3601,
-              'name_ka' => 'წინწყარო (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'წინწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26092,7 +26092,7 @@ return array (
             75 => 
             array (
               'id' => 3603,
-              'name_ka' => 'ჭივჭავი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ჭივჭავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26106,7 +26106,7 @@ return array (
             77 => 
             array (
               'id' => 3605,
-              'name_ka' => 'ხაიში (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ხაიში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26134,7 +26134,7 @@ return array (
             81 => 
             array (
               'id' => 3609,
-              'name_ka' => 'ჯიგრაშენი (თეთრიწყაროს მუნიციპალიტეტი)',
+              'name_ka' => 'ჯიგრაშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26181,7 +26181,7 @@ return array (
             3 => 
             array (
               'id' => 3613,
-              'name_ka' => 'ალგეთი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'ალგეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26244,7 +26244,7 @@ return array (
             12 => 
             array (
               'id' => 3622,
-              'name_ka' => 'ბაიდარი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'ბაიდარი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26335,7 +26335,7 @@ return array (
             25 => 
             array (
               'id' => 3635,
-              'name_ka' => 'ვერხვიანი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'ვერხვიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26370,7 +26370,7 @@ return array (
             30 => 
             array (
               'id' => 3640,
-              'name_ka' => 'თამარისი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'თამარისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26447,7 +26447,7 @@ return array (
             41 => 
             array (
               'id' => 3651,
-              'name_ka' => 'კუშჩუ (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'კუშჩუ',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26545,7 +26545,7 @@ return array (
             55 => 
             array (
               'id' => 3665,
-              'name_ka' => 'სიონი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'სიონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26559,7 +26559,7 @@ return array (
             57 => 
             array (
               'id' => 3667,
-              'name_ka' => 'ქეშალო (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'ქეშალო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26594,14 +26594,14 @@ return array (
             62 => 
             array (
               'id' => 3672,
-              'name_ka' => 'ყუდრო (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'ყუდრო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             63 => 
             array (
               'id' => 3673,
-              'name_ka' => 'შულავერი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'შულავერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26615,28 +26615,28 @@ return array (
             65 => 
             array (
               'id' => 3675,
-              'name_ka' => 'ცოფი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'ცოფი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             66 => 
             array (
               'id' => 3676,
-              'name_ka' => 'წერაქვი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'წერაქვი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             67 => 
             array (
               'id' => 3677,
-              'name_ka' => 'წერეთელი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'წერეთელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             68 => 
             array (
               'id' => 3678,
-              'name_ka' => 'წითელსოფელი (მარნეულის მუნიციპალიტეტი)',
+              'name_ka' => 'წითელსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26718,7 +26718,7 @@ return array (
             2 => 
             array (
               'id' => 3687,
-              'name_ka' => 'აიაზმა (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'აიაზმა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26746,7 +26746,7 @@ return array (
             6 => 
             array (
               'id' => 3691,
-              'name_ka' => 'ახალშენი (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26760,7 +26760,7 @@ return array (
             8 => 
             array (
               'id' => 3693,
-              'name_ka' => 'ბერთა (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'ბერთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26774,14 +26774,14 @@ return array (
             10 => 
             array (
               'id' => 3695,
-              'name_ka' => 'ბურნაშეთი (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'ბურნაშეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             11 => 
             array (
               'id' => 3696,
-              'name_ka' => 'განთიადი (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'განთიადი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26795,7 +26795,7 @@ return array (
             13 => 
             array (
               'id' => 3698,
-              'name_ka' => 'გუმბათი (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'გუმბათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26858,7 +26858,7 @@ return array (
             22 => 
             array (
               'id' => 3707,
-              'name_ka' => 'კოხტა (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'კოხტა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26893,7 +26893,7 @@ return array (
             27 => 
             array (
               'id' => 3712,
-              'name_ka' => 'რეხა (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'რეხა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26907,14 +26907,14 @@ return array (
             29 => 
             array (
               'id' => 3714,
-              'name_ka' => 'სამადლო (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'სამადლო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             30 => 
             array (
               'id' => 3715,
-              'name_ka' => 'სამება (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'სამება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26928,14 +26928,14 @@ return array (
             32 => 
             array (
               'id' => 3717,
-              'name_ka' => 'საყდრიონი (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'საყდრიონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             33 => 
             array (
               'id' => 3718,
-              'name_ka' => 'ტბეთი (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'ტბეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26963,21 +26963,21 @@ return array (
             37 => 
             array (
               'id' => 3722,
-              'name_ka' => 'წინწყარო (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'წინწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             38 => 
             array (
               'id' => 3723,
-              'name_ka' => 'ხანდო (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'ხანდო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             39 => 
             array (
               'id' => 3724,
-              'name_ka' => 'ხარება (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'ხარება',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -26991,7 +26991,7 @@ return array (
             41 => 
             array (
               'id' => 3726,
-              'name_ka' => 'ხრამჰესი (წალკის მუნიციპალიტეტი)',
+              'name_ka' => 'ხრამჰესი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27030,7 +27030,7 @@ return array (
             1 => 
             array (
               'id' => 3727,
-              'name_ka' => 'არაშენდა (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'არაშენდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27051,7 +27051,7 @@ return array (
             4 => 
             array (
               'id' => 3730,
-              'name_ka' => 'ახალდაბა (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალდაბა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27065,14 +27065,14 @@ return array (
             6 => 
             array (
               'id' => 3732,
-              'name_ka' => 'ახალუბანი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             7 => 
             array (
               'id' => 3733,
-              'name_ka' => 'ახალშენი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27086,7 +27086,7 @@ return array (
             9 => 
             array (
               'id' => 3735,
-              'name_ka' => 'ბეთლემი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ბეთლემი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27219,7 +27219,7 @@ return array (
             28 => 
             array (
               'id' => 3754,
-              'name_ka' => 'დრე (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'დრე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27338,14 +27338,14 @@ return array (
             45 => 
             array (
               'id' => 3771,
-              'name_ka' => 'თორტიზა (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'თორტიზა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             46 => 
             array (
               'id' => 3772,
-              'name_ka' => 'თხინალა (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'თხინალა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27387,7 +27387,7 @@ return array (
             52 => 
             array (
               'id' => 3778,
-              'name_ka' => 'კოშკა (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'კოშკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27457,7 +27457,7 @@ return array (
             62 => 
             array (
               'id' => 3788,
-              'name_ka' => 'ნადარბაზევი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ნადარბაზევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27485,7 +27485,7 @@ return array (
             66 => 
             array (
               'id' => 3792,
-              'name_ka' => 'ორმოცი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ორმოცი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27541,7 +27541,7 @@ return array (
             74 => 
             array (
               'id' => 3800,
-              'name_ka' => 'სათემო (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'სათემო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27597,7 +27597,7 @@ return array (
             82 => 
             array (
               'id' => 3808,
-              'name_ka' => 'ტუსრები (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ტუსრები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27611,7 +27611,7 @@ return array (
             84 => 
             array (
               'id' => 3810,
-              'name_ka' => 'უფლისციხე (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'უფლისციხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27632,7 +27632,7 @@ return array (
             87 => 
             array (
               'id' => 3813,
-              'name_ka' => 'ფლავი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ფლავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27737,7 +27737,7 @@ return array (
             102 => 
             array (
               'id' => 3828,
-              'name_ka' => 'ქვეში (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვეში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27793,7 +27793,7 @@ return array (
             110 => 
             array (
               'id' => 3836,
-              'name_ka' => 'შინდისი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'შინდისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27814,21 +27814,21 @@ return array (
             113 => 
             array (
               'id' => 3839,
-              'name_ka' => 'წედისი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'წედისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             114 => 
             array (
               'id' => 3840,
-              'name_ka' => 'წითელუბანი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'წითელუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             115 => 
             array (
               'id' => 3841,
-              'name_ka' => 'წითელწყარო (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'წითელწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27849,7 +27849,7 @@ return array (
             118 => 
             array (
               'id' => 3844,
-              'name_ka' => 'ხიდისთავი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიდისთავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27870,7 +27870,7 @@ return array (
             121 => 
             array (
               'id' => 3847,
-              'name_ka' => 'ჯებირი (გორის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯებირი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27903,21 +27903,21 @@ return array (
             2 => 
             array (
               'id' => 3849,
-              'name_ka' => 'ახალსოფელი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             3 => 
             array (
               'id' => 3850,
-              'name_ka' => 'ახალშენი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 3851,
-              'name_ka' => 'ახალციხე (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალციხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -27959,7 +27959,7 @@ return array (
             10 => 
             array (
               'id' => 3857,
-              'name_ka' => 'გომი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'გომი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28015,14 +28015,14 @@ return array (
             18 => 
             array (
               'id' => 3865,
-              'name_ka' => 'ერთაწმინდა (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ერთაწმინდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             19 => 
             array (
               'id' => 3866,
-              'name_ka' => 'ვაკე (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ვაკე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28120,7 +28120,7 @@ return array (
             33 => 
             array (
               'id' => 3880,
-              'name_ka' => 'იდლეთი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'იდლეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28134,7 +28134,7 @@ return array (
             35 => 
             array (
               'id' => 3882,
-              'name_ka' => 'კალოუბანი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'კალოუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28148,7 +28148,7 @@ return array (
             37 => 
             array (
               'id' => 3884,
-              'name_ka' => 'კოდისწყარო (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'კოდისწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28176,7 +28176,7 @@ return array (
             41 => 
             array (
               'id' => 3888,
-              'name_ka' => 'მეტეხი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'მეტეხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28239,21 +28239,21 @@ return array (
             50 => 
             array (
               'id' => 3897,
-              'name_ka' => 'ოკამი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ოკამი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             51 => 
             array (
               'id' => 3898,
-              'name_ka' => 'პანტიანი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'პანტიანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             52 => 
             array (
               'id' => 3899,
-              'name_ka' => 'რკონი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'რკონი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28274,7 +28274,7 @@ return array (
             55 => 
             array (
               'id' => 3902,
-              'name_ka' => 'სამთავისი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'სამთავისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28288,7 +28288,7 @@ return array (
             57 => 
             array (
               'id' => 3904,
-              'name_ka' => 'სასირეთი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'სასირეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28302,7 +28302,7 @@ return array (
             59 => 
             array (
               'id' => 3906,
-              'name_ka' => 'ფერმა (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ფერმა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28372,7 +28372,7 @@ return array (
             69 => 
             array (
               'id' => 3916,
-              'name_ka' => 'ციხისუბანი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ციხისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28400,14 +28400,14 @@ return array (
             73 => 
             array (
               'id' => 3920,
-              'name_ka' => 'ხვითი (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ხვითი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             74 => 
             array (
               'id' => 3921,
-              'name_ka' => 'ხიდისყური (კასპის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიდისყური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28440,7 +28440,7 @@ return array (
             1 => 
             array (
               'id' => 3923,
-              'name_ka' => 'აბანო (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'აბანო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28489,14 +28489,14 @@ return array (
             8 => 
             array (
               'id' => 3930,
-              'name_ka' => 'ახალსოფელი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             9 => 
             array (
               'id' => 3931,
-              'name_ka' => 'ბანი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28594,7 +28594,7 @@ return array (
             23 => 
             array (
               'id' => 3945,
-              'name_ka' => 'ველისციხე (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ველისციხე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28636,7 +28636,7 @@ return array (
             29 => 
             array (
               'id' => 3951,
-              'name_ka' => 'თამარაშენი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'თამარაშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28650,7 +28650,7 @@ return array (
             31 => 
             array (
               'id' => 3953,
-              'name_ka' => 'იმერხევი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'იმერხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28678,7 +28678,7 @@ return array (
             35 => 
             array (
               'id' => 3957,
-              'name_ka' => 'კოდა (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'კოდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28727,7 +28727,7 @@ return array (
             42 => 
             array (
               'id' => 3964,
-              'name_ka' => 'მოხისი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'მოხისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28769,7 +28769,7 @@ return array (
             48 => 
             array (
               'id' => 3970,
-              'name_ka' => 'სამწევრისი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'სამწევრისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28783,7 +28783,7 @@ return array (
             50 => 
             array (
               'id' => 3972,
-              'name_ka' => 'სასირეთი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'სასირეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28797,7 +28797,7 @@ return array (
             52 => 
             array (
               'id' => 3974,
-              'name_ka' => 'საციხური (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'საციხური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28825,7 +28825,7 @@ return array (
             56 => 
             array (
               'id' => 3978,
-              'name_ka' => 'ტყემლოვანა (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ტყემლოვანა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28839,14 +28839,14 @@ return array (
             58 => 
             array (
               'id' => 3980,
-              'name_ka' => 'ფცა (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ფცა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             59 => 
             array (
               'id' => 3981,
-              'name_ka' => 'ქვათეთრი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ქვათეთრი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28909,7 +28909,7 @@ return array (
             68 => 
             array (
               'id' => 3990,
-              'name_ka' => 'ყინწვისი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ყინწვისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28930,14 +28930,14 @@ return array (
             71 => 
             array (
               'id' => 3993,
-              'name_ka' => 'წვერი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'წვერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             72 => 
             array (
               'id' => 3994,
-              'name_ka' => 'წითელსოფელი (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'წითელსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -28965,7 +28965,7 @@ return array (
             76 => 
             array (
               'id' => 3998,
-              'name_ka' => 'ხეობა (ქარელის მუნიციპალიტეტი)',
+              'name_ka' => 'ხეობა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29005,35 +29005,35 @@ return array (
             2 => 
             array (
               'id' => 4001,
-              'name_ka' => 'ალი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ალი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             3 => 
             array (
               'id' => 4002,
-              'name_ka' => 'ახალსოფელი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალსოფელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             4 => 
             array (
               'id' => 4003,
-              'name_ka' => 'ახალუბანი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             5 => 
             array (
               'id' => 4004,
-              'name_ka' => 'ახალშენი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 4005,
-              'name_ka' => 'ბეღლეთი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ბეღლეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29047,7 +29047,7 @@ return array (
             8 => 
             array (
               'id' => 4007,
-              'name_ka' => 'ბრილი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ბრილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29061,7 +29061,7 @@ return array (
             10 => 
             array (
               'id' => 4009,
-              'name_ka' => 'გომი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'გომი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29201,7 +29201,7 @@ return array (
             30 => 
             array (
               'id' => 4029,
-              'name_ka' => 'მონასტერი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'მონასტერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29222,21 +29222,21 @@ return array (
             33 => 
             array (
               'id' => 4032,
-              'name_ka' => 'ნადარბაზევი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ნადარბაზევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             34 => 
             array (
               'id' => 4033,
-              'name_ka' => 'ნაცარგორა (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაცარგორა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             35 => 
             array (
               'id' => 4034,
-              'name_ka' => 'ოძისი (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ოძისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29439,7 +29439,7 @@ return array (
             64 => 
             array (
               'id' => 4063,
-              'name_ka' => 'ცივწყარო (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ცივწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29488,7 +29488,7 @@ return array (
             71 => 
             array (
               'id' => 4070,
-              'name_ka' => 'ხიდისყური (ხაშურის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიდისყური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29553,7 +29553,7 @@ return array (
             1 => 
             array (
               'id' => 4072,
-              'name_ka' => 'აბანო (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'აბანო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29637,7 +29637,7 @@ return array (
             13 => 
             array (
               'id' => 4084,
-              'name_ka' => 'დოდოთი (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'დოდოთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29672,14 +29672,14 @@ return array (
             18 => 
             array (
               'id' => 4089,
-              'name_ka' => 'ერწო (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ერწო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             19 => 
             array (
               'id' => 4090,
-              'name_ka' => 'ვანელი (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ვანელი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29791,14 +29791,14 @@ return array (
             35 => 
             array (
               'id' => 4106,
-              'name_ka' => 'კოშკა (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'კოშკა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             36 => 
             array (
               'id' => 4107,
-              'name_ka' => 'კროზა (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'კროზა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29847,14 +29847,14 @@ return array (
             43 => 
             array (
               'id' => 4114,
-              'name_ka' => 'მსხლები (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'მსხლები',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             44 => 
             array (
               'id' => 4115,
-              'name_ka' => 'მუგუთი (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'მუგუთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29875,14 +29875,14 @@ return array (
             47 => 
             array (
               'id' => 4118,
-              'name_ka' => 'ნინია (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ნინია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             48 => 
             array (
               'id' => 4119,
-              'name_ka' => 'ნოგყაუ (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ნოგყაუ',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -29931,7 +29931,7 @@ return array (
             55 => 
             array (
               'id' => 4126,
-              'name_ka' => 'საკირე (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'საკირე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30022,14 +30022,14 @@ return array (
             68 => 
             array (
               'id' => 4139,
-              'name_ka' => 'ფაწა (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ფაწა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             69 => 
             array (
               'id' => 4140,
-              'name_ka' => 'ქეშელთა (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ქეშელთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30225,7 +30225,7 @@ return array (
             97 => 
             array (
               'id' => 4168,
-              'name_ka' => 'წონა (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'წონა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30260,7 +30260,7 @@ return array (
             102 => 
             array (
               'id' => 4173,
-              'name_ka' => 'ხიხათა (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ხიხათა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30288,14 +30288,14 @@ return array (
             106 => 
             array (
               'id' => 4177,
-              'name_ka' => 'ჯაბიტა (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯაბიტა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             107 => 
             array (
               'id' => 4178,
-              'name_ka' => 'ჯრია (ჯავის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯრია',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30356,7 +30356,7 @@ return array (
             6 => 
             array (
               'id' => 4184,
-              'name_ka' => 'არცევი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'არცევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30391,7 +30391,7 @@ return array (
             11 => 
             array (
               'id' => 4189,
-              'name_ka' => 'ახსარგინა (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ახსარგინა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30405,7 +30405,7 @@ return array (
             13 => 
             array (
               'id' => 4191,
-              'name_ka' => 'ბენდერი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ბენდერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30426,7 +30426,7 @@ return array (
             16 => 
             array (
               'id' => 4194,
-              'name_ka' => 'ბიეთი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ბიეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30440,7 +30440,7 @@ return array (
             18 => 
             array (
               'id' => 4196,
-              'name_ka' => 'გერი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'გერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30482,7 +30482,7 @@ return array (
             24 => 
             array (
               'id' => 4202,
-              'name_ka' => 'დიდხევი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'დიდხევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30517,7 +30517,7 @@ return array (
             29 => 
             array (
               'id' => 4207,
-              'name_ka' => 'ვანათი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ვანათი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30629,7 +30629,7 @@ return array (
             45 => 
             array (
               'id' => 4223,
-              'name_ka' => 'იკორთა (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'იკორთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30720,14 +30720,14 @@ return array (
             58 => 
             array (
               'id' => 4236,
-              'name_ka' => 'ნიში (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ნიში',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             59 => 
             array (
               'id' => 4237,
-              'name_ka' => 'ნოგყაუ (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ნოგყაუ',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30860,7 +30860,7 @@ return array (
             78 => 
             array (
               'id' => 4256,
-              'name_ka' => 'ქნოღო (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ქნოღო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30909,7 +30909,7 @@ return array (
             85 => 
             array (
               'id' => 4263,
-              'name_ka' => 'შულაური (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'შულაური',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -30937,21 +30937,21 @@ return array (
             89 => 
             array (
               'id' => 4267,
-              'name_ka' => 'წიფორი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'წიფორი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             90 => 
             array (
               'id' => 4268,
-              'name_ka' => 'წყალწმინდა (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'წყალწმინდა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             91 => 
             array (
               'id' => 4269,
-              'name_ka' => 'ჭალისუბანი (ერედვის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31040,7 +31040,7 @@ return array (
             3 => 
             array (
               'id' => 4279,
-              'name_ka' => 'ბრილი (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'ბრილი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31103,7 +31103,7 @@ return array (
             12 => 
             array (
               'id' => 4288,
-              'name_ka' => 'თამარაშენი (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'თამარაშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31131,7 +31131,7 @@ return array (
             16 => 
             array (
               'id' => 4292,
-              'name_ka' => 'კროზა (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'კროზა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31159,7 +31159,7 @@ return array (
             20 => 
             array (
               'id' => 4296,
-              'name_ka' => 'რუსთავი (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'რუსთავი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31173,14 +31173,14 @@ return array (
             22 => 
             array (
               'id' => 4298,
-              'name_ka' => 'სვერი (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'სვერი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             23 => 
             array (
               'id' => 4299,
-              'name_ka' => 'ტბეთი (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'ტბეთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31264,7 +31264,7 @@ return array (
             35 => 
             array (
               'id' => 4311,
-              'name_ka' => 'ჭალისუბანი (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჭალისუბანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31278,7 +31278,7 @@ return array (
             37 => 
             array (
               'id' => 4313,
-              'name_ka' => 'ხეითი (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'ხეითი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31292,7 +31292,7 @@ return array (
             39 => 
             array (
               'id' => 4315,
-              'name_ka' => 'ჯაბიტა (ქურთის მუნიციპალიტეტი)',
+              'name_ka' => 'ჯაბიტა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31346,21 +31346,21 @@ return array (
             5 => 
             array (
               'id' => 4320,
-              'name_ka' => 'ახალშენი (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'ახალშენი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             6 => 
             array (
               'id' => 4321,
-              'name_ka' => 'ბადაანი (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'ბადაანი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             7 => 
             array (
               'id' => 4322,
-              'name_ka' => 'ბალთა (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'ბალთა',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31500,7 +31500,7 @@ return array (
             27 => 
             array (
               'id' => 4342,
-              'name_ka' => 'თანდიწყარო (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'თანდიწყარო',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31542,7 +31542,7 @@ return array (
             33 => 
             array (
               'id' => 4348,
-              'name_ka' => 'ლაშე (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'ლაშე',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31577,14 +31577,14 @@ return array (
             38 => 
             array (
               'id' => 4353,
-              'name_ka' => 'მეტეხი (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'მეტეხი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
             39 => 
             array (
               'id' => 4354,
-              'name_ka' => 'მუგუთი (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'მუგუთი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31605,7 +31605,7 @@ return array (
             42 => 
             array (
               'id' => 4357,
-              'name_ka' => 'ნაბაკევი (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'ნაბაკევი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31668,7 +31668,7 @@ return array (
             51 => 
             array (
               'id' => 4366,
-              'name_ka' => 'სხლითი (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'სხლითი',
               'type' => 'village',
               'is_admin_center' => false,
             ),
@@ -31759,7 +31759,7 @@ return array (
             64 => 
             array (
               'id' => 4379,
-              'name_ka' => 'ყორნისი (თიღვის მუნიციპალიტეტი)',
+              'name_ka' => 'ყორნისი',
               'type' => 'village',
               'is_admin_center' => false,
             ),

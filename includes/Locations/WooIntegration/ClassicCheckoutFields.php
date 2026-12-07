@@ -20,6 +20,7 @@ namespace CodeOn\Core\Locations\WooIntegration;
 
 defined('ABSPATH') || exit;
 
+use CodeOn\Core\Locations\Data\Repository;
 use CodeOn\Core\Locations\Settings\FieldMode;
 use CodeOn\Core\Locations\Settings\TbilisiMode;
 use CodeOn\Framework\Storage\SettingsRepository;
@@ -820,6 +821,8 @@ final class ClassicCheckoutFields
         );
         wp_localize_script('codeon-core-checkout-cascade', 'CodeOnGeo', [
             'restUrl'    => esc_url_raw(rest_url('codeon-geo/v1/')),
+            // Busts the browser's day-long cache of the lists when the dataset changes.
+            'dataVersion' => (string) (Repository::instance()->meta()['version'] ?? ''),
             'nonce'      => wp_create_nonce('wp_rest'),
             'munToState' => $this->buildMunToStateMap(),
             'i18n'    => [

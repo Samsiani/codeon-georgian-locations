@@ -161,8 +161,9 @@ final class TbilisiTab extends Tab
         $repo = Repository::instance();
         // Admin-side picker is always Georgian-only — Latin
         // transliteration in the dropdown is noise for merchants and
-        // produces redundant labels like "ნორიო (გარდაბნის
-        // მუნიციპალიტეტი) (Norio (gardabnis munitsipaliteti))".
+        // doubles every label: "ნორიო — გარდაბნის მუნიციპალიტეტი"
+        // would become "ნორიო (Norio) — გარდაბნის მუნიციპალიტეტი
+        // (Gardabani Municipality)".
         // The customer-facing Area dropdown still follows the merchant's
         // display_mode (resolved in TbilisiMode::areaList).
         $fmt  = new DisplayFormatter(['display_mode' => 'ka']);
@@ -191,12 +192,14 @@ final class TbilisiTab extends Tab
                             if ($s === null) {
                                 continue;
                             }
-                            // Dataset's name_ka already appends the
-                            // muni in parens for disambiguated entries.
+                            // Many villages share a name, so show the
+                            // municipality too, as the search results do.
+                            $mun   = $repo->municipality((string) $s['municipality_id']);
+                            $label = $fmt->label($s) . ($mun === null ? '' : ' — ' . $fmt->label($mun));
                             printf(
                                 '<option value="%s" selected>%s</option>',
                                 esc_attr((string) $sid),
-                                esc_html($fmt->label($s))
+                                esc_html($label)
                             );
                         }
                         ?>

@@ -132,9 +132,9 @@ final class TbilisiMode
             }
             $mun = $repo->municipality((string) $s['municipality_id']);
 
-            // The dataset's name_ka already appends "(<muni>)" for
-            // disambiguated settlements (ka.wikipedia convention), so
-            // the formatter-resolved label is already self-contained.
+            // The plain settlement name: the merchant picked these few
+            // areas around Tbilisi, so two of them sharing a name is
+            // not a real case.
             $areas[] = [
                 'key'             => 's' . (int) $s['id'],
                 'label'           => $fmt->label($s),
