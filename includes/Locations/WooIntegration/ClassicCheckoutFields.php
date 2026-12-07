@@ -577,7 +577,11 @@ final class ClassicCheckoutFields
         }
 
         // Inject our `municipality` field only when its mode allows it.
-        if (!$cascadeWorks) {
+        // Never in a Store API request (Checkout block): the block has its
+        // own `codeon/municipality` field, and the Store API would reject
+        // every order with "Municipality is required" for this classic
+        // key that the block never sends.
+        if (!$cascadeWorks || self::isStoreApiRequest()) {
             return $fields;
         }
         $rebuilt = [];
@@ -652,7 +656,10 @@ final class ClassicCheckoutFields
             default => $cascadeWorks,
         };
 
-        $geMuni = $cascadeWorks
+        // The classic `municipality` field. Hidden from the Store API
+        // (Checkout block), which validates required locale fields but
+        // carries the municipality as `codeon/municipality`.
+        $geMuni = $cascadeWorks && !self::isStoreApiRequest()
             ? ['required' => $munMode === FieldMode::REQUIRED, 'hidden' => false]
             : ['required' => false, 'hidden' => true];
 
@@ -674,7 +681,12 @@ final class ClassicCheckoutFields
                     'placeholder' => $cascadeWorks
                         ? __('Choose Settlement', 'codeon-georgian-locations')
                         : __('City', 'codeon-georgian-locations'),
-                ],
+                ] + ($settleMode === FieldMode::DISABLED
+                    // Settlement disabled: hide City the way WooCommerce
+                    // hides a field, so the Checkout block doesn't render
+                    // or require it either (CSS alone left it required).
+                    ? ['hidden' => true]
+                    : []),
             ]
         );
         return $locales;
@@ -753,6 +765,14 @@ final class ClassicCheckoutFields
             }
         }
         return $rebuilt;
+    }
+
+    /**
+     * True for a Store API request (the Checkout and Cart blocks).
+     */
+    private static function isStoreApiRequest(): bool
+    {
+        return function_exists('WC') && method_exists(WC(), 'is_store_api_request') && WC()->is_store_api_request();
     }
 
     public function enqueue(): void

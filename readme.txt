@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 0.5.0
+Stable tag: 0.5.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,7 +45,7 @@ The plugin adds a CodeOn menu to wp-admin. Other CodeOn plugins join the same me
 
 = Does it work with the WooCommerce Checkout block? =
 
-Yes. The picker works on the Checkout block and on the classic shortcode checkout.
+Yes. The picker works on the Checkout block and on the classic shortcode checkout. On the Checkout block, Region narrows the Municipality list, and the Settlement field suggests the settlements of the chosen municipality as the customer types.
 
 = Does it conflict with my existing Georgia state codes? =
 
@@ -82,6 +82,17 @@ Checkout, address lookups and the settlement data all run on your own site. Noth
 3. CodeOn menu with installed plugins listed underneath.
 
 == Changelog ==
+
+= 0.5.1 =
+* Checkout block: orders no longer fail with "Municipality is required". With Municipality set to Required (the default), every Checkout block order failed with this error.
+* Checkout block: choosing a Region now narrows the Municipality list to that region.
+* Checkout block: one Settlement field instead of two. WooCommerce's City field is now the Settlement field and suggests the settlements of the chosen municipality.
+* Checkout block: the fields come in the same order as on the classic checkout: Region, Municipality, Settlement, then the street address.
+* Checkout block: orders now store the region, municipality and settlement, as classic checkout orders do, and the region always matches the municipality.
+* Checkout block: with Settlement set to Disabled, the hidden City field no longer blocks the order.
+* Settlement names drop the Wikipedia note that only repeated their own municipality ("კოდალო (თელავის მუნიციპალიტეტი)" is now "კოდალო"). Latin names capitalize the notes that stay.
+* Addresses print each place once: Tbilisi shows "თბილისი (Tbilisi)" instead of the name three times; Batumi, Kutaisi and the other self-governing cities drop the repeated municipality.
+* The Tbilisi surroundings picker shows each village's municipality.
 
 = 0.5.0 =
 * First release on WordPress.org. Updates now come from WordPress.org.

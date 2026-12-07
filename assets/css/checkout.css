@@ -50,3 +50,10 @@
 .woocommerce-MyAccount-content .codeon-geo-field {
     margin-bottom: 1em;
 }
+
+/* Checkout block: keep long municipality names clear of the select's
+   arrow (WooCommerce pads the text 9px from the edge, the arrow sits
+   12–36px from it). */
+.wc-block-components-address-form select[id$="-codeon-municipality"] {
+    padding-right: 40px;
+}

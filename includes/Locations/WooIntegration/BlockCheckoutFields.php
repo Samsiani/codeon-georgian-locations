@@ -10,19 +10,21 @@
  * block-based My Account address forms.
  *
  * Strategy:
- *   - Register `codeon/municipality` (select, 77 options) — limits muns
- *     server-side; JS filters visible options by chosen state.
- *   - Register `codeon/settlement` (text + HTML5 datalist) — customer
- *     types the village name, browser autocompletes from a datalist
- *     containing all settlements of the chosen municipality. Datalist
- *     is the simplest cascading-search UX that works without React.
- *   - Inject a `<datalist>` of settlements on every block checkout page;
- *     JS narrows it down as muni changes.
+ *   - Register `codeon/municipality` (select). The country locale places
+ *     it right after Region (state), and the JS hides the options whose
+ *     region doesn't match the chosen Region.
+ *   - Settlement is WooCommerce's own City field (labelled "Settlement" by
+ *     the GE locale), placed right after Municipality. A `<datalist>` of
+ *     settlements, narrowed by JS to the chosen municipality, gives the
+ *     customer suggestions while they type. Up to 0.5.0 the block also had
+ *     a second settlement field (`codeon/settlement`) next to City; the
+ *     core field can't be hidden on the block alone, because the classic
+ *     checkout reads the same country locale.
  *
- * Server side: when the order is created, we read these custom field
- * values and write our standard `_billing_geo_*` meta + sync the
- * settlement name into the core `_billing_city` field so existing WC
- * reports and exports keep working.
+ * Server side: when the order is created, we read the municipality and
+ * the city, write our standard `_billing_geo_*` meta, set the state to
+ * the municipality's region, and store the settlement's canonical
+ * Georgian name in the core `_billing_city`, as the classic checkout does.
  *
  * @package CodeOn\Core\Locations\WooIntegration
  */
@@ -35,13 +37,13 @@ defined('ABSPATH') || exit;
 
 use CodeOn\Core\Locations\Data\DisplayFormatter;
 use CodeOn\Core\Locations\Data\Repository;
+use CodeOn\Core\Locations\Data\Transliterator;
 use CodeOn\Core\Locations\Settings\FieldMode;
 use CodeOn\Core\Locations\Settings\TbilisiMode;
 
 final class BlockCheckoutFields
 {
     public const FIELD_MUN = 'codeon/municipality';
-    public const FIELD_SET = 'codeon/settlement';
 
     public function register(): void
     {
@@ -56,9 +58,14 @@ final class BlockCheckoutFields
         }
 
         // Persist on order create — write our standard geo_* meta + sync
-        // to the core `_billing_city` so WC reports keep working.
+        // to the core `_billing_city` so WC reports keep working. Runs
+        // before the Store API validates the order's address.
         add_action('woocommerce_store_api_checkout_update_order_from_request',
             [$this, 'syncToOrderMeta'], 10, 2);
+
+        // Block field order: Region → Municipality → Settlement → Address.
+        // After ClassicCheckoutFields::extendGeorgiaLocale (priority 10).
+        add_filter('woocommerce_get_country_locale', [$this, 'orderBlockFields'], 20);
 
         // Inject the <datalist> into the checkout page footer.
         add_action('wp_footer', [$this, 'renderDatalist']);
@@ -81,12 +88,11 @@ final class BlockCheckoutFields
             return;
         }
 
-        $munMode    = FieldMode::resolve(FieldMode::FIELD_MUNICIPALITY);
-        $settleMode = FieldMode::resolve(FieldMode::FIELD_SETTLEMENT);
+        $munMode = FieldMode::resolve(FieldMode::FIELD_MUNICIPALITY);
 
         // If Municipality is Disabled, fall back entirely to vanilla WC
-        // address (no custom muni field, no custom settlement field —
-        // the WC `city` field handles settlement input as plain text).
+        // address (no custom muni field — the WC `city` field handles
+        // settlement input as plain text).
         if ($munMode === FieldMode::DISABLED) {
             return;
         }
@@ -96,17 +102,15 @@ final class BlockCheckoutFields
         $opts = (array) get_option('codeon_core_settings', []);
         $showOccupied = (bool) ($opts['show_occupied'] ?? false);
 
-        // Build the municipality options as a flat list — 77 total. JS
-        // hides options whose region doesn't match the chosen state.
+        // Build the municipality options as a flat list, grouped by region
+        // in dataset order. Plain municipality names, as on the classic
+        // checkout: JS hides the options whose region doesn't match the
+        // chosen Region.
         $munOptions = [];
         foreach ($repo->regions(includeOccupied: $showOccupied) as $region) {
             foreach ($region['municipalities'] as $m) {
                 if (!$showOccupied && $m['occupied']) continue;
-                $munOptions[$m['id']] = sprintf(
-                    '%s — %s',
-                    $fmt->label(['name_ka' => $region['name_ka'], 'name_en' => $region['name_en']]),
-                    $fmt->label($m)
-                );
+                $munOptions[$m['id']] = $fmt->label($m);
             }
         }
 
@@ -128,24 +132,6 @@ final class BlockCheckoutFields
             'validate_callback' => [$this, 'validateMunicipality'],
             'sanitize_callback' => static fn(string $v): string => sanitize_key($v),
         ]);
-
-        // Settlement: only register when its mode allows. When disabled,
-        // the WC vanilla `city` field carries the value instead.
-        if ($settleMode !== FieldMode::DISABLED) {
-            woocommerce_register_additional_checkout_field([
-                'id'         => self::FIELD_SET,
-                'label'      => __('Settlement (city / town / village)', 'codeon-georgian-locations'),
-                'location'   => 'address',
-                'type'       => 'text',
-                'required'   => $settleMode === FieldMode::REQUIRED,
-                'attributes' => [
-                    'autocomplete'    => 'address-level2',
-                    'data-codeon-geo' => 'settlement',
-                ],
-                'validate_callback' => [$this, 'validateSettlement'],
-                'sanitize_callback' => static fn(string $v): string => sanitize_text_field($v),
-            ]);
-        }
     }
 
     public function validateMunicipality(mixed $value): \WP_Error|null
@@ -159,70 +145,144 @@ final class BlockCheckoutFields
         return null;
     }
 
-    public function validateSettlement(mixed $value): \WP_Error|null
-    {
-        $value = is_string($value) ? $value : '';
-        if ($value === '') return null;
-        // Settlement is free text matched against the dataset — but WC
-        // posts every block-checkout field with a stable schema, so a
-        // value-presence check is enough here. Cross-validation against
-        // the chosen municipality runs in syncToOrderMeta.
-        return null;
-    }
-
     /**
+     * Store the block checkout's location choices on the order.
+     *
+     * Runs on `woocommerce_store_api_checkout_update_order_from_request`,
+     * after WooCommerce has copied the additional fields onto the order
+     * and before it validates the address, so the state set here is the
+     * one that gets validated.
+     *
      * @param \WC_Order $order
      */
-    public function syncToOrderMeta($order, \WP_REST_Request $request): void
+    public function syncToOrderMeta($order, ?\WP_REST_Request $request = null): void
     {
         if (!$order instanceof \WC_Order) return;
-        if ($order->get_billing_country() !== 'GE') return;
 
-        // Block-checkout custom fields land in WC's address-meta map under
-        // namespace `_<location>_<plugin/field>`. Read both billing &
-        // shipping contexts.
         $repo = Repository::instance();
 
         foreach (['billing', 'shipping'] as $ctx) {
-            // WC normalizes "/" to "_" in meta keys — `codeon/municipality`
-            // becomes `_billing_codeon_municipality`.
-            $munId = (string) $order->get_meta('_' . $ctx . '_codeon_municipality');
-            $setNm = (string) $order->get_meta('_' . $ctx . '_codeon_settlement');
+            if ($order->{"get_{$ctx}_country"}() !== 'GE') {
+                continue;
+            }
 
-            if ($munId !== '') {
-                $mun = $repo->municipality($munId);
-                if ($mun !== null) {
-                    $order->update_meta_data("_{$ctx}_geo_municipality_id",    $mun['id']);
-                    $order->update_meta_data("_{$ctx}_geo_municipality_label", $mun['name_ka']);
-                    $order->update_meta_data("_{$ctx}_geo_region_id",          $mun['region_id']);
+            // WooCommerce stores additional address fields as
+            // `_wc_billing/<field id>` / `_wc_shipping/<field id>`.
+            $munId = (string) $order->get_meta('_wc_' . $ctx . '/' . self::FIELD_MUN);
+            $mun   = $munId !== '' ? $repo->municipality($munId) : null;
 
-                    // Settlement: try to match the typed string against
-                    // the muni's settlements. If matched, save the id +
-                    // sync the canonical Georgian name into core `city`.
-                    if ($setNm !== '') {
-                        $needle = mb_strtolower($setNm);
-                        foreach ($mun['settlements'] as $s) {
-                            if (mb_strtolower($s['name_ka']) === $needle) {
-                                $order->update_meta_data("_{$ctx}_geo_settlement_id",   (int) $s['id']);
-                                $order->update_meta_data("_{$ctx}_geo_settlement_name", $s['name_ka']);
-                                $setterCity = "set_{$ctx}_city";
-                                if (method_exists($order, $setterCity)) {
-                                    $order->{$setterCity}($s['name_ka']);
-                                }
-                                break;
-                            }
-                        }
-                    }
+            if ($mun === null) {
+                // A retried checkout reuses the draft order: drop data
+                // left over from an earlier attempt.
+                foreach (['region_id', 'municipality_id', 'municipality_label', 'settlement_id', 'settlement_name'] as $key) {
+                    $order->delete_meta_data("_{$ctx}_geo_{$key}");
                 }
+                continue;
+            }
+
+            // The state must be the municipality's region. JS keeps them
+            // in step; without JS a hidden Region keeps the block's
+            // pre-filled store state (e.g. TB), so fix it here.
+            $region = $repo->region((string) $mun['region_id']);
+            if ($region !== null && $order->{"get_{$ctx}_state"}() !== $region['wc_state_code']) {
+                $order->{"set_{$ctx}_state"}($region['wc_state_code']);
+            }
+
+            $order->update_meta_data("_{$ctx}_geo_region_id",          $mun['region_id']);
+            $order->update_meta_data("_{$ctx}_geo_municipality_id",    $mun['id']);
+            $order->update_meta_data("_{$ctx}_geo_municipality_label", $mun['name_ka']);
+
+            // Settlement is the core City field. When it names one of the
+            // municipality's settlements, store its id and its canonical
+            // Georgian name, as the classic checkout does. Anything else
+            // stays as the customer typed it.
+            $settlement = self::matchSettlement($mun, (string) $order->{"get_{$ctx}_city"}());
+            if ($settlement !== null) {
+                $order->update_meta_data("_{$ctx}_geo_settlement_id",   (int) $settlement['id']);
+                $order->update_meta_data("_{$ctx}_geo_settlement_name", $settlement['name_ka']);
+                $order->{"set_{$ctx}_city"}($settlement['name_ka']);
+            } else {
+                $order->delete_meta_data("_{$ctx}_geo_settlement_id");
+                $order->delete_meta_data("_{$ctx}_geo_settlement_name");
             }
         }
         $order->save();
     }
 
     /**
+     * Find the settlement of $mun that $typed names: its Georgian name or
+     * its Latin transliteration, with or without the "(… municipality)"
+     * suffix some names carry. Case-insensitive.
+     *
+     * @param array<string,mixed> $mun
+     * @return array<string,mixed>|null
+     */
+    private static function matchSettlement(array $mun, string $typed): ?array
+    {
+        $needle = mb_strtolower(trim($typed));
+        if ($needle === '') {
+            return null;
+        }
+        foreach ($mun['settlements'] as $s) {
+            $ka   = (string) $s['name_ka'];
+            $base = trim((string) preg_replace('/\s*\(.*\)$/u', '', $ka));
+            foreach ([$ka, $base] as $name) {
+                $candidates = [
+                    $name,
+                    Transliterator::toLatin($name, true),
+                    Transliterator::toLatin($name, false),
+                    Transliterator::bilingual($name, true),
+                    Transliterator::bilingual($name, false),
+                ];
+                foreach ($candidates as $candidate) {
+                    if (mb_strtolower($candidate) === $needle) {
+                        return $s;
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Place the block checkout's location fields in cascade order:
+     * Region → Municipality → Settlement → Address. The Checkout block
+     * orders fields by the country locale's `priority`.
+     *
+     * Core fields get the priorities they already have on the classic
+     * checkout (WooCommerce's default address fields, which
+     * ClassicCheckoutFields sets to Region 45 / Settlement 47), so the
+     * classic form keeps its order. The classic checkout ignores the
+     * `codeon/municipality` entry.
+     *
+     * @param array<string, array<string,mixed>> $locales
+     * @return array<string, array<string,mixed>>
+     */
+    public function orderBlockFields(array $locales): array
+    {
+        if (TbilisiMode::isActive() || FieldMode::isDisabled(FieldMode::FIELD_MUNICIPALITY)) {
+            return $locales;
+        }
+        $defaults = WC()->countries->get_default_address_fields();
+        $ge       = (array) ($locales['GE'] ?? []);
+
+        foreach (['state', 'city', 'address_1', 'address_2'] as $key) {
+            if (isset($defaults[$key]['priority']) && !isset($ge[$key]['priority'])) {
+                $ge[$key]['priority'] = (int) $defaults[$key]['priority'];
+            }
+        }
+        if (isset($ge['state']['priority'])) {
+            $ge[self::FIELD_MUN]['priority'] = (int) $ge['state']['priority'] + 1;
+        }
+
+        $locales['GE'] = $ge;
+        return $locales;
+    }
+
+    /**
      * Inject the master <datalist> of settlements once per page. The
-     * cascade JS narrows the list down by mutating its <option>
-     * elements based on the selected municipality.
+     * cascade JS binds it to the block's City (Settlement) input and
+     * narrows it to the municipality chosen in the same address form.
      *
      * Datalist is only useful on pages with a checkout / cart / address
      * form — gate to those pages to keep page weight off the rest of
@@ -247,11 +307,13 @@ final class BlockCheckoutFields
             foreach ($region['municipalities'] as $m) {
                 if (!$showOccupied && $m['occupied']) continue;
                 foreach ($m['settlements'] as $s) {
+                    // Georgian value (what the classic checkout stores);
+                    // the label lets Latin typing find it ("Kondoli").
                     printf(
                         '<option value="%s" data-mun="%s" label="%s"></option>',
                         esc_attr($s['name_ka']),
                         esc_attr($m['id']),
-                        esc_attr($fmt->label($m))
+                        esc_attr($fmt->label($s))
                     );
                 }
             }
@@ -280,13 +342,37 @@ final class BlockCheckoutFields
         wp_enqueue_script(
             'codeon-core-blocks-cascade',
             CODEON_CORE_URL . 'assets/js/blocks-cascade.js',
-            [],
+            ['wp-data'],
             CODEON_CORE_VERSION,
             true
         );
         wp_localize_script('codeon-core-blocks-cascade', 'CodeOnGeoBlocks', [
-            'restUrl' => esc_url_raw(rest_url('codeon-geo/v1/')),
+            'munToState'   => self::munToState(),
+            // Filter municipalities by Region only when the customer can
+            // see and pick a Region; when it's hidden, JS fills it in.
+            'filterByRegion' => !FieldMode::isDisabled(FieldMode::FIELD_REGION),
         ]);
+    }
+
+    /**
+     * [municipality id => WooCommerce state code] for the cascade JS.
+     *
+     * @return array<string,string>
+     */
+    private static function munToState(): array
+    {
+        $repo = Repository::instance();
+        $opts = (array) get_option('codeon_core_settings', []);
+        $showOccupied = (bool) ($opts['show_occupied'] ?? false);
+
+        $out = [];
+        foreach ($repo->regions(includeOccupied: $showOccupied) as $region) {
+            foreach ($region['municipalities'] as $m) {
+                if (!$showOccupied && $m['occupied']) continue;
+                $out[$m['id']] = $region['wc_state_code'];
+            }
+        }
+        return $out;
     }
 
     private static function isCheckoutOrAddressPage(): bool
