@@ -607,6 +607,18 @@ final class ClassicCheckoutFields
      */
     public function extendGeorgiaLocale(array $locales): array
     {
+        // "Hide Postcode": hide it the way WooCommerce hides a field, so
+        // the Checkout block doesn't require it either. CSS alone left it
+        // required there and every block order failed with "Please enter
+        // a valid postal code".
+        $opts = (array) get_option('codeon_core_settings', []);
+        if (!empty($opts['hide_postcode_field'])) {
+            $locales['GE'] = array_replace_recursive(
+                $locales['GE'] ?? [],
+                ['postcode' => ['required' => false, 'hidden' => true]]
+            );
+        }
+
         // Tbilisi-mode locale: state is always required (defaulted to
         // TB and hidden), city is required (Area picker in Mode B,
         // hidden+defaulted in Mode A). Municipality is irrelevant

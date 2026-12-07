@@ -77,9 +77,12 @@ Checkout, address lookups and the settlement data all run on your own site. Noth
 
 == Screenshots ==
 
-1. Cascading address picker on the WooCommerce checkout — Region, Municipality, Settlement.
-2. Diagnostics tab showing dataset size and version.
-3. CodeOn menu with installed plugins listed underneath.
+1. Checkout block: Region narrows the Municipality list, and Settlement suggests the villages of the chosen municipality.
+2. Classic checkout: the Settlement list is searchable in Georgian or Latin letters.
+3. Order received: the address shows settlement, municipality and region.
+4. Orders list: every order carries a clean Georgian address, with the region in both languages.
+5. Settings: label language, and whether Region, Municipality and Settlement are required, optional or hidden.
+6. Tbilisi-area mode: checkout limited to Tbilisi and the nearby settlements you pick.
 
 == Changelog ==
 
@@ -93,6 +96,8 @@ Checkout, address lookups and the settlement data all run on your own site. Noth
 * Settlement names drop the Wikipedia note that only repeated their own municipality ("კოდალო (თელავის მუნიციპალიტეტი)" is now "კოდალო"). Latin names capitalize the notes that stay.
 * Addresses print each place once: Tbilisi shows "თბილისი (Tbilisi)" instead of the name three times; Batumi, Kutaisi and the other self-governing cities drop the repeated municipality.
 * The Tbilisi surroundings picker shows each village's municipality.
+* Checkout block: with "Hide Postcode" on, orders no longer fail with "Please enter a valid postal code" on the hidden field.
+* Checkout block: Municipality gets its own row, so long names like "თელავის მუნიციპალიტეტი (Telavi Municipality)" are no longer cut off.
 
 = 0.5.0 =
 * First release on WordPress.org. Updates now come from WordPress.org.

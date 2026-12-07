@@ -57,3 +57,12 @@
 .wc-block-components-address-form select[id$="-codeon-municipality"] {
     padding-right: 40px;
 }
+
+/* Checkout block: Municipality on its own full-width row. WooCommerce
+   gives every address field half the row, which cut bilingual names
+   ("თელავის მუნიციპალიტეტი (Telavi Municipality)") off mid-word.
+   Four classes: WooCommerce's half-width rule has three and may load
+   after this file. */
+.wc-block-components-form .wc-block-components-address-form .wc-block-components-select-input.wc-block-components-select-input-codeon-municipality {
+    flex-basis: 100%;
+}
