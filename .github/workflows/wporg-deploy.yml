@@ -9,8 +9,12 @@ name: Deploy to WordPress.org
 # WordPress.org listing (folder codeon-core) update from GitHub releases
 # and must not receive this build.
 #
-# Run it by hand (Actions → Deploy to WordPress.org → Run workflow) to
-# build the ZIP only, as a downloadable artifact, without touching SVN.
+# Run it by hand (Actions → Deploy to WordPress.org → Run workflow):
+#   - as is: builds the ZIP only, as a downloadable artifact, without
+#     touching SVN;
+#   - with "Assets only" ticked: commits .wordpress-org/ (banners, icons,
+#     screenshot-N.png) to SVN assets/ and nothing else, so the plugin
+#     page's artwork and screenshots change without a new version.
 #
 # Needs repository secrets SVN_USERNAME (codeon) and SVN_PASSWORD (the
 # SVN password from profiles.wordpress.org → Account & Security).
@@ -22,6 +26,11 @@ on:
     tags:
       - 'v*.*.*'
   workflow_dispatch:
+    inputs:
+      assets_only:
+        description: 'Assets only: upload .wordpress-org/ (banners, icons, screenshots) to WordPress.org, no build'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -32,6 +41,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_dispatch' || !inputs.assets_only
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -121,4 +131,48 @@ jobs:
 
           svn status
           svn commit -m "Release $VERSION" --non-interactive --no-auth-cache \
+            --username "$SVN_USERNAME" --password "$SVN_PASSWORD"
+
+  # Run by hand with "Assets only": the plugin page's artwork and
+  # screenshots, without a new version. trunk/ and tags/ are untouched.
+  assets:
+    if: github.event_name == 'workflow_dispatch' && inputs.assets_only
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SLUG: codeon-georgian-locations
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Commit .wordpress-org/ to WordPress.org SVN assets/
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "$SVN_USERNAME" ] || [ -z "$SVN_PASSWORD" ]; then
+            echo "::error::Add the SVN_USERNAME and SVN_PASSWORD repository secrets first."
+            exit 1
+          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq subversion > /dev/null
+
+          SVN_DIR="$RUNNER_TEMP/svn"
+          svn checkout --depth immediates "https://plugins.svn.wordpress.org/$SLUG" "$SVN_DIR"
+          cd "$SVN_DIR"
+          svn update --set-depth infinity assets
+
+          rsync -rc --delete "$GITHUB_WORKSPACE/.wordpress-org/" assets/
+          svn add --force assets > /dev/null
+          svn status assets | awk '/^!/ {print $2}' | xargs -r svn delete
+          for f in assets/*.png; do [ -e "$f" ] && svn propset -q svn:mime-type image/png "$f"; done
+          for f in assets/*.svg; do [ -e "$f" ] && svn propset -q svn:mime-type image/svg+xml "$f"; done
+
+          svn status assets
+          if [ -z "$(svn status assets)" ]; then
+            echo "assets/ already matches .wordpress-org/. Nothing to commit."
+            exit 0
+          fi
+          svn commit assets -m "Update plugin page artwork and screenshots" --non-interactive --no-auth-cache \
             --username "$SVN_USERNAME" --password "$SVN_PASSWORD"
