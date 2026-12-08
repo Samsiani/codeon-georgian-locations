@@ -88,6 +88,7 @@ Checkout, address lookups and the settlement data all run on your own site. Noth
 
 = 0.5.2 =
 * Tested with WordPress 7.2 and PHP 8.6.
+* Fixed: on the block checkout, a returning customer's saved shipping address showed "{municipality_label}" in it. Emails, invoices and orders still show the municipality on its own line.
 * Updated the shared CodeOn framework to 0.3.29. Nothing changes on this plugin's screens.
 
 = 0.5.1 =
