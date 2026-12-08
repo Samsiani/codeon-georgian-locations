@@ -28,7 +28,7 @@ use WP_REST_Response;
 
 final class Controller
 {
-    private const NAMESPACE = 'codeon-geo/v1';
+    private const REST_NAMESPACE = 'codeon-geo/v1';
 
     public function __construct(private readonly SettingsRepository $settings) {}
 
@@ -46,13 +46,13 @@ final class Controller
                 'default' => 'auto',
             ],
         ];
-        register_rest_route(self::NAMESPACE, '/regions', [
+        register_rest_route(self::REST_NAMESPACE, '/regions', [
             'methods'             => 'GET',
             'permission_callback' => '__return_true',
             'args'                => $args,
             'callback'            => [$this, 'regions'],
         ]);
-        register_rest_route(self::NAMESPACE, '/regions/(?P<id>[a-z0-9-]+)/municipalities', [
+        register_rest_route(self::REST_NAMESPACE, '/regions/(?P<id>[a-z0-9-]+)/municipalities', [
             'methods'             => 'GET',
             'permission_callback' => '__return_true',
             'args'                => $args + [
@@ -60,7 +60,7 @@ final class Controller
             ],
             'callback'            => [$this, 'municipalities'],
         ]);
-        register_rest_route(self::NAMESPACE, '/municipalities/(?P<id>[a-z0-9-]+)/settlements', [
+        register_rest_route(self::REST_NAMESPACE, '/municipalities/(?P<id>[a-z0-9-]+)/settlements', [
             'methods'             => 'GET',
             'permission_callback' => '__return_true',
             'args'                => $args + [
@@ -68,7 +68,7 @@ final class Controller
             ],
             'callback'            => [$this, 'settlements'],
         ]);
-        register_rest_route(self::NAMESPACE, '/search', [
+        register_rest_route(self::REST_NAMESPACE, '/search', [
             'methods'             => 'GET',
             'permission_callback' => '__return_true',
             'args'                => $args + [
