@@ -2,10 +2,10 @@
 Contributors: codeon
 Tags: woocommerce, georgia, address, checkout, location
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 0.5.1
+Stable tag: 0.5.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,11 @@ Checkout, address lookups and the settlement data all run on your own site. Noth
 6. Tbilisi-area mode: checkout limited to Tbilisi and the nearby settlements you pick.
 
 == Changelog ==
+
+= 0.5.2 =
+* Tested with WordPress 7.2 and PHP 8.6.
+* Fixed: on the block checkout, a returning customer's saved shipping address showed "{municipality_label}" in it. Emails, invoices and orders still show the municipality on its own line.
+* Updated the shared CodeOn framework to 0.3.29. Nothing changes on this plugin's screens.
 
 = 0.5.1 =
 * Checkout block: orders no longer fail with "Municipality is required". With Municipality set to Required (the default), every Checkout block order failed with this error.

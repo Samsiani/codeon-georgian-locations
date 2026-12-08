@@ -6,6 +6,14 @@ All notable changes to the CodeOn Plugin Framework. Format: [Keep a Changelog](h
 
 ## [Unreleased]
 
+## [0.3.29] — 2026-12-09
+
+### Changed — WordPress 7.2 and PHP 8.6
+
+- **`Updates\UpdateChecker::pluginsApi()`** now passes the manifest's `tested` value into the "View details" popup too, so it shows which WordPress version the update was tested with (the update row already had it). A manifest without `tested` gives `''`.
+- Tests: `tests/Updates/UpdateCheckerTest.php`; the test bootstrap gained site-transient stubs and uses `spl_object_id()` (PHP 8.6 deprecates `spl_object_hash()`).
+- PHPStan (`composer stan`) now checks against the WordPress 7.2 and WooCommerce stubs (`php-stubs/wordpress-stubs` ^7.2, `php-stubs/woocommerce-stubs` ^11.3) through `phpstan.neon.dist`. Without them it reported 778 "function not found" errors. The 38 level-8 findings that remain in existing code are recorded in `phpstan-baseline.neon`; new code must pass clean.
+
 ## [0.3.28] — 2026-11-29
 
 ### Added — WordPress.org builds of free plugins

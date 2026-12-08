@@ -32,15 +32,17 @@ final class AddressFormat
      */
     public function format(array $formats): array
     {
+        // Only placeholders WooCommerce knows: the block checkout copies
+        // this format into the page and fills those alone, so a key of our
+        // own showed raw in its address card ("{municipality_label}").
         // {name}
         // {company} (optional)
         // {address_1}
         // {address_2}
-        // {city}                 ← settlement
-        // {municipality_label}    ← our injected key
+        // {city}                 ← settlement, municipality on its own line (replacements())
         // {state}, {postcode}    ← region + postcode
         // {country}
-        $formats['GE'] = "{name}\n{company}\n{address_1}\n{address_2}\n{city}\n{municipality_label}\n{state}, {postcode}\n{country}";
+        $formats['GE'] = "{name}\n{company}\n{address_1}\n{address_2}\n{city}\n{state}, {postcode}\n{country}";
         return $formats;
     }
 
@@ -72,9 +74,17 @@ final class AddressFormat
                 $replacements['{city}']       = '';
                 $replacements['{city_upper}'] = '';
             }
+
+            // The municipality's own line, right after the settlement.
+            if ($munLabel !== '') {
+                $settlement             = (string) ($replacements['{city}'] ?? '');
+                $replacements['{city}'] = $settlement === '' ? $munLabel : $settlement . "\n" . $munLabel;
+            }
         }
 
-        $replacements['{municipality_label}'] = $munLabel;
+        // No longer in any format of ours (see format()); a format that
+        // still names it prints nothing raw.
+        $replacements['{municipality_label}'] = '';
         return $replacements;
     }
 

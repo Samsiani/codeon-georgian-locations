@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8988db90499d554a358e065adf0c39d4",
+    "content-hash": "6eee48a39e0092056c69a7608eb30cbc",
     "packages": [
         {
             "name": "automattic/jetpack-autoloader",
@@ -73,22 +73,24 @@
         },
         {
             "name": "codeon/framework",
-            "version": "0.3.28",
+            "version": "0.3.29",
             "source": {
                 "type": "git",
                 "url": "git@github.com:Samsiani/codeon-plugin-basic-architecture.git",
-                "reference": "e5ec4c786960c9648ed001ceb685844f11e71f94"
+                "reference": "7aeadc0b102144ccba1c51f01a58fc00a7262c9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Samsiani/codeon-plugin-basic-architecture/zipball/e5ec4c786960c9648ed001ceb685844f11e71f94",
-                "reference": "e5ec4c786960c9648ed001ceb685844f11e71f94",
+                "url": "https://api.github.com/repos/Samsiani/codeon-plugin-basic-architecture/zipball/7aeadc0b102144ccba1c51f01a58fc00a7262c9a",
+                "reference": "7aeadc0b102144ccba1c51f01a58fc00a7262c9a",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.1"
             },
             "require-dev": {
+                "php-stubs/woocommerce-stubs": "^11.3",
+                "php-stubs/wordpress-stubs": "^7.2",
                 "phpstan/phpstan": "^1.11",
                 "phpunit/phpunit": "^10.5"
             },
@@ -108,7 +110,7 @@
                     "phpunit"
                 ],
                 "stan": [
-                    "phpstan analyse src --level=8"
+                    "phpstan analyse --memory-limit=2G"
                 ]
             },
             "license": [
@@ -117,10 +119,10 @@
             "description": "Shared admin UI + chrome + hub menu + license/update plumbing for CodeOn WooCommerce plugins (codeon.ge).",
             "homepage": "https://github.com/Samsiani/codeon-plugin-basic-architecture",
             "support": {
-                "source": "https://github.com/Samsiani/codeon-plugin-basic-architecture/tree/v0.3.28",
+                "source": "https://github.com/Samsiani/codeon-plugin-basic-architecture/tree/v0.3.29",
                 "issues": "https://github.com/Samsiani/codeon-plugin-basic-architecture/issues"
             },
-            "time": "2026-12-04T09:11:27+00:00"
+            "time": "2026-12-08T20:11:47+00:00"
         }
     ],
     "packages-dev": [],

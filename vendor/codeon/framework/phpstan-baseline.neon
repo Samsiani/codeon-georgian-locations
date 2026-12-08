@@ -1,0 +1,191 @@
+parameters:
+	ignoreErrors:
+		-
+			message: "#^Parameter \\#1 \\$hook_name of function do_action expects non\\-empty\\-string, string given\\.$#"
+			count: 1
+			path: src/Admin/Assets.php
+
+		-
+			message: "#^Property CodeOn\\\\Framework\\\\Admin\\\\LicenseTab\\:\\:\\$presenter is never read, only written\\.$#"
+			count: 1
+			path: src/Admin/LicenseTab.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Admin\\\\Page\\:\\:dispatchLegacy\\(\\) has parameter \\$posted with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Admin/Page.php
+
+		-
+			message: "#^Parameter \\#1 of callable callable\\(array\\<string, mixed\\>\\)\\: void expects array\\<string, mixed\\>, array\\<int\\|string, mixed\\> given\\.$#"
+			count: 1
+			path: src/Admin/Page.php
+
+		-
+			message: "#^Parameter \\#2 \\$posted of static method CodeOn\\\\Framework\\\\Schema\\\\FieldValidator\\:\\:process\\(\\) expects array\\<string, mixed\\>, array\\<int\\|string, mixed\\> given\\.$#"
+			count: 1
+			path: src/Admin/Page.php
+
+		-
+			message: "#^Parameter \\#4 \\$menu_slug of function add_menu_page expects non\\-falsy\\-string, string given\\.$#"
+			count: 1
+			path: src/Admin/Page.php
+
+		-
+			message: "#^Call to an undefined method WP_Upgrader_Skin\\:\\:get_errors\\(\\)\\.$#"
+			count: 1
+			path: src/Extensions/InstallController.php
+
+		-
+			message: "#^Else branch is unreachable because ternary operator condition is always true\\.$#"
+			count: 1
+			path: src/Extensions/InstallController.php
+
+		-
+			message: "#^Parameter \\#2 \\$args of function wp_remote_post expects array\\{method\\?\\: string, timeout\\?\\: float, redirection\\?\\: int, httpversion\\?\\: string, user\\-agent\\?\\: string, reject_unsafe_urls\\?\\: bool, blocking\\?\\: bool, headers\\?\\: array\\|string, \\.\\.\\.\\}, array\\{timeout\\: 12, headers\\: array\\{Content\\-Type\\: 'application/json', Accept\\: 'application/json'\\}, body\\: non\\-empty\\-string\\|false\\} given\\.$#"
+			count: 1
+			path: src/License/LicenseClient.php
+
+		-
+			message: "#^Parameter \\#2 \\$args of function wp_remote_post expects array\\{method\\?\\: string, timeout\\?\\: float, redirection\\?\\: int, httpversion\\?\\: string, user\\-agent\\?\\: string, reject_unsafe_urls\\?\\: bool, blocking\\?\\: bool, headers\\?\\: array\\|string, \\.\\.\\.\\}, array\\{timeout\\: 5, headers\\: array\\{Content\\-Type\\: 'application/json', Accept\\: 'application/json'\\}, body\\: non\\-empty\\-string\\|false\\} given\\.$#"
+			count: 1
+			path: src/License/LicenseClient.php
+
+		-
+			message: "#^Parameter \\#2 \\$args of function wp_remote_post expects array\\{method\\?\\: string, timeout\\?\\: float, redirection\\?\\: int, httpversion\\?\\: string, user\\-agent\\?\\: string, reject_unsafe_urls\\?\\: bool, blocking\\?\\: bool, headers\\?\\: array\\|string, \\.\\.\\.\\}, array\\{timeout\\: 5, blocking\\: false, headers\\: array\\{Content\\-Type\\: 'application/json'\\}, body\\: non\\-empty\\-string\\|false\\} given\\.$#"
+			count: 1
+			path: src/License/TamperHeartbeat.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Logging\\\\Logger\\:\\:critical\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Logging/Logger.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Logging\\\\Logger\\:\\:debug\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Logging/Logger.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Logging\\\\Logger\\:\\:error\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Logging/Logger.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Logging\\\\Logger\\:\\:info\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Logging/Logger.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Logging\\\\Logger\\:\\:warning\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Logging/Logger.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Logging\\\\Logger\\:\\:write\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Logging/Logger.php
+
+		-
+			message: "#^Static property CodeOn\\\\Framework\\\\Logging\\\\Logger\\:\\:\\$wcLogger \\(WC_Logger\\|null\\) does not accept WC_Logger_Interface\\.$#"
+			count: 1
+			path: src/Logging/Logger.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\Plugin\\\\HubRegistry\\:\\:resolveTopLevelConfig\\(\\) should return array\\{label\\: string, icon\\: string, position\\: int, capability\\: string, dashboardCallback\\: \\(callable\\(\\)\\: mixed\\)\\|null\\} but returns non\\-empty\\-array\\.$#"
+			count: 1
+			path: src/Plugin/HubRegistry.php
+
+		-
+			message: "#^Parameter \\#5 \\$menu_slug of function add_submenu_page expects non\\-falsy\\-string, string given\\.$#"
+			count: 1
+			path: src/Plugin/HubRegistry.php
+
+		-
+			message: "#^Match arm is unreachable because previous comparison is always true\\.$#"
+			count: 1
+			path: src/Schema/FieldRenderer.php
+
+		-
+			message: "#^Parameter \\#1 \\$text of function esc_attr expects float\\|int\\|string, string\\|false given\\.$#"
+			count: 1
+			path: src/Schema/FieldRenderer.php
+
+		-
+			message: "#^Access to an undefined property object\\:\\:\\$response\\.$#"
+			count: 1
+			path: src/Updates/UpdateChecker.php
+
+		-
+			message: "#^Offset 'banners' on array\\{icons\\: array\\<string, string\\>, banners\\: array\\<string, string\\>\\} on left side of \\?\\? always exists and is not nullable\\.$#"
+			count: 1
+			path: src/Updates/UpdateChecker.php
+
+		-
+			message: "#^Offset 'icons' on array\\{icons\\: array\\<string, string\\>, banners\\: array\\<string, string\\>\\} on left side of \\?\\? always exists and is not nullable\\.$#"
+			count: 1
+			path: src/Updates/UpdateChecker.php
+
+		-
+			message: "#^Property CodeOn\\\\Framework\\\\Updates\\\\UpdateChecker\\:\\:\\$assetPack \\(array\\{icons\\: array\\<string, string\\>, banners\\: array\\<string, string\\>\\}\\|null\\) does not accept array\\{icons\\?\\: array\\<string, string\\>, banners\\?\\: array\\<string, string\\>\\}\\|null\\.$#"
+			count: 1
+			path: src/Updates/UpdateChecker.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\WooCommerce\\\\AbstractGateway\\:\\:logDebug\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/WooCommerce/AbstractGateway.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\WooCommerce\\\\AbstractGateway\\:\\:logError\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/WooCommerce/AbstractGateway.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\WooCommerce\\\\AbstractGateway\\:\\:logInfo\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/WooCommerce/AbstractGateway.php
+
+		-
+			message: "#^Method CodeOn\\\\Framework\\\\WooCommerce\\\\AbstractShippingMethod\\:\\:is_available\\(\\) has parameter \\$package with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/WooCommerce/AbstractShippingMethod.php
+
+		-
+			message: "#^Parameter \\#2 \\$args of function wp_remote_request expects array\\{method\\?\\: string, timeout\\?\\: float, redirection\\?\\: int, httpversion\\?\\: string, user\\-agent\\?\\: string, reject_unsafe_urls\\?\\: bool, blocking\\?\\: bool, headers\\?\\: array\\|string, \\.\\.\\.\\}, array\\{method\\: string, timeout\\: 15, sslverify\\: true, headers\\: non\\-empty\\-array\\<string, string\\>, body\\?\\: non\\-empty\\-string\\|false\\} given\\.$#"
+			count: 1
+			path: src/WooCommerce/Payments/BogPayments/Client.php
+
+		-
+			message: "#^Parameter \\#2 \\$domain of function __ expects literal\\-string, string given\\.$#"
+			count: 4
+			path: src/WooCommerce/Payments/InstallmentEstimator.php
+
+		-
+			message: "#^Call to an undefined method WC_Data_Store\\:\\:clear_cached_data\\(\\)\\.$#"
+			count: 1
+			path: src/WooCommerce/Payments/PaidOrders.php
+
+		-
+			message: "#^Call to static method get_orders_table_name\\(\\) on an unknown class Automattic\\\\WooCommerce\\\\Internal\\\\DataStores\\\\Orders\\\\OrdersTableDataStore\\.$#"
+			count: 1
+			path: src/WooCommerce/Payments/PaidOrders.php
+
+		-
+			message: "#^Else branch is unreachable because ternary operator condition is always true\\.$#"
+			count: 1
+			path: src/WooCommerce/Payments/ProductCalculator.php
+
+		-
+			message: "#^Parameter \\#1 \\$tag of function add_shortcode expects non\\-empty\\-string, string given\\.$#"
+			count: 1
+			path: src/WooCommerce/Payments/ProductCalculator.php
+
+		-
+			message: "#^Parameter \\#2 \\$domain of function __ expects literal\\-string, string given\\.$#"
+			count: 38
+			path: src/WooCommerce/Payments/ProductCalculator.php
+
+		-
+			message: "#^Parameter \\#4 \\$domain of function _n expects literal\\-string, string given\\.$#"
+			count: 1
+			path: src/WooCommerce/Payments/ProductCalculator.php

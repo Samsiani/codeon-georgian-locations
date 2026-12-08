@@ -12,6 +12,7 @@ require __DIR__ . '/../vendor/autoload.php';
 
 const HOUR_IN_SECONDS = 3600;
 const DAY_IN_SECONDS = 86400;
+const MINUTE_IN_SECONDS = 60;
 
 function wp_test_reset(): void
 {
@@ -22,9 +23,9 @@ wp_test_reset();
 function wp_test_callback_id(callable $callback): string
 {
     if (is_array($callback)) {
-        return (is_object($callback[0]) ? spl_object_hash($callback[0]) : $callback[0]) . '::' . $callback[1];
+        return (is_object($callback[0]) ? (string) spl_object_id($callback[0]) : $callback[0]) . '::' . $callback[1];
     }
-    return is_string($callback) ? $callback : spl_object_hash($callback);
+    return is_string($callback) ? $callback : (string) spl_object_id($callback);
 }
 
 function add_filter(string $hook, callable $callback): bool
@@ -198,4 +199,17 @@ function wp_remote_retrieve_response_code(array $response): int
 function wp_remote_retrieve_body(array $response): string
 {
     return (string) $response['body'];
+}
+
+// Site transients for the update checker: an in-memory store, so a test can
+// seed a cached manifest and no HTTP request is made.
+function get_site_transient(string $name): mixed
+{
+    return $GLOBALS['wp_test']['site_transients'][$name] ?? false;
+}
+
+function set_site_transient(string $name, mixed $value, int $expiration = 0): bool
+{
+    $GLOBALS['wp_test']['site_transients'][$name] = $value;
+    return true;
 }
